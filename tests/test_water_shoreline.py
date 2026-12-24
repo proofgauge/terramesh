@@ -101,3 +101,20 @@ def test_shared_edges_equality_and_uniform_color_at_shore():
     p,c,f=_clip_water_triangles(pos,tri,0,color,shallow)
     assert np.count_nonzero(np.all(p==[1.,0.,0.],axis=1))==1
     assert np.all(np.cross(p[f][:,1]-p[f][:,0],p[f][:,2]-p[f][:,0])[:,1]>0)
+
+def test_water_clip_fails_closed_even_if_all_faces_wet_or_empty():
+    p=np.array([[0,-1,0],[0,-1,1],[1,-1,0]],np.float32)
+    f=np.array([[0,1,2]],np.uint32)
+    c=np.full((3,3),.2,np.float32);sh=np.full(3,.5,np.float32)
+    badpos=p.copy();badpos[0,0]=np.nan
+    badcolor=c.copy();badcolor[0,0]=np.inf
+    for args in (
+        (p,np.array([[-1,1,2]]),0.,c,sh),
+        (p,np.array([[0,2,1]]),0.,c,sh),
+        (p,np.array([[0,1,1]]),0.,c,sh),
+        (p,np.array([[0,1,3]]),0.,c,sh),
+        (badpos,f,0.,c,sh),(p,f,float("nan"),c,sh),(p,f,float("inf"),c,sh),
+        (p,f,0.,badcolor,sh),(p,f,0.,c,sh[:2]),(p,f,0.,c.astype(complex),sh),
+    ):
+        with pytest.raises(ValueError):
+            _clip_water_triangles(*args)
