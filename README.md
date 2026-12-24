@@ -86,3 +86,6 @@ render_terrain(terrain, width=960, height=600).save("alpine_preview.png")
 ## License
 
 MIT License — free for personal and commercial use. See [LICENSE](LICENSE).
+
+
+The open exported water/lava overlay is clipped against the actual top triangles, separate from the closed ground shell; float32 shoreline rounding remains.
