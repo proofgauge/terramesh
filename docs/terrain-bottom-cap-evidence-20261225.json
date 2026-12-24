@@ -1,0 +1,96 @@
+{
+  "base": "85af96b8d7d9f0a91b9b238b6a8d096bdd20e868",
+  "baseline_generator_blob": "300dab91a3ecdb2de7eb4b5cc51f1ec9f1a4563a",
+  "candidate_generator_blob": "fec3c137763b9401579b7f6c46c62a5a6a83d4be",
+  "test_blob": "a0dfd20c22a6824937728ccb3500612adeeed9f2",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "pytest": "9.2.0",
+    "threads": 1
+  },
+  "scope": "in-memory direct case invocations; no socket or disk writes",
+  "old_unmatched_ground_edges_measured": {
+    "martian_valles": 128,
+    "alpine_peaks": 128,
+    "fjord_coast": 128,
+    "archipelago_atoll": 128
+  },
+  "new_all_six": {
+    "welded_edges": 3441,
+    "all_opposed_pair_incidence": true,
+    "all_vertex_links_single_cycle": true,
+    "connected": true,
+    "euler": 2,
+    "cap_area": 4,
+    "volume_matches_integral": true,
+    "all_noncap_and_heightmap_bytes_exact": true,
+    "preview_rgb_pixels_exact": true,
+    "preview_path": "existing CPU heightfield raymarch, not imported GLB"
+  },
+  "rows": {
+    "alpine-peaks": {
+      "old_vertices": 2308,
+      "new_vertices": 2429,
+      "old_faces": 2332,
+      "new_faces": 2454,
+      "closed_weld_edges": 3441,
+      "preview_sha256": "74b1cf6316a77747fdb1c9aa90f174df6119a5bd4f49178e5eee5ed0cbcc776e",
+      "old_glb_size": 112296,
+      "new_glb_size": 118116
+    },
+    "volcanic-caldera": {
+      "old_vertices": 2308,
+      "new_vertices": 2429,
+      "old_faces": 2752,
+      "new_faces": 2874,
+      "closed_weld_edges": 3441,
+      "preview_sha256": "4ca596a782d4f7d2514fe538b986d6123ea01a3d3a31047421533d7cf06264ab",
+      "old_glb_size": 117352,
+      "new_glb_size": 123172
+    },
+    "grand-canyon": {
+      "old_vertices": 2308,
+      "new_vertices": 2429,
+      "old_faces": 2206,
+      "new_faces": 2328,
+      "closed_weld_edges": 3441,
+      "preview_sha256": "c5609d42cb98d99e8371ffade34db2d4fdbef3ef76af7c683b9294c5f4bd1452",
+      "old_glb_size": 110784,
+      "new_glb_size": 116604
+    },
+    "martian-valles": {
+      "old_vertices": 1284,
+      "new_vertices": 1405,
+      "old_faces": 2172,
+      "new_faces": 2294,
+      "closed_weld_edges": 3441,
+      "preview_sha256": "5e9e9f35ce64c61ee60968ad65414cd005fc8d32379fd1ce2a1005ab7cfe51a8",
+      "old_glb_size": 73520,
+      "new_glb_size": 79340
+    },
+    "fjord-coast": {
+      "old_vertices": 2308,
+      "new_vertices": 2429,
+      "old_faces": 2976,
+      "new_faces": 3098,
+      "closed_weld_edges": 3441,
+      "preview_sha256": "51c843006881ac8d5ffb8fa43e5d1221d7126249ed6616e47cb70c890564752a",
+      "old_glb_size": 120020,
+      "new_glb_size": 125840
+    },
+    "archipelago-atoll": {
+      "old_vertices": 2308,
+      "new_vertices": 2429,
+      "old_faces": 3738,
+      "new_faces": 3860,
+      "closed_weld_edges": 3441,
+      "preview_sha256": "499609e5b7569e442257f8843b466c45cb73237b3eae688cf42b025c8f03bebe",
+      "old_glb_size": 129192,
+      "new_glb_size": 135012
+    }
+  },
+  "seconds": 3.6903299309997237,
+  "passed": 8
+}
