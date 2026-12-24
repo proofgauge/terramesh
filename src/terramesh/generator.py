@@ -532,7 +532,7 @@ def _build_terrain_mesh(
     water_level: float,
     base_y: float = -0.22,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
-    """Build a watertight 3D terrain block (top surface + water plane + cutaway skirts + bottom cap)."""
+    """Build a closed positional-weld terrain shell and an optional open water overlay."""
     res = h.shape[0]
     coords = np.linspace(-1.0, 1.0, res, dtype=np.float32)
     gx, gz = np.meshgrid(coords, coords)
@@ -640,20 +640,29 @@ def _build_terrain_mesh(
         tri_parts.append(wt)
         v_offset += wall_pos.shape[0]
 
-    # 4. Flat bottom cap (-Y normal)
-    bot_pos = np.array(
-        [
-            [-1.0, base_y, -1.0],
-            [1.0, base_y, -1.0],
-            [-1.0, base_y, 1.0],
-            [1.0, base_y, 1.0],
-        ],
-        dtype=np.float32,
+    # 4. Flat bottom cap (-Y normal).
+    # Match every skirt-bottom segment, not just its four corners.  Keep
+    # separate flat-normal vertices for shading, but coordinate welding can
+    # now recover the closed terrain shell without bottom T-junctions.
+    top_grid = top_pos.reshape(res, res, 3)
+    perimeter = np.concatenate(
+        [top_grid[0, :], top_grid[1:, -1], top_grid[-1, -2::-1], top_grid[-2:0:-1, 0]],
+        axis=0,
     )
-    bot_nrm = np.tile(np.array([[0.0, -1.0, 0.0]], dtype=np.float32), (4, 1))
-    bot_col = np.tile(skirt_bot_col, (4, 1)).astype(np.float32)
-    b = v_offset
-    bot_tris = np.array([[b, b + 1, b + 2], [b + 1, b + 3, b + 2]], dtype=np.uint32)
+    perimeter[:, 1] = np.float32(base_y)
+    perimeter_count = len(perimeter)
+    bot_pos = np.concatenate(
+        [perimeter, np.array([[0.0, base_y, 0.0]], dtype=np.float32)],
+        axis=0,
+    )
+    bot_nrm = np.tile(np.array([[0.0, -1.0, 0.0]], dtype=np.float32), (len(bot_pos), 1))
+    bot_col = np.tile(skirt_bot_col, (len(bot_pos), 1)).astype(np.float32)
+    ring = np.arange(perimeter_count, dtype=np.uint32)
+    center = np.full(perimeter_count, v_offset + perimeter_count, dtype=np.uint32)
+    bot_tris = np.stack(
+        [center, v_offset + ring, v_offset + (ring + 1) % perimeter_count],
+        axis=-1,
+    )
 
     pos_parts.append(bot_pos)
     nrm_parts.append(bot_nrm)
@@ -676,7 +685,7 @@ def generate_terrain(
     relief_scale: float | None = None,
     water_level: float | None = None,
 ) -> TerrainData:
-    """Generate an eroded 3D terrain heightfield, biome colors, and watertight mesh."""
+    """Generate an eroded heightfield, biome colors, and cutaway terrain mesh."""
     preset = get_preset(preset_name)
     res = int(np.clip(resolution, 32, 256))
     actual_seed = preset.default_seed if seed is None else int(seed)
