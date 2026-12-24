@@ -1,6 +1,7 @@
 """Actual exported water clipped to the triangulated terrain (not a hydrology solver)."""
 from collections import Counter
 import numpy as np
+import warnings
 import pytest
 
 from terramesh import PRESETS, generate_terrain
@@ -115,6 +116,13 @@ def test_water_clip_fails_closed_even_if_all_faces_wet_or_empty():
         (p,np.array([[0,1,3]]),0.,c,sh),
         (badpos,f,0.,c,sh),(p,f,float("nan"),c,sh),(p,f,float("inf"),c,sh),
         (p,f,0.,badcolor,sh),(p,f,0.,c,sh[:2]),(p,f,0.,c.astype(complex),sh),
+        (p,f,float(np.finfo(np.float32).max)*2,c,sh),
+        (np.ma.array(p,mask=False),f,0.,c,sh),
+        (p,f,np.ma.array(0.,mask=True),c,sh),
+        (p,f,0.,np.ma.array(c,mask=False),sh),
     ):
-        with pytest.raises(ValueError):
-            _clip_water_triangles(*args)
+        with warnings.catch_warnings(record=True) as messages:
+            warnings.simplefilter("always")
+            with pytest.raises(ValueError):
+                _clip_water_triangles(*args)
+            assert not messages
