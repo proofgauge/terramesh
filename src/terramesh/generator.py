@@ -530,6 +530,8 @@ def _clip_water_triangles(top_pos, top_tris, water_y, grid_colors, shallow_color
     edge intersection is calculated once in float64 and rounded once
     to float32. Equal-height faces alone have no water overlay.
     """
+    if any(np.ma.isMaskedArray(a) for a in (top_pos,top_tris,water_y,grid_colors,shallow_color)):
+        raise ValueError("Water clipping requires explicit unmasked source arrays")
     top_pos, top_tris = np.asarray(top_pos), np.asarray(top_tris)
     grid_colors, shallow_color = np.asarray(grid_colors), np.asarray(shallow_color)
     plane = np.asarray(water_y)
@@ -543,10 +545,10 @@ def _clip_water_triangles(top_pos, top_tris, water_y, grid_colors, shallow_color
             or any(a.dtype.kind != "f" or a.dtype.itemsize != 4 or not np.isfinite(a).all()
                    or np.any((a < 0) | (a > 1)) for a in (grid_colors, shallow_color))
             or plane.ndim != 0 or plane.dtype.kind not in "fiu"
-            or not np.isfinite(plane) or abs(float(plane)) > np.finfo(np.float32).max):
+            or not np.isfinite(plane) or abs(float(plane)) > float(np.finfo(np.float32).max)):
         raise ValueError("Invalid finite source data for water clipping")
     # The complete-facet fast path also obeys the positive projected-area
-    # contract. Never silently emit reversed or repeated source faces.
+    # contract. Never silently emit reversed or repeated-index source faces.
     xz = top_pos[top_tris][:, :, [0,2]].astype(np.float64)
     ab, ac = xz[:,1]-xz[:,0], xz[:,2]-xz[:,0]
     if np.any(ab[:,1]*ac[:,0]-ab[:,0]*ac[:,1] <= 0):
