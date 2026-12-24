@@ -523,6 +523,97 @@ def _classify_biome_colors(
     return np.clip(rgb, 0.0, 1.0).astype(np.float32)
 
 
+def _clip_water_triangles(top_pos, top_tris, water_y, grid_colors, shallow_color):
+    """Project only the actually submerged portions of the existing triangles.
+
+    Classify on the exported float32 height/plane. Every shared source
+    edge intersection is calculated once in float64 and rounded once
+    to float32. Equal-height faces alone have no water overlay.
+    """
+    wy = np.float32(water_y)
+    height = top_pos[:, 1]
+    inside = height <= wy
+    strict = height < wy
+    active = strict[top_tris].any(axis=1)
+    if not active.any():
+        return (np.empty((0, 3), np.float32), np.empty((0, 3), np.float32),
+                np.empty((0, 3), np.uint32))
+    src = top_tris[active]
+    full = inside[src].all(axis=1)
+    # Only wet/equal original vertices used by active facets.
+    used = np.unique(src[inside[src]])
+    grid_to_water = np.full(len(top_pos), -1, np.int64)
+    grid_to_water[used] = np.arange(len(used))
+    projected = top_pos[used].copy()
+    projected[:, 1] = wy
+    colors = grid_colors[used].copy()
+    colors[height[used] == wy] = shallow_color
+    pos = list(projected)
+    col = list(colors)
+    by_coordinate = {tuple(p): i for i, p in enumerate(pos)}
+    edge_cache = {}
+    mixed_tris = []
+
+    def crossing(a, b):
+        a, b = int(a), int(b)
+        if height[a] == wy:
+            return int(grid_to_water[a])
+        if height[b] == wy:
+            return int(grid_to_water[b])
+        key = tuple(sorted((a, b)))
+        if key not in edge_cache:
+            lo, hi = key
+            v0, v1 = top_pos[[lo, hi]].astype(np.float64)
+            t = (float(wy) - v0[1]) / (v1[1] - v0[1])
+            if not 0.0 < t < 1.0:
+                raise ValueError("Invalid water-edge intersection")
+            p = (v0 + t * (v1 - v0)).astype(np.float32)
+            p[1] = wy
+            coord = tuple(p)
+            j = by_coordinate.get(coord)
+            if j is None:
+                j = len(pos)
+                pos.append(p)
+                col.append(shallow_color.copy())
+                by_coordinate[coord] = j
+            edge_cache[key] = j
+        return edge_cache[key]
+
+    # Complete wet facets remain vectorized. Only mixed shore facets
+    # need a tiny polygon clipping loop.
+    complete = grid_to_water[src[full]].astype(np.uint32)
+    for face in src[~full]:
+        polygon = []
+        for a, b in zip(face, np.roll(face, -1), strict=True):
+            if inside[a]:
+                polygon.append(int(grid_to_water[a]))
+            if bool(inside[a]) != bool(inside[b]):
+                polygon.append(crossing(a, b))
+        # Equality and sub-ULP shoreline slivers can collapse in exported
+        # float32. Deduplicate and never emit zero/negative-area faces.
+        compact = []
+        for v in polygon:
+            if v not in compact:
+                compact.append(v)
+        for j in range(1, len(compact)-1):
+            a, b, c = compact[0], compact[j], compact[j+1]
+            p0, p1, p2 = (np.asarray(pos[i], np.float64) for i in (a,b,c))
+            ab, ac = p1-p0, p2-p0
+            area2 = ab[2]*ac[0] - ab[0]*ac[2]
+            if area2 > 0:
+                mixed_tris.append((a,b,c))
+            elif area2 < -1e-12:
+                raise ValueError("Unexpected reversed clipped water facet")
+    tris = np.concatenate((complete, np.asarray(mixed_tris, np.uint32).reshape(-1,3)), axis=0)
+    if not len(tris):
+        return (np.empty((0,3), np.float32), np.empty((0,3), np.float32),
+                np.empty((0,3), np.uint32))
+    # No orphan dry vertices or collapsed shoreline points in the export.
+    keep, inverse = np.unique(tris, return_inverse=True)
+    return (np.asarray(pos, np.float32)[keep], np.asarray(col, np.float32)[keep],
+            inverse.reshape(-1,3).astype(np.uint32))
+
+
 def _build_terrain_mesh(
     preset: BiomePreset,
     h: np.ndarray,
@@ -561,38 +652,21 @@ def _build_terrain_mesh(
     tri_parts = [top_tris]
     v_offset = top_pos.shape[0]
 
-    # 2. Optional water/lava plane (only quads where terrain is below water_level)
+    # 2. Open water/lava overlay, clipped to each actual top triangle.
     if preset.has_water and water_level > 0.005:
-        water_y = float(water_level * relief_scale)
-        submerged = (
-            (h[:-1, :-1] < water_level)
-            | (h[:-1, 1:] < water_level)
-            | (h[1:, :-1] < water_level)
-            | (h[1:, 1:] < water_level)
-        )
-        if np.any(submerged):
-            w_depth = np.clip((water_level - h) / max(water_level, 0.08), 0.0, 1.0)
-            c_sh = np.array(preset.water_shallow, dtype=np.float32)
-            c_dp = np.array(preset.water_deep, dtype=np.float32)
-            w_col_grid = _lerp_color(c_sh, c_dp, np.sqrt(w_depth))
-            w_pos = np.stack([gx, np.full_like(gy, water_y), gz], axis=-1).reshape(-1, 3)
-            w_nrm = np.tile(np.array([[0.0, 1.0, 0.0]], dtype=np.float32), (res * res, 1))
-            w_col = w_col_grid.reshape(-1, 3)
-
-            mask_flat = submerged.ravel()
-            wv00 = v00[mask_flat] + v_offset
-            wv10 = v10[mask_flat] + v_offset
-            wv01 = v01[mask_flat] + v_offset
-            wv11 = v11[mask_flat] + v_offset
-            w_tris = np.concatenate(
-                [np.stack([wv00, wv01, wv10], axis=-1), np.stack([wv10, wv01, wv11], axis=-1)],
-                axis=0,
-            )
+        water_y = np.float32(water_level * relief_scale)
+        w_depth = np.clip((water_level - h) / max(water_level, 0.08), 0.0, 1.0)
+        c_sh = np.array(preset.water_shallow, dtype=np.float32)
+        c_dp = np.array(preset.water_deep, dtype=np.float32)
+        w_col_grid = _lerp_color(c_sh, c_dp, np.sqrt(w_depth)).reshape(-1,3)
+        w_pos, w_col, w_tris = _clip_water_triangles(top_pos, top_tris, water_y, w_col_grid, c_sh)
+        if len(w_tris):
+            w_nrm = np.tile(np.array([[0.0, 1.0, 0.0]], dtype=np.float32), (len(w_pos), 1))
             pos_parts.append(w_pos)
             nrm_parts.append(w_nrm)
             col_parts.append(w_col)
-            tri_parts.append(w_tris)
-            v_offset += w_pos.shape[0]
+            tri_parts.append(w_tris + v_offset)
+            v_offset += len(w_pos)
 
     # 3. Four geological cutaway skirt walls with crisp outward normals
     skirt_top_col = np.array(preset.skirt_layers[0], dtype=np.float32)
