@@ -94,7 +94,7 @@ def fracture(rng, rays, level):
     return xyz
 
 
-def stones(patch, path, rng):
+def stones(patch, path, rng, relocate=None):
     # Centre, two horizontal radii, height radius, angle, burial offset.
     # A broken, dipping bank enters the frame on the left.
     ledges = np.array(
@@ -182,7 +182,11 @@ def stones(patch, path, rng):
             col = tone * np.column_stack([np.ones_like(tone), 0.782 + ochre, 0.575 + 1.42 * ochre])
             col = col[:, None, :] * (0.89 + 0.16 * xyz[None, :, 2:3])
             col *= rng.uniform(0.925, 1.075, (1, len(xyz), 1))
-            model.add(local, tri + len(rays) * np.arange(len(ix))[:, None, None], col)
+            # Preserve the original seeded shapes and colours even when replacing
+            # a subset of the stones. Filtering earlier changes all subsequent draws.
+            if relocate is not None:
+                local, col = relocate(local, col, x, y)
+            model.add(local, tri + len(rays) * np.arange(len(local))[:, None, None], col)
         model.save(path / f"chips{detail}.npz")
 
 

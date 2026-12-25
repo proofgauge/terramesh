@@ -199,6 +199,9 @@ def landscape(folder):
     for i in range(5):
         with np.load(folder / f"chips{i}.npz") as f:
             mesh(f"Scree {i}", f["vertices"], f["faces"], f["color"], stone, smooth=i >= 2)
+    if (folder / "shards.npz").exists():
+        with np.load(folder / "shards.npz") as f:
+            mesh("Split limestone", f["vertices"], f["faces"], f["color"], stone, smooth=False)
     with np.load(folder / "brush.npz") as f:
         mesh("Stubble", f["vertices"], f["faces"], f["color"], surface("Straw"), smooth=False)
 

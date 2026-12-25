@@ -185,7 +185,7 @@ def ledge(x, y, gravel):
     return shoulder, track, rock
 
 
-def ground():
+def ground(profile=None):
     fields, cell = drainage()
     # Expanding trapezoid. Extra columns outside the lens catch lateral shadows.
     u = np.arange(-712, 713, dtype=F) / 750
@@ -213,6 +213,8 @@ def ground():
         )
     dip += 0.16 * noise(a, b, 8, 248) + 0.075 * noise(a, b, 1.6, 232)
     z, hard = expose(power, dip, exposure)
+    if profile is not None:
+        z, hard, shift_x, shift_y = profile(a, b, power, z, hard, bed, channels)
     grit = noise(a, b, 0.052, 204)
     sill, bare, local = ledge(a, b, grit)
     lip = ramp(-3, 3, sill - z)
@@ -251,12 +253,17 @@ def ground():
     tint *= np.clip(1 + 1.85 * (h - gaussian_filter(h, 2.2)) / (0.04 + 0.0025 * y), 0.60, 1.15)[
         ..., None
     ]
+    assert np.all(np.diff(x, axis=1) > 0)
+    if profile is not None:
+        # Keep the regular sampling grid for slope, colour and drainage.
+        x[near] += shift_x
+        y[near] += shift_y
     return x, y, h, tint, stone, grade, (bare, bed, channels)
 
 
-def save_ground(directory):
-    x, y, z, color, rock, grade, (bare, bed, channels) = ground()
-    assert np.isfinite(z).all() and np.all(np.diff(x, axis=1) > 0)
+def save_ground(directory, profile=None):
+    x, y, z, color, rock, grade, (bare, bed, channels) = ground(profile)
+    assert all(np.isfinite(v).all() for v in (x, y, z))
     assert z[201, 712] == 0
     np.savez(
         directory / "ground.npz",
