@@ -1,0 +1,186 @@
+{
+  "source_GLb_SHA": "88816ef11c703f2aad5c6a78c7647f9476c8aa42abccc70ae5f1f7482bf39c70",
+  "geometry_exact": true,
+  "face_indices_exact": true,
+  "eye_ENU": [
+    6800.0,
+    -23950.0,
+    -355.3857421875
+  ],
+  "ground_z": -465.3857421875,
+  "camera_az_el_deg": [
+    310.0,
+    -4.0
+  ],
+  "horizontal_fov_deg": 42.0,
+  "sun_rotation_elevation_deg": [
+    90.0,
+    55
+  ],
+  "exposure": -3.8,
+  "material": "separate user-approved Poly Haven Cliff Side CC0 albedo/roughness only in smooth source-steep mask; prior gentle soil, no terrain height change; non-local geology",
+  "powered_by": "Poly Haven",
+  "cc0_source": "https://polyhaven.com/a/cliff_side",
+  "physical_width_m": 1.8,
+  "diffuse_linear_mean": [
+    0.21310440103306286,
+    0.09172478577941998,
+    0.03393256813972017
+  ],
+  "rough_mean": 0.8614282411723898,
+  "texture_projection": "true world box/triplanar 1.8m, smoothly mean-filtered by pixel width .75\u21922.5; GL tangent normal intentionally unused far",
+  "old_source_geometry_exact": true,
+  "foreground_rock_count": 0,
+  "render_size": [
+    320,
+    180
+  ],
+  "samples": 32,
+  "CPU_threads": 2,
+  "scout": {
+    "eye": [
+      6800.0,
+      -23950.0,
+      -355.3857421875
+    ],
+    "ground": -465.3857421875,
+    "height": 110.0,
+    "az": 310.0,
+    "pitch": -4.0,
+    "coverage": 0.7777777777777778,
+    "near_fraction_below_500": 0.0,
+    "actual_visible_height_p90_minus_p10_m": 510.77681884765633,
+    "depth_percentiles": [
+      1078.8927001953125,
+      1196.9764404296875,
+      1728.705078125,
+      2356.25537109375,
+      6046.30458984375
+    ],
+    "depth_grid": [
+      [
+        763.6416015625,
+        981.9403686523438,
+        1036.6220703125,
+        1044.1690673828125,
+        1107.943603515625,
+        1188.9349365234375,
+        1303.2913818359375,
+        1462.3089599609375,
+        1296.864990234375,
+        1147.4710693359375,
+        1072.3719482421875
+      ],
+      [
+        1011.4371948242188,
+        1043.396240234375,
+        1083.2398681640625,
+        1114.5860595703125,
+        1178.403564453125,
+        1283.0816650390625,
+        1607.137451171875,
+        1572.1202392578125,
+        1514.249755859375,
+        1308.9249267578125,
+        1184.090576171875
+      ],
+      [
+        1068.7503662109375,
+        1107.5791015625,
+        1141.3155517578125,
+        1196.9764404296875,
+        1316.4652099609375,
+        2007.8486328125,
+        1728.705078125,
+        1689.396240234375,
+        1679.1761474609375,
+        1550.75244140625,
+        1486.8372802734375
+      ],
+      [
+        1141.6212158203125,
+        1156.3782958984375,
+        1203.496337890625,
+        2030.125732421875,
+        2141.86767578125,
+        2349.128662109375,
+        1963.0472412109375,
+        1804.1617431640625,
+        1807.831298828125,
+        1833.052490234375,
+        1704.28076171875
+      ],
+      [
+        1205.107177734375,
+        1212.027099609375,
+        2253.06005859375,
+        2292.87109375,
+        2374.63037109375,
+        2627.062255859375,
+        2887.9384765625,
+        1946.9208984375,
+        1889.005615234375,
+        1879.711669921875,
+        1822.3837890625
+      ],
+      [
+        1258.04296875,
+        2356.25537109375,
+        2334.402099609375,
+        2379.944091796875,
+        2454.196044921875,
+        3152.759521484375,
+        3005.915283203125,
+        2728.032958984375,
+        1991.137451171875,
+        1947.84130859375,
+        1926.58251953125
+      ],
+      [
+        19504.5625,
+        18685.232421875,
+        19217.3828125,
+        19939.83984375,
+        20567.173828125,
+        22461.248046875,
+        6056.8125,
+        5640.23779296875,
+        4983.31201171875,
+        6260.66064453125,
+        6039.29931640625
+      ],
+      [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    ],
+    "outer_edge_sample_screen": {
+      "frustum_outer_segments": 1630,
+      "uncovered_endpoint_midpoint_samples": 0
+    }
+  },
+  "lighting_change": "none; exact same west-expanded geometry/fixed camera/daylight sun rotation90/elevation55 and exposure; separate steep-face CC0 material only",
+  "source_note": "NASADEM circa 2000/later fills, additional Ein Gedi native 1arcsec actual points, remaining original G1 plus west native-point stride8 halo. EGM96 / ECEF/ENU. Contemporary unknown mask/human features. No claim ancient; view also changed from V2, cannot isolate LOD effect."
+}

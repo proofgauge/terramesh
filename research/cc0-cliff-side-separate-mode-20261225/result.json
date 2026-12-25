@@ -1,0 +1,51 @@
+{
+  "scope": "same continuous independent wall coupon with authorized CC0 material only; original DEM unchanged",
+  "material_source": "https://polyhaven.com/a/cliff_side",
+  "powered_by": "Poly Haven",
+  "physical_texture_width_m": 1.8,
+  "same_geometry_exact": true,
+  "AO_displacement_untouched": true,
+  "wall_size_m": [
+    2.8,
+    1.8
+  ],
+  "step_m": 0.005,
+  "vertices": 204362,
+  "triangles": 408720,
+  "paired_edges": 613080,
+  "closed_oriented": true,
+  "major_wedge_regions": 6,
+  "actual_lip_spalls": 156,
+  "short_fracture_paths": 9,
+  "micro_spalls": 650,
+  "front_depth_min_max_m": [
+    0.003599999999999999,
+    0.19746000000000002
+  ],
+  "max_joint_depth_m": 0.05,
+  "max_wedge_depth_m": 0.099,
+  "geometry_hash": "4b6caf6e1953b7445fa26375025679fd128593d19f1fe34a5b00f74e19dec47b",
+  "camera": [
+    0.6600000262260437,
+    -2.799999952316284,
+    1.059999942779541
+  ],
+  "target": [
+    0.0,
+    0.05999999865889549,
+    0.9100000262260437
+  ],
+  "sun_rot_alt": [
+    240,
+    42
+  ],
+  "samples": 32,
+  "size": [
+    320,
+    240
+  ],
+  "CPU_threads": 2,
+  "no_reference_image_copied": true,
+  "elapsed_s": 22.58154783200007,
+  "png_sha": "d9e505f0c8e2f913e2a31858798007cd41235d2fae10fe2e802cc5c1fec8f983"
+}

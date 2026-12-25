@@ -1,0 +1,14 @@
+{
+  "scope": "exact selected 16-bit PNG decoded then standard sRGB\u2192linear area mean for unresolved physical-width 1.8m map",
+  "diffuse_sha": "26aab7e34cdd5170d477d53c82214180f8a0e0914c3268c607995f36fa3e054b",
+  "rough_sha": "4209e3dfe9a5872d2da8c20fe5c8818381ab17def9c62ac674b0756fd149e2e7",
+  "diffuse_linear_rgb_mean": [
+    0.21310440103306286,
+    0.09172478577941998,
+    0.03393256813972017
+  ],
+  "rough_mean": 0.8614282411723898,
+  "source_pixels": 1048576,
+  "physical_width_m": 1.8,
+  "no_map_edit": true
+}

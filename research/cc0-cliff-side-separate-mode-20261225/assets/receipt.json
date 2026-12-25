@@ -1,0 +1,64 @@
+{
+  "asset": "cliff_side",
+  "official_page": "https://polyhaven.com/a/cliff_side",
+  "license": "CC0-1.0",
+  "license_evidence": "https://polyhaven.com/license",
+  "authors": {
+    "photography": [
+      "Dario Barresi",
+      "James Ray Cock"
+    ],
+    "processing": "Jenelle van Heerden"
+  },
+  "acquired": "2026-12-25",
+  "approval_scope": "Yoshi explicitly authorized separate CC0 rock surface mode; not Bible props, not native source geology",
+  "physical_width_m": 1.8,
+  "native_map_resolution": "1K",
+  "api_metadata": "https://api.polyhaven.com/files/cliff_side",
+  "metadata_sha256": "4466c98de057842c94bad1ae957c21114c453573f7a1da907905c461ddb08baf",
+  "powered_by": "Poly Haven",
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cliff_side/cliff_side_diff_1k.png",
+      "filename": "cliff_side_diff_1k.png",
+      "bytes": 5608489,
+      "md5": "dcadac50d405f4cca8ea020fe9ccc84f",
+      "sha256": "26aab7e34cdd5170d477d53c82214180f8a0e0914c3268c607995f36fa3e054b",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "color_space": "sRGB"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cliff_side/cliff_side_rough_1k.png",
+      "filename": "cliff_side_rough_1k.png",
+      "bytes": 1719311,
+      "md5": "03253f0b57701f934429cf5b14888bd1",
+      "sha256": "4209e3dfe9a5872d2da8c20fe5c8818381ab17def9c62ac674b0756fd149e2e7",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "mode": "I;16",
+      "color_space": "Non-Color"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cliff_side/cliff_side_nor_gl_1k.png",
+      "filename": "cliff_side_nor_gl_1k.png",
+      "bytes": 5658685,
+      "md5": "f25f9ba54ba35d00a83367b79e03b7ca",
+      "sha256": "a55291598da38138d516c3701ff67a7ce30d4979930d30d6ab3c5e8667432f7e",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "color_space": "Non-Color"
+    }
+  },
+  "total_bytes": 12986485,
+  "no_AO_displacement_or_metal": true,
+  "scope": "local cache only, no third-party code or full asset package"
+}
