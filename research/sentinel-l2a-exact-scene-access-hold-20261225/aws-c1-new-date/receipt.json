@@ -1,0 +1,12 @@
+{
+  "official_registry": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+  "collection": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a",
+  "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=35.28,31.395,35.4,31.505&datetime=2019-01-01T00:00:00Z/2025-08-31T23:59:59Z&sortby=%2Beo:cloud_cover&limit=10",
+  "method": "GET",
+  "auth": null,
+  "metadata_only": true,
+  "max_response_bytes": 1048576,
+  "status": "HOLD_METADATA_UNAVAILABLE",
+  "error": "HTTPError: HTTP Error 400: Bad Request",
+  "elapsed_s": 4.6267796700121835
+}
