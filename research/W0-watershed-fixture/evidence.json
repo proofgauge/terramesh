@@ -1,0 +1,628 @@
+{
+  "status": "W0_BASE_AND_SHALLOW_STORAGE_METHOD_NUMERIC_PASS",
+  "plan_sha256": "2ef3c18ff1fcf0ae21ed21bea09d79dddc8219d2064b67318c0cfc58bfa78e1a",
+  "source_sha256": "2face40492f2fd5fd241d34a638890d580f538352f80ab3929256739078ad139",
+  "metrics_source_sha256": "07e816c52b593082272401b9332788ea0c7bfdc3c321871cf182a07e4543fb55",
+  "grid": [
+    97,
+    97
+  ],
+  "dx_m": 31.372549019607842,
+  "side_m": 3011.7647058823527,
+  "seed": 20261225,
+  "independent_phase_values": [
+    4.659974502081831,
+    6.282261110156367,
+    5.223590292298709,
+    3.762169873760527,
+    0.6157025174913238,
+    5.894370188057516
+  ],
+  "source_terrain_loaded": false,
+  "geometry": {
+    "analytic_min_separation_margin_m": 212.94117647058818,
+    "center_derivative_upper_bound_abs_dx_dy": 0.8507952632811343,
+    "dense_y_samples": 4102,
+    "min_positive_knot_gap_m": 0.0006493734088053316,
+    "shared_ridge_endpoint_max_error_m": 0.0,
+    "valley_floor_endpoint_max_error_m": 0.0,
+    "transverse_slope_bound": 0.5249999603672123,
+    "ridge_height_max_m": 183.4417618508752,
+    "junction_limit_checks": [
+      {
+        "junction_y_m": 941.1764705882352,
+        "left_limit_max_delta_m": 5.922995885043747e-05,
+        "right_limit_max_delta_m": 0.0001392531838035893
+      },
+      {
+        "junction_y_m": 1192.156862745098,
+        "left_limit_max_delta_m": 0.0002980698332208931,
+        "right_limit_max_delta_m": 0.00029806965460466017
+      }
+    ],
+    "authored_tangent_branch_angles_deg": [
+      70.33743604671135,
+      70.51463782191213
+    ],
+    "floor_path_samples": 318,
+    "floor_height_exact_samples": 318,
+    "floor_max_d8_column_step": 1,
+    "floor_path_faults": [],
+    "all_nonascending_reachable_count": 9409,
+    "all_nonascending_reachable_fraction": 1.0,
+    "geometry_pass": true
+  },
+  "base": {
+    "surface": {
+      "relief_m": 243.3779124559083,
+      "height_m_p0_p10_p50_p90_p100": [
+        0.0,
+        50.737216673309035,
+        131.52547539085,
+        205.50665005787965,
+        243.3779124559083
+      ],
+      "hyps_integral": 0.5378316540502456,
+      "slope_deg_p10_p50_p90_p99_max": [
+        3.667754501713326,
+        16.41277547855287,
+        23.119207142605813,
+        25.915234995584555,
+        28.930139667208984
+      ],
+      "slope_hist_fraction": [
+        0.13954724200233817,
+        0.14029121054309704,
+        0.4494632798384525,
+        0.2706982676161122,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "laplacian_per_m_p10_p50_p90": [
+        -0.0030010261674407413,
+        6.159558712249188e-05,
+        0.002804482797013245
+      ],
+      "local_relief_m_p10_p50_p90": {
+        "5": [
+          50.71433758013854,
+          90.61849864771793,
+          119.6770283608467
+        ],
+        "16": [
+          139.28379480884945,
+          168.93425640270695,
+          211.47680190654498
+        ],
+        "32": [
+          169.58967716179066,
+          207.34283781680386,
+          227.28856661242733
+        ]
+      },
+      "nearflat_lt0p5deg_fraction": 0.0009565309809756616,
+      "largest_4connected_nearflat_component_cells": 8
+    },
+    "raw_d8": {
+      "raw_or_conditioned_outlet_area_fraction": 1.0,
+      "outlet_cell_fraction": 1.0,
+      "interior_stops": 0,
+      "branch_cells": 625,
+      "pit_area_m2": 0.0,
+      "area_m2": 9070726.643598616,
+      "max_accum_m2": 3739607.843137259,
+      "stream_thresholds": {
+        "250000": {
+          "length_km": 11.379158529212699,
+          "drainage_density_km_per_km2": 1.2544924983758812,
+          "confluence_cells": 3,
+          "source_nodes": 8,
+          "max_strahler": 2
+        },
+        "1000000": {
+          "length_km": 6.1440194645824615,
+          "drainage_density_km_per_km2": 0.6773458958680463,
+          "confluence_cells": 1,
+          "source_nodes": 4,
+          "max_strahler": 2
+        },
+        "4000000": {
+          "length_km": 0.0,
+          "drainage_density_km_per_km2": 0.0,
+          "confluence_cells": 0,
+          "source_nodes": 0,
+          "max_strahler": 0
+        }
+      }
+    },
+    "conditioned_d8": {
+      "raw_or_conditioned_outlet_area_fraction": 1.0,
+      "outlet_cell_fraction": 1.0,
+      "interior_stops": 0,
+      "branch_cells": 625,
+      "pit_area_m2": 0.0,
+      "area_m2": 9070726.643598616,
+      "max_accum_m2": 3739607.843137259,
+      "stream_thresholds": {
+        "250000": {
+          "length_km": 11.379158529212699,
+          "drainage_density_km_per_km2": 1.2544924983758812,
+          "confluence_cells": 3,
+          "source_nodes": 8,
+          "max_strahler": 2
+        },
+        "1000000": {
+          "length_km": 6.1440194645824615,
+          "drainage_density_km_per_km2": 0.6773458958680463,
+          "confluence_cells": 1,
+          "source_nodes": 4,
+          "max_strahler": 2
+        },
+        "4000000": {
+          "length_km": 0.0,
+          "drainage_density_km_per_km2": 0.0,
+          "confluence_cells": 0,
+          "source_nodes": 0,
+          "max_strahler": 0
+        }
+      }
+    },
+    "raw_terminal": {
+      "terminal_cross_divide_interior": 6,
+      "terminal_cross_divide_outside_2grid_band": 0,
+      "terminal_cross_max_source_divide_distance_m": 2.3862375130104283,
+      "unique_boundary_destinations": 384
+    },
+    "conditioned_terminal": {
+      "terminal_cross_divide_interior": 6,
+      "terminal_cross_divide_outside_2grid_band": 0,
+      "terminal_cross_max_source_divide_distance_m": 2.3862375130104283,
+      "unique_boundary_destinations": 384
+    },
+    "fill": {
+      "changed_cell_count": 0,
+      "changed_cell_fraction": 0.0,
+      "changed_dual_area_fraction": 0.0,
+      "mean_fill_m_unweighted": 0.0,
+      "mean_fill_m_dual_weighted": 0.0,
+      "max_fill_m": 0.0,
+      "topographic_capacity_m3": 0.0
+    },
+    "conditioned_graph_0p25km2": {
+      "segment_count": 11,
+      "sinuosity_p10_p50_p90": [
+        1.0,
+        1.0214367876381631,
+        1.0663828287175645
+      ],
+      "length_m_p10_p50_p90": [
+        282.35294117647055,
+        577.7008176430775,
+        2357.4003332935204
+      ],
+      "junction_angle_count": 3,
+      "incoming_angle_deg_p10_p50_p90": [
+        11.309932474020203,
+        11.309932474020227,
+        11.309932474020227
+      ],
+      "junctions": [
+        {
+          "row": 9,
+          "col": 73,
+          "incoming_chord_deg": 11.309932474020227
+        },
+        {
+          "row": 19,
+          "col": 24,
+          "incoming_chord_deg": 11.309932474020195
+        },
+        {
+          "row": 57,
+          "col": 36,
+          "incoming_chord_deg": 11.309932474020227
+        }
+      ],
+      "chord_orientation_hist_22p5deg": [
+        0.0,
+        0.0,
+        0.0,
+        0.36363636363636365,
+        0.6363636363636364,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "base_pass": true,
+  "files": {
+    "base_raw": {
+      "file": "base-raw.npy",
+      "sha256": "6eaa0702f36c652bcfc777118b7b5e1d6b403ccb36c2181ff4762659cfe6f20e",
+      "shape": [
+        97,
+        97
+      ],
+      "dtype": "float64"
+    },
+    "base_flood_diagnostic": {
+      "file": "base-flood-diagnostic.npy",
+      "sha256": "6eaa0702f36c652bcfc777118b7b5e1d6b403ccb36c2181ff4762659cfe6f20e",
+      "shape": [
+        97,
+        97
+      ],
+      "dtype": "float64"
+    },
+    "base_raw_receiver": {
+      "file": "base-raw-receiver.npy",
+      "sha256": "bcd0923c52b39578bf33e75b0bf9afaafbb867099380dc279d615f12681f174e",
+      "shape": [
+        9409
+      ],
+      "dtype": "int64"
+    },
+    "base_conditioned_receiver": {
+      "file": "base-conditioned-receiver.npy",
+      "sha256": "bcd0923c52b39578bf33e75b0bf9afaafbb867099380dc279d615f12681f174e",
+      "shape": [
+        9409
+      ],
+      "dtype": "int64"
+    },
+    "optional_raw": {
+      "file": "optional-raw.npy",
+      "sha256": "816faeb7c4ab6062f9dc223c9732620a508928319edd1bc917bb3819eba12268",
+      "shape": [
+        97,
+        97
+      ],
+      "dtype": "float64"
+    },
+    "optional_lowering": {
+      "file": "optional-lowering.npy",
+      "sha256": "316854ca3925268229b88289eac1f7e41237facbde64dbb2fff3b3fc423f9db1",
+      "shape": [
+        97,
+        97
+      ],
+      "dtype": "float64"
+    },
+    "optional_flood_diagnostic": {
+      "file": "optional-flood-diagnostic.npy",
+      "sha256": "83aa132d8026fca58c7ae46ddbf83ee9a483a481a4a395b0103cb1e04973490d",
+      "shape": [
+        97,
+        97
+      ],
+      "dtype": "float64"
+    },
+    "optional_raw_receiver": {
+      "file": "optional-raw-receiver.npy",
+      "sha256": "bce40fc76c2c6380f93d086dd5d3452b017adfe4fcc94219500b16c083943c6a",
+      "shape": [
+        9409
+      ],
+      "dtype": "int64"
+    },
+    "optional_conditioned_receiver": {
+      "file": "optional-conditioned-receiver.npy",
+      "sha256": "984a6e88456c2cfa087bcca17f0d5fdbf1af5e5913ae900f4483f99c9f9ab8a6",
+      "shape": [
+        9409
+      ],
+      "dtype": "int64"
+    }
+  },
+  "world": {
+    "no_production_change": true,
+    "rendered": false,
+    "no_source_field": true
+  },
+  "optional_budget": {
+    "centers": [
+      [
+        54,
+        36,
+        5.298815997287726,
+        0
+      ],
+      [
+        73,
+        47,
+        3.2168337540302243,
+        0
+      ],
+      [
+        76,
+        12,
+        5.205735663548168,
+        0
+      ],
+      [
+        16,
+        22,
+        5.398564992345703,
+        0
+      ],
+      [
+        66,
+        37,
+        5.028932480607812,
+        0
+      ],
+      [
+        30,
+        49,
+        5.220536474815103,
+        0
+      ],
+      [
+        86,
+        9,
+        5.423685946622847,
+        0
+      ],
+      [
+        41,
+        31,
+        3.9666714129863516,
+        0
+      ],
+      [
+        31,
+        22,
+        3.5013056296067444,
+        0
+      ],
+      [
+        25,
+        73,
+        2.9257030860137894,
+        1
+      ],
+      [
+        70,
+        82,
+        4.782518030317537,
+        1
+      ],
+      [
+        82,
+        59,
+        4.799085581752574,
+        1
+      ],
+      [
+        22,
+        73,
+        3.143732772318809,
+        1
+      ],
+      [
+        78,
+        47,
+        2.5115952702464224,
+        1
+      ],
+      [
+        85,
+        59,
+        4.669613454322697,
+        1
+      ],
+      [
+        45,
+        66,
+        4.7491292140941574,
+        1
+      ],
+      [
+        37,
+        50,
+        3.3337882491650066,
+        1
+      ],
+      [
+        67,
+        48,
+        3.342536656253654,
+        1
+      ]
+    ],
+    "radius_m": 34.509803921568626,
+    "max_lowering_m": 5.423685946622847,
+    "support_cells": 90,
+    "support_fraction": 0.009565309809756615,
+    "support_dual_fraction": 0.009765625,
+    "mean_lowering_dual_m": 0.009303172882468794
+  },
+  "optional_budget_pass": true,
+  "optional": {
+    "surface": {
+      "relief_m": 243.3779124559083,
+      "height_m_p0_p10_p50_p90_p100": [
+        0.0,
+        50.69104517778595,
+        131.52547539085,
+        205.50665005787965,
+        243.3779124559083
+      ],
+      "hyps_integral": 0.5377942129219793,
+      "slope_deg_p10_p50_p90_p99_max": [
+        3.761894905650484,
+        16.41492398118091,
+        23.119207142605813,
+        25.915234995584555,
+        28.930139667208984
+      ],
+      "slope_hist_fraction": [
+        0.13752789882027847,
+        0.14146030396428952,
+        0.4503135295993198,
+        0.2706982676161122,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "laplacian_per_m_p10_p50_p90": [
+        -0.0030109477079580224,
+        6.244330331895075e-05,
+        0.002805116889834051
+      ],
+      "local_relief_m_p10_p50_p90": {
+        "5": [
+          50.86190209552152,
+          90.82496186914499,
+          119.74693632559038
+        ],
+        "16": [
+          139.61452692237154,
+          169.38922743493694,
+          211.47680190654498
+        ],
+        "32": [
+          169.58967716179066,
+          207.44382072303802,
+          227.28856661242733
+        ]
+      },
+      "nearflat_lt0p5deg_fraction": 0.0011690934211924754,
+      "largest_4connected_nearflat_component_cells": 8
+    },
+    "raw_d8": {
+      "raw_or_conditioned_outlet_area_fraction": 0.2684461805555555,
+      "outlet_cell_fraction": 0.28345201402912107,
+      "interior_stops": 15,
+      "branch_cells": 584,
+      "pit_area_m2": 6635724.721261055,
+      "area_m2": 9070726.643598616,
+      "max_accum_m2": 1517693.1949250295,
+      "stream_thresholds": {
+        "250000": {
+          "length_km": 5.464588743029759,
+          "drainage_density_km_per_km2": 0.6024422251646424,
+          "confluence_cells": 2,
+          "source_nodes": 17,
+          "max_strahler": 2
+        },
+        "1000000": {
+          "length_km": 0.10711258234895984,
+          "drainage_density_km_per_km2": 0.011808599967517621,
+          "confluence_cells": 0,
+          "source_nodes": 2,
+          "max_strahler": 1
+        },
+        "4000000": {
+          "length_km": 0.0,
+          "drainage_density_km_per_km2": 0.0,
+          "confluence_cells": 0,
+          "source_nodes": 0,
+          "max_strahler": 0
+        }
+      }
+    },
+    "conditioned_d8": {
+      "raw_or_conditioned_outlet_area_fraction": 1.0,
+      "outlet_cell_fraction": 1.0,
+      "interior_stops": 0,
+      "branch_cells": 605,
+      "pit_area_m2": 0.0,
+      "area_m2": 9070726.643598616,
+      "max_accum_m2": 3899054.2099192655,
+      "stream_thresholds": {
+        "250000": {
+          "length_km": 10.489961799785007,
+          "drainage_density_km_per_km2": 1.1564632263709513,
+          "confluence_cells": 3,
+          "source_nodes": 9,
+          "max_strahler": 2
+        },
+        "1000000": {
+          "length_km": 5.950401492025478,
+          "drainage_density_km_per_km2": 0.6560005306989147,
+          "confluence_cells": 1,
+          "source_nodes": 4,
+          "max_strahler": 2
+        },
+        "4000000": {
+          "length_km": 0.0,
+          "drainage_density_km_per_km2": 0.0,
+          "confluence_cells": 0,
+          "source_nodes": 0,
+          "max_strahler": 0
+        }
+      }
+    },
+    "raw_terminal": {
+      "terminal_cross_divide_interior": 11,
+      "terminal_cross_divide_outside_2grid_band": 0,
+      "terminal_cross_max_source_divide_distance_m": 27.386551950694184,
+      "unique_boundary_destinations": 384
+    },
+    "conditioned_terminal": {
+      "terminal_cross_divide_interior": 10,
+      "terminal_cross_divide_outside_2grid_band": 0,
+      "terminal_cross_max_source_divide_distance_m": 12.650561559941707,
+      "unique_boundary_destinations": 384
+    },
+    "fill": {
+      "changed_cell_count": 15,
+      "changed_cell_fraction": 0.0015942183016261027,
+      "changed_dual_area_fraction": 0.0016276041666666667,
+      "mean_fill_m_unweighted": 0.004355974306795505,
+      "mean_fill_m_dual_weighted": 0.00444719642498252,
+      "max_fill_m": 3.9023837183300003,
+      "topographic_capacity_m3": 40339.30310140546
+    },
+    "conditioned_graph_0p25km2": {
+      "segment_count": 8,
+      "sinuosity_p10_p50_p90": [
+        1.0,
+        1.0487963276003867,
+        1.0641293507525809
+      ],
+      "length_m_p10_p50_p90": [
+        291.4493958795661,
+        1178.7001666467602,
+        2346.9502864176366
+      ],
+      "junction_angle_count": 1,
+      "incoming_angle_deg_p10_p50_p90": [
+        11.309932474020227,
+        11.309932474020227,
+        11.309932474020227
+      ],
+      "junctions": [
+        {
+          "row": 25,
+          "col": 73,
+          "incoming_chord_deg": 11.309932474020227
+        }
+      ],
+      "chord_orientation_hist_22p5deg": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "optional_minimax_checks": {
+    "spill_monotonic_max_excess_m": 0.0,
+    "per_cell_bound_max_excess_m": 0.0,
+    "unchanged_cell_fill_max_increase_m": 0.0,
+    "weighted_mean_fill_le_lowering": true,
+    "no_filled_cells_outside_perturbation_support": true,
+    "rounding_in_lowering_max_m": 1.4058199049316045e-14
+  },
+  "optional_minimax_pass": true,
+  "wall_s": 4.6218463979967055,
+  "within_30s": true
+}
