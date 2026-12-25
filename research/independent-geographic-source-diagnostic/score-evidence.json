@@ -1,0 +1,106 @@
+{
+  "scope": "one previously unexamined source window, separate dry chalk-under-loess ecology, descriptive generalization not target proof",
+  "source_npy_sha256": "3d722572b0fe41d5643d3eb2e00b55395fd4df64475d66a517cfd53e3d54b1cb",
+  "D8": {
+    "relief_m": 220.35748291015625,
+    "slope_med_deg": 6.278487278402626,
+    "slope_p90_deg": 15.879790546616489,
+    "lap_p10_per_m": -0.002582375113964081,
+    "lap_p90_per_m": 0.002744941334724426,
+    "r5_m": 33.75128173828125,
+    "r16_m": 118.3697509765625,
+    "density025": 0.8940116578200284,
+    "density1": 0.18465027238910683,
+    "branches025": 1,
+    "fill_fraction": 0.0078106508875739646,
+    "mean_fill_m": 0.004499266133505917,
+    "max_fill_m": 2.21234130859375,
+    "raw_outlet": 0.23925781249999997
+  },
+  "PL": {
+    "raw": {
+      "outlet_fraction": 0.240966796875,
+      "stops": 20,
+      "streams": {
+        "250000": {
+          "density_km_km2": 0.6408878009072413,
+          "branches": 0,
+          "length_fractions": {
+            "NS": 0.2671350789309674,
+            "EW": 0.30356258969428107,
+            "same_sign_diag": 0.4293023313747515,
+            "opposite_sign_diag": 0.0
+          }
+        },
+        "1000000": {
+          "density_km_km2": 0.0984954172857836,
+          "branches": 0,
+          "length_fractions": {
+            "NS": 0.0,
+            "EW": 0.5530600149149022,
+            "same_sign_diag": 0.4469399850850977,
+            "opposite_sign_diag": 0.0
+          }
+        }
+      }
+    },
+    "conditioned": {
+      "outlet_fraction": 1.0,
+      "stops": 0,
+      "streams": {
+        "250000": {
+          "density_km_km2": 0.9318154730040067,
+          "branches": 1,
+          "length_fractions": {
+            "NS": 0.22548834128419923,
+            "EW": 0.3257053818549543,
+            "same_sign_diag": 0.4488062768608464,
+            "opposite_sign_diag": 0.0
+          }
+        },
+        "1000000": {
+          "density_km_km2": 0.17042148464465257,
+          "branches": 0,
+          "length_fractions": {
+            "NS": 0.13698946065576093,
+            "EW": 0.41096838196728275,
+            "same_sign_diag": 0.45204215737695613,
+            "opposite_sign_diag": 0.0
+          }
+        }
+      }
+    },
+    "fill_fraction": 0.009467455621301775,
+    "dual_mean_depth_not_true_PL_volume": 0.0051657408475875854,
+    "max_depth": 2.45660400390625
+  },
+  "spectral_rms": 20.287585268424618,
+  "spectral_bands_m2": [
+    0.0,
+    0.0,
+    103.38205884876815,
+    62.95385355553886,
+    30.324425982662795,
+    8.74462441184845,
+    1.7912451315193518,
+    0.14538239531510294,
+    0.0030709724293617583
+  ],
+  "nearflat_fraction": 0.0033136094674556214,
+  "largest_4connected_nearflat_cells": 2,
+  "train_regions": [
+    "central",
+    "south-holdout",
+    "north-holdout"
+  ],
+  "score": 2.1437661095203584,
+  "groups": {
+    "morphology": 1.5449253071300602,
+    "spectrum": 2.1437661095203584,
+    "drainage": 0.7028387581981922
+  },
+  "max_z": 3.182507110519492,
+  "max_z_feature": "logPSD5",
+  "old_CV_descriptive_p90": 1.759668477715806,
+  "within_CV_descriptive_p90": false
+}
