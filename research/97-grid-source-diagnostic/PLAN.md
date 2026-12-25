@@ -1,0 +1,2 @@
+# Fixed 3 km source-only diagnostic
+Before calculation, choose 12 nonoverlap 97x97 windows: each of 3 prior 256x256 source regions, start indices 0 and 159 on both axes. Same pitch, open perimeter, D8/flood and grid surface diagnostics. Calculate no generated geometry and no matching/selection after results. Additional planar-detrended Hann-windowed radial band powers only, no source phases or height samples exported. Same-scale descriptive source data for independent method design, not acceptance gates until declared before a new candidate.
