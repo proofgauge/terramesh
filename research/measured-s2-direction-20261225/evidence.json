@@ -1,0 +1,211 @@
+{
+  "status": "HOLD_NO_MEANINGFUL_DIRECTION_GAIN",
+  "sun": {
+    "old_actual": [
+      -0.7068465048217131,
+      -0.3713481785485278,
+      0.6020536096644705
+    ],
+    "new_center_true_az_deg": 180.0,
+    "same_center_true_alt_deg": 37.001423857872766,
+    "local_noon_declination_deg": -21.332603919905022,
+    "new_desired_common_ENU": [
+      0.00034276163436474326,
+      -0.7986248976296582,
+      0.6018290084405038
+    ],
+    "new_expected_shader_common_ENU": [
+      0.00034285323651990577,
+      -0.7986249033646078,
+      0.6018290007780691
+    ],
+    "new_expected_sun_rotation_rad": 3.1411633491516113,
+    "new_expected_sun_elevation_rad": 0.6457893252372742,
+    "new_common_az_deg": 179.97540266756596,
+    "new_common_alt_deg": 37.00100279069707,
+    "source_camera_to_sun_horizontal_angle_deg_low": [
+      27.715595572345784,
+      90.02459733243407
+    ]
+  },
+  "views": [
+    {
+      "view": "high",
+      "stable_ground": 54409,
+      "common_usable": 54409,
+      "offset_m_minmax": [
+        0.02006103515625,
+        0.021953125
+      ],
+      "source_hemisphere": true,
+      "data": [
+        {
+          "tag": "old",
+          "cosine": {
+            "n": 54409,
+            "min": 0.20324847161418647,
+            "p10": 0.43596568353320125,
+            "p50": 0.6179836706160358,
+            "p90": 0.775716967194512,
+            "max": 0.9017387542989816,
+            "spread_p90_p10": 0.33975128366131074,
+            "stop_p90_p10": 0.8313157783184341
+          },
+          "source_nonpositive_count": 0,
+          "geom_backface": 0,
+          "finite_mesh_cast_shadow": 0,
+          "ambiguous": 0,
+          "ambiguous_fraction": 0.0,
+          "direct_shadow_fraction": 0.0,
+          "visible_direct_common": {
+            "n": 54409,
+            "min": 0.20324847161418647,
+            "p10": 0.43596568353320125,
+            "p50": 0.6179836706160358,
+            "p90": 0.775716967194512,
+            "max": 0.9017387542989816,
+            "spread_p90_p10": 0.33975128366131074,
+            "stop_p90_p10": 0.8313157783184341
+          },
+          "common_shadow_fraction": 0.0,
+          "adjacent_pairs": 107504,
+          "adjacent_abs_delta_p50_p90": [
+            0.015623496884773047,
+            0.05651981254248075
+          ]
+        },
+        {
+          "tag": "new",
+          "cosine": {
+            "n": 54409,
+            "min": 0.0859967224506964,
+            "p10": 0.40110496809131885,
+            "p50": 0.625731009941606,
+            "p90": 0.7642939987334622,
+            "max": 0.9026790832059511,
+            "spread_p90_p10": 0.3631890306421433,
+            "stop_p90_p10": 0.9301478667977333
+          },
+          "source_nonpositive_count": 0,
+          "geom_backface": 1,
+          "finite_mesh_cast_shadow": 0,
+          "ambiguous": 0,
+          "ambiguous_fraction": 0.0,
+          "direct_shadow_fraction": 1.8379312246135748e-05,
+          "visible_direct_common": {
+            "n": 54409,
+            "min": 0.0,
+            "p10": 0.40110496809131885,
+            "p50": 0.625731009941606,
+            "p90": 0.7642939987334622,
+            "max": 0.9026790832059511,
+            "spread_p90_p10": 0.3631890306421433,
+            "stop_p90_p10": 0.9301478667977333
+          },
+          "common_shadow_fraction": 1.8379312246135748e-05,
+          "adjacent_pairs": 107504,
+          "adjacent_abs_delta_p50_p90": [
+            0.014881861021870252,
+            0.045627411382936696
+          ]
+        }
+      ],
+      "change_spread": 0.023437746980832563,
+      "change_stops": 0.09883208847929925,
+      "change_shadow_fraction": 1.8379312246135748e-05,
+      "meaningful_low_criterion": false,
+      "no_contrast_regression": true
+    },
+    {
+      "view": "low",
+      "stable_ground": 8715,
+      "common_usable": 8715,
+      "offset_m_minmax": [
+        0.0201220703125,
+        0.0278125
+      ],
+      "source_hemisphere": true,
+      "data": [
+        {
+          "tag": "old",
+          "cosine": {
+            "n": 8715,
+            "min": 0.4549021815290716,
+            "p10": 0.621108565141944,
+            "p50": 0.6907510416734388,
+            "p90": 0.8053610608790759,
+            "max": 0.9126084278296265,
+            "spread_p90_p10": 0.18425249573713187,
+            "stop_p90_p10": 0.37479025700563773
+          },
+          "source_nonpositive_count": 0,
+          "geom_backface": 0,
+          "finite_mesh_cast_shadow": 0,
+          "ambiguous": 0,
+          "ambiguous_fraction": 0.0,
+          "direct_shadow_fraction": 0.0,
+          "visible_direct_common": {
+            "n": 8715,
+            "min": 0.4549021815290716,
+            "p10": 0.621108565141944,
+            "p50": 0.6907510416734388,
+            "p90": 0.8053610608790759,
+            "max": 0.9126084278296265,
+            "spread_p90_p10": 0.18425249573713187,
+            "stop_p90_p10": 0.37479025700563773
+          },
+          "common_shadow_fraction": 0.0,
+          "adjacent_pairs": 15789,
+          "adjacent_abs_delta_p50_p90": [
+            0.0024337188228552575,
+            0.010677657036531476
+          ]
+        },
+        {
+          "tag": "new",
+          "cosine": {
+            "n": 8715,
+            "min": 0.23266339325693902,
+            "p10": 0.47349084570278355,
+            "p50": 0.6058171418789688,
+            "p90": 0.711127139819764,
+            "max": 0.8371442637137556,
+            "spread_p90_p10": 0.2376362941169805,
+            "stop_p90_p10": 0.5867709836434893
+          },
+          "source_nonpositive_count": 0,
+          "geom_backface": 0,
+          "finite_mesh_cast_shadow": 0,
+          "ambiguous": 0,
+          "ambiguous_fraction": 0.0,
+          "direct_shadow_fraction": 0.0,
+          "visible_direct_common": {
+            "n": 8715,
+            "min": 0.23266339325693902,
+            "p10": 0.47349084570278355,
+            "p50": 0.6058171418789688,
+            "p90": 0.711127139819764,
+            "max": 0.8371442637137556,
+            "spread_p90_p10": 0.2376362941169805,
+            "stop_p90_p10": 0.5867709836434893
+          },
+          "common_shadow_fraction": 0.0,
+          "adjacent_pairs": 15789,
+          "adjacent_abs_delta_p50_p90": [
+            0.003348556840581607,
+            0.012163590459512985
+          ]
+        }
+      ],
+      "change_spread": 0.053383798379848635,
+      "change_stops": 0.2119807266378516,
+      "change_shadow_fraction": 0.0,
+      "meaningful_low_criterion": false,
+      "no_contrast_regression": true
+    }
+  ],
+  "finite_mesh_shadow_only": true,
+  "sky_BSDF_unknown": true,
+  "no_render": true,
+  "elapsed_s": 4.631993068993324
+}
