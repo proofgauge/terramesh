@@ -1,0 +1,29 @@
+{
+  "source_GLb_SHA": "a9aecccf85bcb002278c7b8865033bcfe8a274a5a9de0020a4a2c9b5b75e08b0",
+  "geometry_exact": true,
+  "eye_ENU": [
+    9500.0,
+    -3500.0,
+    -438.6513671875
+  ],
+  "ground_z": -463.6513671875,
+  "camera_az_el_deg": [
+    0,
+    -5
+  ],
+  "horizontal_fov_deg": 55,
+  "sun_az_alt_deg": [
+    105,
+    27
+  ],
+  "exposure": -3.8,
+  "material": "authored slope/rock variation/bump only; not measured geology",
+  "foreground_rock_count": 117,
+  "rock_scale_m": "authored 0.48\u20131.13, actual terrain anchored",
+  "render_size": [
+    320,
+    180
+  ],
+  "samples": 8,
+  "CPU_threads": 2
+}
