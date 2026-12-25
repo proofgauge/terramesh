@@ -1,0 +1,238 @@
+{
+  "status": "HOLD",
+  "reason": "actual attempted step7 rejected because cumulative maximum erosion exceeds locked 120m cap; no accepted final16-step terrain",
+  "step_attempted": 7,
+  "accepted_prefix_steps": 6,
+  "final_array_is_rejected_step7": true,
+  "seed": 20261225,
+  "units_pass": true,
+  "exit": 1,
+  "shape": [
+    640,
+    640
+  ],
+  "dx_m": 31.372549019607842,
+  "xy_formula": "(index-192)*dx",
+  "inner_slice": [
+    192,
+    448
+  ],
+  "wider_slice": [
+    128,
+    512
+  ],
+  "cameras": [
+    {
+      "x": 4000.0,
+      "y": 600.0,
+      "z": 95.23241362517157,
+      "pitch_deg": -4.0
+    },
+    {
+      "x": 4000.0,
+      "y": 600.0,
+      "z": 145.23241362517157,
+      "pitch_deg": -8.0
+    }
+  ],
+  "source_sha256": "72d2a3ee603f3c182b1156213685c573bb99971ba2eeafafc2abffe8e15a4ca0",
+  "binary_sha256": "c2a6ad3915c93265555851222efa5305cf5b22a90b9ea50e7a95867b3791da43",
+  "plan_sha256": "d0efb03346dd0f4e986e6b14807472e30fd7a6422054feecf7c1944cc87ce640",
+  "readback_sha256": "c23dfc44ac77f745e8fa3f1b802fe34fab9f8c75e12cf794cde94558a3bd669a",
+  "step_log_sha256": "48eb997c432c661c1ced76bbbb8084793a9a544c9c935465a4b380827998ccc6",
+  "actual_initial": {
+    "bin_sha256": "8a0a7f81dd780b1fedc54f5fdc8c41e86528c80e40b54f4defd76bf57041c273",
+    "npy_sha256": "e05ddae9cc21ffff42cbb96f497cb47fe08fdf9a929f97e9ed7f1fcdb27e8291",
+    "data_sha256": "8a0a7f81dd780b1fedc54f5fdc8c41e86528c80e40b54f4defd76bf57041c273",
+    "shape": [
+      640,
+      640
+    ],
+    "minmax_m": [
+      -299.7050161779664,
+      617.1265501172443
+    ]
+  },
+  "actual_final_rejected": {
+    "bin_sha256": "3c716756c0476726e360f689165acb02cc3b8ec93d3a201242f4f43275993319",
+    "npy_sha256": "e41ee8b8aa0dc147e62817437bf5541c5eada27ffef907d1ee5a2056948af7e6",
+    "data_sha256": "3c716756c0476726e360f689165acb02cc3b8ec93d3a201242f4f43275993319",
+    "shape": [
+      640,
+      640
+    ],
+    "minmax_m": [
+      -299.7050161779664,
+      616.6927521583099
+    ]
+  },
+  "all_finite": true,
+  "all_no_rise": true,
+  "outer_boundary_bytes_exact": true,
+  "recomputed_cumulative_max_m": 121.97690733671287,
+  "max_index_yx": [
+    286,
+    58
+  ],
+  "max_world_xy_m": [
+    -4203.921568627451,
+    2949.0196078431372
+  ],
+  "recomputed_cumulative_mean_m": 2.0539472347704484,
+  "recomputed_removed_volume_m3": 825449696.0602394,
+  "volume_relative_difference": 0.0,
+  "generator_wall_s": 3.17,
+  "cpu_user_s": 2.96,
+  "cpu_sys_s": 0.18,
+  "virtual_memory_cap_kib": 262144,
+  "per_step": [
+    {
+      "units_pass": true
+    },
+    {
+      "step": 1,
+      "fill_changed_fraction": 0.0860107421875,
+      "fill_mean_m": 0.6395557468497451,
+      "fill_max_m": 60.75482488992904,
+      "ponded_cells": 35230,
+      "conditioned_area_residual": 3.3717274857103607e-15,
+      "implicit_residual_m": 9.103828801926284e-14,
+      "max_erosion_m": 23.893472925822138,
+      "mean_erosion_m": 0.2898777104867158,
+      "volume_removed_m3": 116497378.29932082,
+      "volume_relative_residual": 1.2261982022654324e-15,
+      "conditional_export_ledger_residual": 8.750082419262828e-17,
+      "cumulative_max_erosion_m": 23.893472925822138,
+      "cumulative_mean_erosion_m": 0.2898777104867158,
+      "cumulative_volume_m3": 116497378.29932082,
+      "cumulative_volume_residual": 3.5787274990989294e-17,
+      "physics_caps": true,
+      "elapsed_s": 0.894940532
+    },
+    {
+      "step": 2,
+      "fill_changed_fraction": 0.0779931640625,
+      "fill_mean_m": 0.6056186014793218,
+      "fill_max_m": 60.64525705355527,
+      "ponded_cells": 31946,
+      "conditioned_area_residual": 4.0366730767624135e-15,
+      "implicit_residual_m": 8.79296635503124e-14,
+      "max_erosion_m": 21.2102956439946,
+      "mean_erosion_m": 0.2871672275379651,
+      "volume_removed_m3": 115408077.03181636,
+      "volume_relative_residual": 1.050022469664901e-15,
+      "conditional_export_ledger_residual": 1.2199300383077656e-16,
+      "cumulative_max_erosion_m": 44.425200582147326,
+      "cumulative_mean_erosion_m": 0.5770449380246809,
+      "cumulative_volume_m3": 231905455.33113718,
+      "cumulative_volume_residual": 5.490567613702612e-17,
+      "physics_caps": true,
+      "elapsed_s": 1.193715385
+    },
+    {
+      "step": 3,
+      "fill_changed_fraction": 0.06851806640625,
+      "fill_mean_m": 0.5647946183374144,
+      "fill_max_m": 60.64525705355527,
+      "ponded_cells": 28065,
+      "conditioned_area_residual": 3.779080889072134e-15,
+      "implicit_residual_m": 9.459100169806334e-14,
+      "max_erosion_m": 19.556147734635573,
+      "mean_erosion_m": 0.2885629673726591,
+      "volume_removed_m3": 115969003.33158866,
+      "volume_relative_residual": 6.021836799032862e-16,
+      "conditional_export_ledger_residual": 4.216164126849431e-17,
+      "cumulative_max_erosion_m": 62.187350243610794,
+      "cumulative_mean_erosion_m": 0.86560790539734,
+      "cumulative_volume_m3": 347874458.66272587,
+      "cumulative_volume_residual": 2.7022786535297417e-17,
+      "physics_caps": true,
+      "elapsed_s": 1.566206989
+    },
+    {
+      "step": 4,
+      "fill_changed_fraction": 0.0619580078125,
+      "fill_mean_m": 0.5379630258534525,
+      "fill_max_m": 60.64525705355527,
+      "ponded_cells": 25378,
+      "conditioned_area_residual": 4.117998920669128e-15,
+      "implicit_residual_m": 9.325873406851315e-14,
+      "max_erosion_m": 20.547209092406845,
+      "mean_erosion_m": 0.29148019967533356,
+      "volume_removed_m3": 117141393.9737703,
+      "volume_relative_residual": 5.492742248581587e-15,
+      "conditional_export_ledger_residual": 1.1664747990361204e-16,
+      "cumulative_max_erosion_m": 77.96737456839116,
+      "cumulative_mean_erosion_m": 1.1570881050726736,
+      "cumulative_volume_m3": 465015852.6364962,
+      "cumulative_volume_residual": 3.91167181340754e-17,
+      "physics_caps": true,
+      "elapsed_s": 1.869232406
+    },
+    {
+      "step": 5,
+      "fill_changed_fraction": 0.05685546875,
+      "fill_mean_m": 0.5164818060404703,
+      "fill_max_m": 60.64525705355527,
+      "ponded_cells": 23288,
+      "conditioned_area_residual": 3.879742441191754e-15,
+      "implicit_residual_m": 8.165690346118026e-14,
+      "max_erosion_m": 18.099673130453155,
+      "mean_erosion_m": 0.29486897179005905,
+      "volume_removed_m3": 118503289.18936487,
+      "volume_relative_residual": 1.695650161320055e-15,
+      "conditional_export_ledger_residual": 4.8812031656206096e-17,
+      "cumulative_max_erosion_m": 92.21528844848712,
+      "cumulative_mean_erosion_m": 1.4519570768627326,
+      "cumulative_volume_m3": 583519141.825861,
+      "cumulative_volume_residual": 3.9103092670931775e-17,
+      "physics_caps": true,
+      "elapsed_s": 2.209574388
+    },
+    {
+      "step": 6,
+      "fill_changed_fraction": 0.05237060546875,
+      "fill_mean_m": 0.4975214788541995,
+      "fill_max_m": 60.64525705355527,
+      "ponded_cells": 21451,
+      "conditioned_area_residual": 4.079327504243317e-15,
+      "implicit_residual_m": 8.781864124784988e-14,
+      "max_erosion_m": 22.583287196696205,
+      "mean_erosion_m": 0.2988566824663293,
+      "volume_removed_m3": 120105888.56970938,
+      "volume_relative_residual": 1.5609526067146266e-15,
+      "conditional_export_ledger_residual": 5.652069631950739e-17,
+      "cumulative_max_erosion_m": 107.80813412589931,
+      "cumulative_mean_erosion_m": 1.750813759329062,
+      "cumulative_volume_m3": 703625030.3955704,
+      "cumulative_volume_residual": 2.986386879663515e-17,
+      "physics_caps": true,
+      "elapsed_s": 2.613749426
+    },
+    {
+      "step": 7,
+      "fill_changed_fraction": 0.048662109375,
+      "fill_mean_m": 0.483255802406168,
+      "fill_max_m": 60.64525705355527,
+      "ponded_cells": 19932,
+      "conditioned_area_residual": 3.9985085890163416e-15,
+      "implicit_residual_m": 8.815170815523743e-14,
+      "max_erosion_m": 18.570525536053665,
+      "mean_erosion_m": 0.30313347544139335,
+      "volume_removed_m3": 121824665.66466904,
+      "volume_relative_residual": 3.7729370476449984e-15,
+      "conditional_export_ledger_residual": 9.334991143970639e-17,
+      "cumulative_max_erosion_m": 121.97690733671287,
+      "cumulative_mean_erosion_m": 2.0539472347704555,
+      "cumulative_volume_m3": 825449696.0602394,
+      "cumulative_volume_residual": 3.991222752187949e-17,
+      "physics_caps": false,
+      "elapsed_s": 3.151589832
+    }
+  ],
+  "metric_status": "not an accepted final; root may diagnose actual rejected array only",
+  "LOS_status": "not run, physics gate failed",
+  "rendered": false,
+  "pushed": false,
+  "retry": false
+}
