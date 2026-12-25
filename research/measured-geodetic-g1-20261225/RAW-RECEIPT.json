@@ -1,0 +1,92 @@
+{
+  "geometry_sha": "adb07cac90efeded104f77c41af388e7e534f641b6bdc5fa1b58b9d733747426",
+  "glb_sha256": "a9aecccf85bcb002278c7b8865033bcfe8a274a5a9de0020a4a2c9b5b75e08b0",
+  "glb_bytes": 20551440,
+  "positions_indices_normals_exact": true,
+  "source_sha": "5f02b244262667c1cf0c6f3f55f0c75b96eb3db1ff388b7bc782e62f38d40c21",
+  "plan_sha": "1953866666c7ff005e01c70097f8d339faf02381f59b80957ac27270f52776dc",
+  "source_file_sha": "788b099073513dd1f4f07551738cc5ebbeca103898c0e5b36effff4639ffa8da",
+  "old_geometry": "4131cffe5ac5e7f056d9b7e27ae67eec076140d625284ea2f462e0c3905692bd",
+  "old_glb": "9d5a8a4e23784b2895decef5b334ceaa24a7ccdf2333511e2c2cd5da63196c80",
+  "datum": {
+    "grid_sha": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+    "grid_bytes": 4153000,
+    "grid_header": [
+      -90.0,
+      -180.0,
+      0.25,
+      0.25,
+      721,
+      1440
+    ],
+    "operation": "axis order change (2D) + Inverse of WGS 84 to EGM96 height (1) + axis order change (2D)",
+    "pipeline": "proj=pipeline step proj=unitconvert xy_in=deg xy_out=rad step proj=vgridshift grids=us_nga_egm96_15.tif multiplier=1 step proj=unitconvert xy_in=rad xy_out=deg",
+    "operation_accuracy_m": 1.0,
+    "grid_alias": "us_nga_egm96_15.tif",
+    "grid_url": "https://cdn.proj.org/us_nga_egm96_15.tif",
+    "PROJ": "9.6.0",
+    "pyproj": "3.7.1",
+    "network": false
+  },
+  "frame": {
+    "origin_lonlat": [
+      35.300555555555555,
+      31.666388888888893
+    ],
+    "origin_H_m": 463.0,
+    "origin_ellipsoidal_h_m": 482.7335484189634,
+    "eye_ellipsoidal_h_m": 602.7335484189634,
+    "actual_eye_ENU": [
+      -4.1676884166008676e-10,
+      -5.070361908110499e-10,
+      120.00000000045037
+    ],
+    "represented_eye": [
+      0.0,
+      0.0,
+      120.0
+    ],
+    "max_eye_error_m": 5.070361908110499e-10,
+    "vertical_output_angle_drift_max_deg": 0.0,
+    "geoid_independent_max_abs_m": 4.263256414560601e-14,
+    "ecef_analytic_max_abs_m": 0.0,
+    "inverse_lonlat_max_abs_deg": 1.0658141036401503e-14,
+    "inverse_H_max_abs_m": 1.5178329704212956e-09
+  },
+  "topology": {
+    "vertices": 430794,
+    "faces": 850786,
+    "boundary_edges": 10800,
+    "edges": 1281579,
+    "euler": 1,
+    "vertex_link_components": 430794,
+    "min_projected_area_m2": 403.74185276031494,
+    "min_area_m2": 405.367808792404
+  },
+  "source_H_native_exact": true,
+  "F_exact": true,
+  "raw_H_dtype": "int16",
+  "raw_H_minmax": [
+    -423,
+    1053
+  ],
+  "raw_H_negative": 44828,
+  "geoid_N_minmax": [
+    18.22039924621589,
+    21.074477094014412
+  ],
+  "parity": {
+    "vertical_output_angle_drift_max_deg": 7.105427357601002e-15,
+    "geoid_independent_max_abs_m": 2.1316282072803006e-13,
+    "ecef_analytic_max_abs_m": 0.0,
+    "inverse_lonlat_max_abs_deg": 8.526512829121202e-14,
+    "inverse_H_max_abs_m": 6.048594514140859e-09
+  },
+  "quantization": {
+    "f32_coordinate_max_abs_m": 0.0039061731658875942,
+    "roundtrip_orthometric_H_from_f32_max_abs_m": 6.913289996646199e-05
+  },
+  "max_positive_camera_depth_m": 66506.85034373058,
+  "far_clip_m": 100000.0,
+  "elapsed_s": 4.861334945002454
+}
