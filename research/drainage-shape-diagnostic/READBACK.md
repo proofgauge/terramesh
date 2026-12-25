@@ -17,3 +17,13 @@ priority fill determine these diagnostic values; no exact actual
 river geometry or individual drainage observed in field, no
 geographic shape copied. Extra diagnostic only; NOT a new T5 gate
 or posthoc parameter fit.
+
+Additional rejected T5 step7 read-only diagnostic (same code/threshold,
+no solver rerun): 111 segments, median sinuosity1.110, median length598m,
+21 qualified joining angles, median90.0° with p10 51.34°, p90 123.69°.
+Compared to reference 99–105 segments, med sinuosity1.104–1.136 and
+median incoming angles~79–80°, the distinct physical erosion route
+shows improved branch-form statistics relative to T3. It does not
+pass the separately preregistered physical/relief/density gates,
+and source orientation distributions still differ, no visual claim.
+The T5 result remains rejected, no render or acceptance.
