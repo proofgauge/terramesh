@@ -1,0 +1,93 @@
+{
+  "source": "Native NASADEM point samples; EGM96 elevations, contemporary radar plus auxiliary fills; not ancient reconstruction.",
+  "nasa_original_doi": "10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001",
+  "distribution_doi": "10.5069/G93T9FD9",
+  "original_license": "CC0 per NASA LP DAAC",
+  "license_confirmation": "https://forum.earthdata.nasa.gov/viewtopic.php?t=5421",
+  "distribution_metadata": "https://portal.opentopography.org/datasetMetadata?otCollectionID=OT.032021.4326.2",
+  "accessed": "2026-12-25",
+  "collection": "NASADEM_HGT.001",
+  "survey": "SRTM 2000-02-11 to 2000-02-21, subsequent auxiliary fills/reprocessing, unknown per-pixel vintage",
+  "archaeology_caution": "Modern road/drainage modifications documented near fixed Bir el-Umdan center (DOI 10.3390/land13101679); no actual pixel identification or editing; not historical reconstruction.",
+  "source_data_private": true,
+  "source_sha256": "5f02b244262667c1cf0c6f3f55f0c75b96eb3db1ff388b7bc782e62f38d40c21",
+  "source_dimensions": [
+    3601,
+    3601
+  ],
+  "window_col_row_width_height": [
+    854,
+    947,
+    609,
+    513
+  ],
+  "geo_transform": [
+    34.99986111111111,
+    0.0002777777777777778,
+    0.0,
+    32.00013888888889,
+    0.0,
+    -0.0002777777777777778
+  ],
+  "source_area_or_point": "Point",
+  "native_dtype": "int16",
+  "nodata_value": -32768,
+  "invalid_count": 0,
+  "mask_flags": 8,
+  "mask_is_validity_not_fill_origin": true,
+  "pixel_fill_provenance": "unknown; single DEM band, no auxiliary source map",
+  "auxiliary_water_and_source_masks": "NUM source-index and SWB water-mask absent/unaudited; negative elevations retained, no water classification",
+  "native_lonlat_bounds": [
+    35.23722222222222,
+    31.594722222222224,
+    35.40611111111111,
+    31.736944444444447
+  ],
+  "horizontal_source_epsg": 4326,
+  "utm_origin_m": [
+    720109.7122289033,
+    3505754.061643758
+  ],
+  "center_lonlat_deg": [
+    35.32163888888889,
+    31.66597222222222
+  ],
+  "horizontal_crs_epsg": 32636,
+  "local_glb_axis": "X=easting-E0, Y=EGM96_height, Z=-(northing-N0); metres; no exaggeration",
+  "vertical_crs_epsg": 5773,
+  "vertical_origin_m": 0.0,
+  "resampled": false,
+  "vertical_error_m": 0.0,
+  "max_xy_float32_error_m": 0.0002441393444314599,
+  "vertices": 312417,
+  "triangles": 622592,
+  "open_boundary_edges": 2240,
+  "euler_disk": 1,
+  "min_projected_face_area_m2": 405.5036096572876,
+  "min_surface_face_area_m2": 405.5037417411804,
+  "vertical_minmax_m": [
+    -406,
+    739
+  ],
+  "local_xy_bbox_m": [
+    -8166.78857421875,
+    -8067.07373046875,
+    8184.8193359375,
+    8043.0966796875
+  ],
+  "safe_rectangle_m": [
+    -7843.388671875,
+    -7726.62060546875,
+    7836.95947265625,
+    7701.7919921875
+  ],
+  "xy_projection_transform": "EPSG4326 to EPSG32636 (always_xy; horizontal only)",
+  "core_8km_native_sample_count": 78833,
+  "core_2km_native_sample_count": 4933,
+  "no_vertical_exaggeration": true,
+  "glb_sha256": "68d9e4f5f39360295e067f3807fde33bd97c6e459d954b055e29d308cccdff2d",
+  "glb_bytes": 14972772,
+  "positions_indices_normals_exact": true,
+  "geometry_npz_sha256": "01f4b37d9615b2b65d782d092cb92df354b5d56d9a27155eb5fafb3c9a8c4481",
+  "elapsed_s": 1.6101789929962251
+}

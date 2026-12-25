@@ -1,0 +1,26 @@
+18:42:34 | INFO: Data are loaded, start creating Blender stuff
+18:42:34 | INFO: Blender create Mesh node 0
+18:42:36 | INFO: glTF import finished in 1.94s
+Blender 4.3.2
+Fra:1 Mem:79.07M (Peak 79.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | NASADEM native measured surface
+Fra:1 Mem:122.10M (Peak 198.37M) | Time:00:01.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:121.91M (Peak 198.37M) | Time:00:01.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Failed to denoise, build has no OpenImageDenoise support
+Fra:1 Mem:121.91M (Peak 198.37M) | Time:00:01.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:121.91M (Peak 198.37M) | Time:00:01.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:121.91M (Peak 198.37M) | Time:00:01.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:122.00M (Peak 198.37M) | Time:00:01.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:122.00M (Peak 198.37M) | Time:00:01.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Failed to denoise, build has no OpenImageDenoise support
+Traceback (most recent call last):
+  File "/workspace/scratch/b94e5c6ce5d1/terramesh-measured-nasadem-private-20261225/render.py", line 60, in <module>
+    t=time.monotonic();bpy.ops.render.render(write_still=True);r['render_s']=time.monotonic()-t;r['sha256']=sha(root/(r['name']+'.png'))
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/modules/bpy/ops.py", line 109, in __call__
+    ret = _op_call(self.idname_py(), kw)
+RuntimeError: Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Blender quit

@@ -1,0 +1,3 @@
+# Measured terrain asset (technical geometry GO, art HOLD)
+
+Verified independent source-based 312,417 native points/622,592 triangles, z exact in metres, no interpolation or exaggeration. Private user delivery bundle GLB+provenance+actual two preview images SHA256 2691bbcc1e7b29592e71446a0e2c58cb7153e2a725af4cff1a35d2f58c7ca0df. Source elevation and derived GLB not posted to this public branch. This separate mode uses authorized CC0 contemporary NASADEM; does not modify default procedural generator. Original render error and denoise-disabled continuation preserved. Neutral model-like art not accepted, material work separately proposed. Ancient reconstruction or exact local modern-feature extraction is not claimed.
