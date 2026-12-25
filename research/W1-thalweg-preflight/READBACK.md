@@ -1,0 +1,9 @@
+# W1 protected thalweg preflight (HOLD, 2026-12-25 JST)
+
+One fixed original local candidate from `PLAN.md`, no DEM geometry or source phases imported. It evaluated 371 of 4,225 conceptual grid points (8.781%) in 0.035 s. 91 protected path heights matched intended bed in binary64 and binary32. All 90 intended D8 receivers passed the declared slope margin > 0.002, without overriding a receiver; independently recomputed 630 competing margins in each format (minima 0.0288130918791722 and 0.02881298674714255).
+
+However, for the actual frozen triangulation, all 24 intended diagonals absent from the mesh failed the strict PL midpoint descent test in both formats. Maximum rise above donor: 0.7325771196786839 m (binary64), 0.7325820922851562 m (binary32). Independent readback used exact dyadic Fraction midpoint comparisons and 65-digit Decimal slope comparisons from the stored heights, not the recorded summary. The geometric cause is the profile P at distance dx/sqrt(2) = 1.664294 m, above half the intended diagonal bed drop (0.931717 m). D8 success alone is not a physical mesh route certificate.
+
+**Rejected at the declared preflight.** No whole-grid terrain, actual full PL storage analysis, cross-section measurement, angle result, renderer, branch adoption, or parameter/profile/triangulation repair occurred. No historical or visual quality claim.
+
+Full evidence compressed for text transport only: `preflight-evidence.json.gz.b64`. Decode using Python standard library: `gzip.decompress(base64.b64decode(Path(...).read_text()))`; output SHA256 `1be7c6cf2acf61fce2078d8c419085d0d5f15598ebea9f5d03cf275542f13c3a`. Verify against the supplied digest before reading. PLAN SHA256 `39fd990dc3ca6e82c6204da7b8a614b4a88037904eacaa57b83d4767ed9b5994`; source SHA256 `701f9b40759b1ef74bf6bf35ada2f3f48ccca720c3cbc142743727d7fc9524e1`.
