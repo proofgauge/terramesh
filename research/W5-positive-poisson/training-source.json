@@ -1,0 +1,247 @@
+{
+  "source_only": true,
+  "source_spectral_sha256": "19e894b9f9cfb80a09d13afa1c077934f8b311b1dc74bb7d7a67a6b1497b152a",
+  "training_windows": 9,
+  "training_RMS_median_m": 25.81578783328898,
+  "training_plane_span_median_m": 148.444928982526,
+  "training_rms_q": [
+    21.286861789315317,
+    25.81578783328898,
+    36.91714113802864
+  ],
+  "training_plane_span_q": [
+    120.76555378132984,
+    148.444928982526,
+    194.22422176163678
+  ],
+  "holdout_windows": 18,
+  "holdout_rms_q": [
+    21.90401805728272,
+    27.447318555100615,
+    36.284777860462775
+  ],
+  "holdout_plane_span_q": [
+    74.30804189421607,
+    118.62232077103522,
+    231.09233977854504
+  ],
+  "holdout_previously_seen_aggregate": true,
+  "window_only_scalar_stats": [
+    {
+      "region": "central",
+      "row": 0,
+      "col": 0,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.051519111749086785,
+      "plane_span_m": 129.44989146051515
+    },
+    {
+      "region": "central",
+      "row": 0,
+      "col": 95,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.09756532540913293,
+      "plane_span_m": 222.13271709078933
+    },
+    {
+      "region": "central",
+      "row": 0,
+      "col": 191,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.05572341044419215,
+      "plane_span_m": 143.9737607302365
+    },
+    {
+      "region": "central",
+      "row": 95,
+      "col": 0,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.03547343740650993,
+      "plane_span_m": 86.02820306458861
+    },
+    {
+      "region": "central",
+      "row": 95,
+      "col": 95,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.06053831672475037,
+      "plane_span_m": 163.15017339303202
+    },
+    {
+      "region": "central",
+      "row": 95,
+      "col": 191,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.06695608033317074,
+      "plane_span_m": 187.24709792934866
+    },
+    {
+      "region": "central",
+      "row": 191,
+      "col": 0,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.05338605421650231,
+      "plane_span_m": 142.3342607910419
+    },
+    {
+      "region": "central",
+      "row": 191,
+      "col": 95,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.0696840953332165,
+      "plane_span_m": 148.444928982526
+    },
+    {
+      "region": "central",
+      "row": 191,
+      "col": 191,
+      "source_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "plane_magnitude": 0.06659298288788248,
+      "plane_span_m": 174.89327145285608
+    },
+    {
+      "region": "south-holdout",
+      "row": 0,
+      "col": 0,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.06761672484773257,
+      "plane_span_m": 181.30765490387768
+    },
+    {
+      "region": "south-holdout",
+      "row": 0,
+      "col": 95,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.08307763052809934,
+      "plane_span_m": 235.7196039701547
+    },
+    {
+      "region": "south-holdout",
+      "row": 0,
+      "col": 191,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.053063483635550295,
+      "plane_span_m": 148.56159906110634
+    },
+    {
+      "region": "south-holdout",
+      "row": 95,
+      "col": 0,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.03706200416123522,
+      "plane_span_m": 102.24373797288948
+    },
+    {
+      "region": "south-holdout",
+      "row": 95,
+      "col": 95,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.0973814466029886,
+      "plane_span_m": 250.95276802379007
+    },
+    {
+      "region": "south-holdout",
+      "row": 95,
+      "col": 191,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.052676653337463394,
+      "plane_span_m": 140.73908572586333
+    },
+    {
+      "region": "south-holdout",
+      "row": 191,
+      "col": 0,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.02463712193891882,
+      "plane_span_m": 65.4036668608585
+    },
+    {
+      "region": "south-holdout",
+      "row": 191,
+      "col": 95,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.03021115562497471,
+      "plane_span_m": 84.12361978203587
+    },
+    {
+      "region": "south-holdout",
+      "row": 191,
+      "col": 191,
+      "source_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "plane_magnitude": 0.043584504304547224,
+      "plane_span_m": 116.00710067642318
+    },
+    {
+      "region": "north-holdout",
+      "row": 0,
+      "col": 0,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.09592772825458434,
+      "plane_span_m": 229.10922655356947
+    },
+    {
+      "region": "north-holdout",
+      "row": 0,
+      "col": 95,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.0736963570186467,
+      "plane_span_m": 202.6691774995587
+    },
+    {
+      "region": "north-holdout",
+      "row": 0,
+      "col": 191,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.04301562545467031,
+      "plane_span_m": 105.29562220794529
+    },
+    {
+      "region": "north-holdout",
+      "row": 95,
+      "col": 0,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.035864347621056156,
+      "plane_span_m": 98.47080446108882
+    },
+    {
+      "region": "north-holdout",
+      "row": 95,
+      "col": 95,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.04092177417938371,
+      "plane_span_m": 104.22005350737757
+    },
+    {
+      "region": "north-holdout",
+      "row": 95,
+      "col": 191,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.024255016192146497,
+      "plane_span_m": 64.90582878716087
+    },
+    {
+      "region": "north-holdout",
+      "row": 191,
+      "col": 0,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.05307736158676928,
+      "plane_span_m": 121.23754086564726
+    },
+    {
+      "region": "north-holdout",
+      "row": 191,
+      "col": 95,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.03704561493175452,
+      "plane_span_m": 78.1242026227979
+    },
+    {
+      "region": "north-holdout",
+      "row": 191,
+      "col": 191,
+      "source_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "plane_magnitude": 0.077966694170395,
+      "plane_span_m": 202.44914582037555
+    }
+  ]
+}
