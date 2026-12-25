@@ -1,0 +1,262 @@
+{
+  "status": "TECHNICAL_RENDER_PASS",
+  "raw": [
+    {
+      "name": "high",
+      "raw_exr_sha": "f4e0c058459ebdd66db509979ddda4fdcbff189bdb0a3ff27608ed1805b554ce",
+      "display_png_sha": "b4c59bf7d248f2483cd019215e3f76227fd948fad6a5e79717483ddb151382f6",
+      "render_s": 3.2312529549963074,
+      "source_geometry_exact": true
+    },
+    {
+      "name": "low",
+      "raw_exr_sha": "4c68eaa55992096cced50f6776624a797ae545346a68863eb3c48df0c58887c4",
+      "display_png_sha": "603e6c3853c16d35645f05ff5e9b1e7f4341db952c426363e87ec03dc2457d15",
+      "render_s": 2.155360232995008,
+      "source_geometry_exact": true
+    }
+  ],
+  "checks": [
+    {
+      "exr": {
+        "version": 2,
+        "channels": [
+          "S1.Combined.A",
+          "S1.Combined.B",
+          "S1.Combined.G",
+          "S1.Combined.R",
+          "S1.Depth.Z",
+          "S1.IndexOB.X",
+          "S1.Position.X",
+          "S1.Position.Y",
+          "S1.Position.Z",
+          "S1.SourceNormal.A",
+          "S1.SourceNormal.B",
+          "S1.SourceNormal.G",
+          "S1.SourceNormal.R"
+        ],
+        "width": 320,
+        "height": 180,
+        "compression": "NONE",
+        "sha256": "f4e0c058459ebdd66db509979ddda4fdcbff189bdb0a3ff27608ed1805b554ce",
+        "bytes": 2999140
+      },
+      "ground": 57600,
+      "sky": 0,
+      "stable_ground": 54409,
+      "stable_sky": 0,
+      "transition": 3191,
+      "projection_error_px_max": 0.0,
+      "forward_Z_error_m_max": 0.000807020428510441,
+      "first_hit_error_m_max": 0.0032962892938583326,
+      "sky_Z_finite": 0,
+      "sky_Z_minmax": null,
+      "linear_luma": {
+        "n": 57600,
+        "p10": 6.272853694672584,
+        "p50": 8.659902893543244,
+        "p90": 10.959779374608992
+      },
+      "distance_bins": [
+        {
+          "range_m": [
+            0,
+            2000
+          ],
+          "distance": {
+            "n": 0
+          },
+          "linear_luma": {
+            "n": 0
+          }
+        },
+        {
+          "range_m": [
+            2000,
+            8000
+          ],
+          "distance": {
+            "n": 52635,
+            "p10": 4611.87009497418,
+            "p50": 5589.3326232783875,
+            "p90": 7218.512900602721
+          },
+          "linear_luma": {
+            "n": 52635,
+            "p10": 6.371026883249284,
+            "p50": 8.724793402385712,
+            "p90": 10.99666981809616
+          }
+        },
+        {
+          "range_m": [
+            8000,
+            20000
+          ],
+          "distance": {
+            "n": 1774,
+            "p10": 8025.031587410258,
+            "p50": 8143.305007182756,
+            "p90": 8370.322404953127
+          },
+          "linear_luma": {
+            "n": 1774,
+            "p10": 6.721460685491562,
+            "p50": 8.691687564134597,
+            "p90": 10.898147144327163
+          }
+        },
+        {
+          "range_m": [
+            20000,
+            40000
+          ],
+          "distance": {
+            "n": 0
+          },
+          "linear_luma": {
+            "n": 0
+          }
+        },
+        {
+          "range_m": [
+            40000,
+            null
+          ],
+          "distance": {
+            "n": 0
+          },
+          "linear_luma": {
+            "n": 0
+          }
+        }
+      ]
+    },
+    {
+      "exr": {
+        "version": 2,
+        "channels": [
+          "S1.Combined.A",
+          "S1.Combined.B",
+          "S1.Combined.G",
+          "S1.Combined.R",
+          "S1.Depth.Z",
+          "S1.IndexOB.X",
+          "S1.Position.X",
+          "S1.Position.Y",
+          "S1.Position.Z",
+          "S1.SourceNormal.A",
+          "S1.SourceNormal.B",
+          "S1.SourceNormal.G",
+          "S1.SourceNormal.R"
+        ],
+        "width": 320,
+        "height": 180,
+        "compression": "NONE",
+        "sha256": "4c68eaa55992096cced50f6776624a797ae545346a68863eb3c48df0c58887c4",
+        "bytes": 2999139
+      },
+      "ground": 32879,
+      "sky": 24721,
+      "stable_ground": 8715,
+      "stable_sky": 23787,
+      "transition": 25098,
+      "projection_error_px_max": 0.0,
+      "forward_Z_error_m_max": 0.0009720022171677556,
+      "first_hit_error_m_max": 0.005943019209098807,
+      "sky_Z_finite": 24721,
+      "sky_Z_minmax": [
+        10000000000.0,
+        10000000000.0
+      ],
+      "linear_luma": {
+        "n": 57600,
+        "p10": 4.719336308221817,
+        "p50": 7.7395140006542205,
+        "p90": 10.44500018623352
+      },
+      "distance_bins": [
+        {
+          "range_m": [
+            0,
+            2000
+          ],
+          "distance": {
+            "n": 7631,
+            "p10": 504.8675007458629,
+            "p50": 656.6386083389007,
+            "p90": 1435.5563377913074
+          },
+          "linear_luma": {
+            "n": 7631,
+            "p10": 8.481475596809386,
+            "p50": 9.585067883872986,
+            "p90": 11.11626110677719
+          }
+        },
+        {
+          "range_m": [
+            2000,
+            8000
+          ],
+          "distance": {
+            "n": 822,
+            "p10": 2903.0799146009963,
+            "p50": 3241.110420416772,
+            "p90": 4527.617287315806
+          },
+          "linear_luma": {
+            "n": 822,
+            "p10": 9.093256820278167,
+            "p50": 10.773842803239823,
+            "p90": 12.324900402259827
+          }
+        },
+        {
+          "range_m": [
+            8000,
+            20000
+          ],
+          "distance": {
+            "n": 0
+          },
+          "linear_luma": {
+            "n": 0
+          }
+        },
+        {
+          "range_m": [
+            20000,
+            40000
+          ],
+          "distance": {
+            "n": 262,
+            "p10": 26141.687998900714,
+            "p50": 26780.741546811118,
+            "p90": 28561.0474093248
+          },
+          "linear_luma": {
+            "n": 262,
+            "p10": 9.933883738136291,
+            "p50": 11.09215557346344,
+            "p90": 12.461355321159363
+          }
+        },
+        {
+          "range_m": [
+            40000,
+            null
+          ],
+          "distance": {
+            "n": 0
+          },
+          "linear_luma": {
+            "n": 0
+          }
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 20.173018565008533,
+  "art_unjudged": true
+}
