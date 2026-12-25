@@ -1,0 +1,51 @@
+{
+  "status": "PLANAR_GEOMETRY_AND_LOD_PASS",
+  "topology": {
+    "vertices": 430794,
+    "faces": 850786,
+    "boundary_edges": 10800,
+    "edges": 1281579,
+    "euler": 1,
+    "vertex_link_components": 430794,
+    "min_projected_area_m2": 405.5036096572876,
+    "min_area_m2": 405.5037417411804
+  },
+  "horizon": {
+    "outer_edges": 10800,
+    "clipped_edges": 2006,
+    "point_edges": 0,
+    "covered_edges": 2006,
+    "uncovered_edge_indices": [],
+    "exact_witness_count": 2066,
+    "planar_boundary_occluded": true,
+    "sufficiency": "represented f32 coordinates, fixed f64 camera transform/limits exact rationals; conservative whole-triangle closer by >1m; no epsilon in actual union"
+  },
+  "lod": {
+    "omitted_native_count": 6822991,
+    "matched_count": 6822991,
+    "unmatched_count": 0,
+    "unmatched_raw_view": 0,
+    "raw_interpolation_signed_m": {
+      "n": 6822991,
+      "min": -150.7490997314453,
+      "max": 193.49887084960938,
+      "rmse": 8.69753711241106,
+      "p95_abs": 19.125028610229492,
+      "mean": 0.0006427615298889577
+    },
+    "view_screen_error_px": {
+      "n": 2426366,
+      "min": 0.0,
+      "max": 3.038278835389949,
+      "rmse": 0.07733621197354855,
+      "p95_abs": 0.14843634801104147,
+      "mean": 0.037608589631713034
+    },
+    "screen_count": 2426366,
+    "precision_gate": true,
+    "no_extrapolation": true
+  },
+  "prior_curvature_HOLD_not_retested": true,
+  "elapsed_s": 25.859172262003995,
+  "no_render": true
+}
