@@ -1,0 +1,18 @@
+{
+  "official_registry": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+  "collection": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a",
+  "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=35.28,31.395,35.4,31.505&datetime=2025-08-07T08:16:20Z/2025-08-07T08:16:23Z&limit=5",
+  "method": "GET",
+  "auth": null,
+  "metadata_only": true,
+  "max_response_bytes": 1048576,
+  "http_status": 200,
+  "content_type": "application/geo+json; charset=utf-8",
+  "bytes": 272,
+  "sha256": "460948d4e33f19f82164885da8cfb955778686b4a8871f3896a8791fb33a709c",
+  "numberMatched": 0,
+  "numberReturned": 0,
+  "features": [],
+  "status": "METADATA_RECEIVED",
+  "elapsed_s": 4.784372633002931
+}
