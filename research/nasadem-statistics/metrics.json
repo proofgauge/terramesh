@@ -1,0 +1,1048 @@
+{
+  "method": "raw strict D8 versus separately priority-flood closed-boundary parent routing; no source terrain copied",
+  "wall_s": 12.016118979001476,
+  "results": {
+    "central-256": {
+      "source_npy_sha256": "57a37640ae49fed83ca2c39529b18132f9ba6001815841b7ae886dcef1f28d97",
+      "grid": [
+        256,
+        256
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 519.7412071228027,
+        "height_m_p0_p10_p50_p90_p100": [
+          57.723026275634766,
+          164.09925079345703,
+          322.84124755859375,
+          442.4224548339844,
+          577.4642333984375
+        ],
+        "hyps_integral": 0.48957549411921053,
+        "slope_deg_p10_p50_p90_p99_max": [
+          4.647586474878525,
+          11.188418019032177,
+          19.388935343752237,
+          27.14940025771738,
+          48.55779820851157
+        ],
+        "slope_hist_fraction": [
+          0.1165313720703125,
+          0.30548095703125,
+          0.4934844970703125,
+          0.0806884765625,
+          0.00372314453125,
+          9.1552734375e-05,
+          0.0
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.005201684975624085,
+          0.00020611461997032142,
+          0.0048070053219795225
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            39.784423828125,
+            63.5115966796875,
+            91.85310363769531
+          ],
+          "16": [
+            102.96187591552734,
+            137.29141235351562,
+            181.6573829650879
+          ],
+          "32": [
+            160.57754135131836,
+            201.74359703063965,
+            255.3018798828125
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 0.0006866455078125,
+        "largest_4connected_nearflat_component_cells": 2
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 0.1435755478662053,
+        "outlet_cell_fraction": 0.1502532958984375,
+        "interior_stops": 205,
+        "branch_cells": 13729,
+        "pit_area_m2": 54811164.936562866,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 1927627.8354479033,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 35.96552639064396,
+            "drainage_density_km_per_km2": 0.561961349853812,
+            "confluence_cells": 10,
+            "source_nodes": 93,
+            "max_strahler": 2
+          },
+          "1000000": {
+            "length_km": 2.3923085175196563,
+            "drainage_density_km_per_km2": 0.03737982058624464,
+            "confluence_cells": 0,
+            "source_nodes": 8,
+            "max_strahler": 1
+          },
+          "4000000": {
+            "length_km": 0.0,
+            "drainage_density_km_per_km2": 0.0,
+            "confluence_cells": 0,
+            "source_nodes": 0,
+            "max_strahler": 0
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 13922,
+        "pit_area_m2": 0.0,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 23587727.79700117,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 84.45730125123913,
+            "drainage_density_km_per_km2": 1.3196453320506116,
+            "confluence_cells": 50,
+            "source_nodes": 69,
+            "max_strahler": 3
+          },
+          "1000000": {
+            "length_km": 39.50154766495469,
+            "drainage_density_km_per_km2": 0.6172116822649172,
+            "confluence_cells": 8,
+            "source_nodes": 17,
+            "max_strahler": 2
+          },
+          "4000000": {
+            "length_km": 16.362617763989242,
+            "drainage_density_km_per_km2": 0.25566590256233196,
+            "confluence_cells": 0,
+            "source_nodes": 3,
+            "max_strahler": 1
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.0087738037109375,
+        "max_fill_m": 11.592864990234375,
+        "mean_fill_m": 0.011083154531661421,
+        "p99_fill_m": 0.0
+      }
+    },
+    "central-384": {
+      "source_npy_sha256": "73ac4127ea2d511c48cd8d996250e095e4f08c3bd763e7571af7919390fd7351",
+      "grid": [
+        384,
+        384
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 665.0845537185669,
+        "height_m_p0_p10_p50_p90_p100": [
+          13.128458976745605,
+          94.44759750366211,
+          311.0200958251953,
+          500.03582763671875,
+          678.2130126953125
+        ],
+        "hyps_integral": 0.43949164492883397,
+        "slope_deg_p10_p50_p90_p99_max": [
+          3.7386377146170044,
+          10.26860366160794,
+          19.46550980114115,
+          28.200083245842343,
+          47.24366570924084
+        ],
+        "slope_hist_fraction": [
+          0.16920301649305555,
+          0.3143717447916667,
+          0.4279581705729167,
+          0.08284505208333333,
+          0.005567762586805556,
+          5.425347222222222e-05,
+          0.0
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.004840108461678028,
+          0.00015705387555062797,
+          0.004550261230766774
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            30.226566314697266,
+            61.293983459472656,
+            95.43232727050781
+          ],
+          "16": [
+            92.09664154052734,
+            138.0855712890625,
+            187.46268463134766
+          ],
+          "32": [
+            166.14579963684082,
+            208.51007080078125,
+            253.493896484375
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 0.0015394422743055555,
+        "largest_4connected_nearflat_component_cells": 4
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 0.060917996577793836,
+        "outlet_cell_fraction": 0.06580268012152778,
+        "interior_stops": 513,
+        "branch_cells": 31173,
+        "pit_area_m2": 135581576.31680122,
+        "area_m2": 144376716.6474433,
+        "max_accum_m2": 2362168.3967704726,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 80.63000872210607,
+            "drainage_density_km_per_km2": 0.5584696105743856,
+            "confluence_cells": 23,
+            "source_nodes": 215,
+            "max_strahler": 2
+          },
+          "1000000": {
+            "length_km": 5.785385503638894,
+            "drainage_density_km_per_km2": 0.04007145776674195,
+            "confluence_cells": 0,
+            "source_nodes": 20,
+            "max_strahler": 1
+          },
+          "4000000": {
+            "length_km": 0.0,
+            "drainage_density_km_per_km2": 0.0,
+            "confluence_cells": 0,
+            "source_nodes": 0,
+            "max_strahler": 0
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 31707,
+        "pit_area_m2": 0.0,
+        "area_m2": 144376716.6474433,
+        "max_accum_m2": 58167904.65205693,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 203.3204197557877,
+            "drainage_density_km_per_km2": 1.4082632191468958,
+            "confluence_cells": 134,
+            "source_nodes": 152,
+            "max_strahler": 4
+          },
+          "1000000": {
+            "length_km": 108.08242643637895,
+            "drainage_density_km_per_km2": 0.7486139659229669,
+            "confluence_cells": 28,
+            "source_nodes": 38,
+            "max_strahler": 3
+          },
+          "4000000": {
+            "length_km": 53.66585741915992,
+            "drainage_density_km_per_km2": 0.37170714686778594,
+            "confluence_cells": 5,
+            "source_nodes": 11,
+            "max_strahler": 2
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.009833441840277778,
+        "max_fill_m": 12.001861572265625,
+        "mean_fill_m": 0.0123908221656974,
+        "p99_fill_m": 0.0
+      }
+    },
+    "south-holdout-256": {
+      "source_npy_sha256": "c3aef3f8557fb0f42f4eb85e266a9b7841419365f21ff4f91d66c57308947ad9",
+      "grid": [
+        256,
+        256
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 547.7785911560059,
+        "height_m_p0_p10_p50_p90_p100": [
+          -62.29360580444336,
+          94.31287002563477,
+          295.3367919921875,
+          395.123779296875,
+          485.4849853515625
+        ],
+        "hyps_integral": 0.6047500683543767,
+        "slope_deg_p10_p50_p90_p99_max": [
+          3.407876341922054,
+          8.92627709247832,
+          18.657600764687185,
+          30.695315014241736,
+          42.445181294875624
+        ],
+        "slope_hist_fraction": [
+          0.2089080810546875,
+          0.3596343994140625,
+          0.352142333984375,
+          0.06744384765625,
+          0.011505126953125,
+          0.0003662109375,
+          0.0
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.004488217552006245,
+          0.0001796037180349231,
+          0.004079802091419697
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            30.50701904296875,
+            53.0681734085083,
+            91.05628967285156
+          ],
+          "16": [
+            74.67840576171875,
+            120.70814514160156,
+            182.03162002563477
+          ],
+          "32": [
+            111.67926025390625,
+            202.94730377197266,
+            278.68203353881836
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 0.00189208984375,
+        "largest_4connected_nearflat_component_cells": 3
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 0.06728181468665898,
+        "outlet_cell_fraction": 0.074554443359375,
+        "interior_stops": 281,
+        "branch_cells": 13556,
+        "pit_area_m2": 59693963.86005382,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 1959615.5324875056,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 30.396978165293106,
+            "drainage_density_km_per_km2": 0.47495278383270484,
+            "confluence_cells": 10,
+            "source_nodes": 83,
+            "max_strahler": 2
+          },
+          "1000000": {
+            "length_km": 3.980619639024583,
+            "drainage_density_km_per_km2": 0.062197181859759115,
+            "confluence_cells": 0,
+            "source_nodes": 8,
+            "max_strahler": 1
+          },
+          "4000000": {
+            "length_km": 0.0,
+            "drainage_density_km_per_km2": 0.0,
+            "confluence_cells": 0,
+            "source_nodes": 0,
+            "max_strahler": 0
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 13870,
+        "pit_area_m2": 0.0,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 29149650.134563662,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 86.28620994320092,
+            "drainage_density_km_per_km2": 1.3482220303625145,
+            "confluence_cells": 53,
+            "source_nodes": 60,
+            "max_strahler": 4
+          },
+          "1000000": {
+            "length_km": 47.08539283315216,
+            "drainage_density_km_per_km2": 0.7357092630180027,
+            "confluence_cells": 15,
+            "source_nodes": 18,
+            "max_strahler": 3
+          },
+          "4000000": {
+            "length_km": 21.863420748040205,
+            "drainage_density_km_per_km2": 0.34161594918812827,
+            "confluence_cells": 1,
+            "source_nodes": 3,
+            "max_strahler": 2
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.0154571533203125,
+        "max_fill_m": 13.004501342773438,
+        "mean_fill_m": 0.029402330936136423,
+        "p99_fill_m": 0.5423179626464901
+      }
+    },
+    "south-holdout-384": {
+      "source_npy_sha256": "9b2f12cfcc3631f9b8ef2ac889f5cffb37b0c563686389d086e8a3f3fe431fd9",
+      "grid": [
+        384,
+        384
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 826.89111328125,
+        "height_m_p0_p10_p50_p90_p100": [
+          -247.79913330078125,
+          85.32384872436523,
+          306.36988830566406,
+          447.08021545410156,
+          579.0919799804688
+        ],
+        "hyps_integral": 0.6442409333311965,
+        "slope_deg_p10_p50_p90_p99_max": [
+          3.3232004854765607,
+          8.862581031477953,
+          19.43007887951492,
+          35.1186983200033,
+          74.90962001591082
+        ],
+        "slope_hist_fraction": [
+          0.2187228732638889,
+          0.3512641059027778,
+          0.3384602864583333,
+          0.07123480902777778,
+          0.015055338541666666,
+          0.004611545138888889,
+          0.0006510416666666666
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.004530155559629202,
+          0.00013502290472388248,
+          0.004093997179716825
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            28.50002920627594,
+            52.936256408691406,
+            98.08734703063965
+          ],
+          "16": [
+            78.01034545898438,
+            126.15181732177734,
+            193.24307250976562
+          ],
+          "32": [
+            122.52378845214844,
+            211.29587173461914,
+            292.0202293395996
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 0.002048068576388889,
+        "largest_4connected_nearflat_component_cells": 4
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 0.06693753451179024,
+        "outlet_cell_fraction": 0.07179090711805555,
+        "interior_stops": 604,
+        "branch_cells": 31074,
+        "pit_area_m2": 134712495.1941561,
+        "area_m2": 144376716.6474433,
+        "max_accum_m2": 3306051.5186466747,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 68.49752648124412,
+            "drainage_density_km_per_km2": 0.47443610072190345,
+            "confluence_cells": 24,
+            "source_nodes": 197,
+            "max_strahler": 3
+          },
+          "1000000": {
+            "length_km": 8.08134679568826,
+            "drainage_density_km_per_km2": 0.05597403087800009,
+            "confluence_cells": 1,
+            "source_nodes": 19,
+            "max_strahler": 2
+          },
+          "4000000": {
+            "length_km": 0.0,
+            "drainage_density_km_per_km2": 0.0,
+            "confluence_cells": 0,
+            "source_nodes": 0,
+            "max_strahler": 0
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 31726,
+        "pit_area_m2": 0.0,
+        "area_m2": 144376716.6474433,
+        "max_accum_m2": 61365690.11918493,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 195.23407281683876,
+            "drainage_density_km_per_km2": 1.3522545556537706,
+            "confluence_cells": 119,
+            "source_nodes": 137,
+            "max_strahler": 4
+          },
+          "1000000": {
+            "length_km": 103.81314765612217,
+            "drainage_density_km_per_km2": 0.7190435554066921,
+            "confluence_cells": 28,
+            "source_nodes": 38,
+            "max_strahler": 3
+          },
+          "4000000": {
+            "length_km": 52.65209401527021,
+            "drainage_density_km_per_km2": 0.3646854924942124,
+            "confluence_cells": 7,
+            "source_nodes": 10,
+            "max_strahler": 2
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.013522677951388888,
+        "max_fill_m": 23.192726135253906,
+        "mean_fill_m": 0.024799787064289883,
+        "p99_fill_m": 0.340968322753918
+      }
+    },
+    "north-holdout-256": {
+      "source_npy_sha256": "1d38860c4bc125836b8791749dd34cc49f01fc163faca1565072f929cf5c1357",
+      "grid": [
+        256,
+        256
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 487.0054168701172,
+        "height_m_p0_p10_p50_p90_p100": [
+          115.96192932128906,
+          227.89431762695312,
+          372.69544982910156,
+          497.0939483642578,
+          602.9673461914062
+        ],
+        "hyps_integral": 0.5103571782539515,
+        "slope_deg_p10_p50_p90_p99_max": [
+          3.980419618976484,
+          10.701676020704397,
+          20.2277575558521,
+          26.865575451320563,
+          35.80795911576954
+        ],
+        "slope_hist_fraction": [
+          0.1516265869140625,
+          0.3069305419921875,
+          0.4356689453125,
+          0.1037750244140625,
+          0.0019989013671875,
+          0.0,
+          0.0
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.004531215588748455,
+          -0.00015814200416207306,
+          0.004754810030758382
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            33.474945068359375,
+            63.900543212890625,
+            95.86370849609375
+          ],
+          "16": [
+            87.96466064453125,
+            135.21073150634766,
+            171.10175323486328
+          ],
+          "32": [
+            146.74583435058594,
+            195.03033447265625,
+            238.2520751953125
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 0.0014801025390625,
+        "largest_4connected_nearflat_component_cells": 3
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 0.11135717031910804,
+        "outlet_cell_fraction": 0.1182861328125,
+        "interior_stops": 221,
+        "branch_cells": 12975,
+        "pit_area_m2": 56873141.09957708,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 2166305.2672049208,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 34.7033947081875,
+            "drainage_density_km_per_km2": 0.5422405423154298,
+            "confluence_cells": 11,
+            "source_nodes": 89,
+            "max_strahler": 2
+          },
+          "1000000": {
+            "length_km": 3.1237189802329035,
+            "drainage_density_km_per_km2": 0.048808109066139124,
+            "confluence_cells": 0,
+            "source_nodes": 9,
+            "max_strahler": 1
+          },
+          "4000000": {
+            "length_km": 0.0,
+            "drainage_density_km_per_km2": 0.0,
+            "confluence_cells": 0,
+            "source_nodes": 0,
+            "max_strahler": 0
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 13193,
+        "pit_area_m2": 0.0,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 23685167.24336794,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 84.64461302374039,
+            "drainage_density_km_per_km2": 1.3225720784959438,
+            "confluence_cells": 48,
+            "source_nodes": 64,
+            "max_strahler": 4
+          },
+          "1000000": {
+            "length_km": 40.50862233361001,
+            "drainage_density_km_per_km2": 0.6329472239626566,
+            "confluence_cells": 9,
+            "source_nodes": 16,
+            "max_strahler": 3
+          },
+          "4000000": {
+            "length_km": 22.846352589348054,
+            "drainage_density_km_per_km2": 0.3569742592085634,
+            "confluence_cells": 2,
+            "source_nodes": 5,
+            "max_strahler": 2
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.009063720703125,
+        "max_fill_m": 14.086639404296875,
+        "mean_fill_m": 0.013232162338681519,
+        "p99_fill_m": 0.0
+      }
+    },
+    "north-holdout-384": {
+      "source_npy_sha256": "984bd2c8c3f305d547b5590e96bb17e9899cdd41dba94920cb35de6cfd43cff3",
+      "grid": [
+        384,
+        384
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 708.2946529388428,
+        "height_m_p0_p10_p50_p90_p100": [
+          19.502405166625977,
+          174.37786102294922,
+          360.1288299560547,
+          568.0744323730469,
+          727.7970581054688
+        ],
+        "hyps_integral": 0.48322098269243274,
+        "slope_deg_p10_p50_p90_p99_max": [
+          4.100628510170358,
+          10.810141986444624,
+          20.55251709555649,
+          28.091673961438026,
+          41.34867417200571
+        ],
+        "slope_hist_fraction": [
+          0.1461452907986111,
+          0.3058200412326389,
+          0.4343736436631944,
+          0.10911051432291667,
+          0.004536946614583333,
+          1.3563368055555555e-05,
+          0.0
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.0045527804955840115,
+          -9.833271950483358e-05,
+          0.004722900635004044
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            34.376434326171875,
+            65.34291076660156,
+            101.99775695800781
+          ],
+          "16": [
+            90.84399509429932,
+            141.89447021484375,
+            196.24716186523438
+          ],
+          "32": [
+            153.26215362548828,
+            212.77865600585938,
+            287.6368103027344
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 0.0012953016493055555,
+        "largest_4connected_nearflat_component_cells": 3
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 0.09184056064190226,
+        "outlet_cell_fraction": 0.09656439887152778,
+        "interior_stops": 460,
+        "branch_cells": 29204,
+        "pit_area_m2": 131117078.04690504,
+        "area_m2": 144376716.6474433,
+        "max_accum_m2": 2166305.2672049208,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 83.69120668821934,
+            "drainage_density_km_per_km2": 0.5796724612638667,
+            "confluence_cells": 32,
+            "source_nodes": 211,
+            "max_strahler": 2
+          },
+          "1000000": {
+            "length_km": 8.626751542695326,
+            "drainage_density_km_per_km2": 0.059751681178352195,
+            "confluence_cells": 0,
+            "source_nodes": 24,
+            "max_strahler": 1
+          },
+          "4000000": {
+            "length_km": 0.0,
+            "drainage_density_km_per_km2": 0.0,
+            "confluence_cells": 0,
+            "source_nodes": 0,
+            "max_strahler": 0
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 29689,
+        "pit_area_m2": 0.0,
+        "area_m2": 144376716.6474433,
+        "max_accum_m2": 91089642.44521336,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 192.4216912971314,
+            "drainage_density_km_per_km2": 1.3327750884307072,
+            "confluence_cells": 125,
+            "source_nodes": 149,
+            "max_strahler": 5
+          },
+          "1000000": {
+            "length_km": 99.90157931519255,
+            "drainage_density_km_per_km2": 0.6919507634956433,
+            "confluence_cells": 26,
+            "source_nodes": 38,
+            "max_strahler": 4
+          },
+          "4000000": {
+            "length_km": 54.91314712309344,
+            "drainage_density_km_per_km2": 0.38034628019133493,
+            "confluence_cells": 5,
+            "source_nodes": 8,
+            "max_strahler": 3
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.008822970920138888,
+        "max_fill_m": 14.086639404296875,
+        "mean_fill_m": 0.012277859677043226,
+        "p99_fill_m": 0.0
+      }
+    },
+    "synthetic-H0": {
+      "source_npy_sha256": "10db77ba6c0984b5837512416946a5681e09de9df88e08291b0544f8f4202792",
+      "grid": [
+        256,
+        256
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 400.0,
+        "height_m_p0_p10_p50_p90_p100": [
+          0.0,
+          99.980464592385,
+          200.53132018067134,
+          300.90995672686967,
+          400.0
+        ],
+        "hyps_integral": 0.5004875814723103,
+        "slope_deg_p10_p50_p90_p99_max": [
+          2.805500703601643,
+          6.200708945220162,
+          11.018307244841079,
+          13.189305739745787,
+          14.394629154697697
+        ],
+        "slope_hist_fraction": [
+          0.33477783203125,
+          0.5060577392578125,
+          0.1591644287109375,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.00040383149255599204,
+          6.56090528863158e-06,
+          0.0003644095097069197
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            20.467078413633047,
+            42.17765026840831,
+            73.96379453203248
+          ],
+          "16": [
+            75.38710057753829,
+            124.61047802696777,
+            197.78203505107064
+          ],
+          "32": [
+            142.85779208961506,
+            220.45582816959387,
+            281.00570374056434
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 0.00286865234375,
+        "largest_4connected_nearflat_component_cells": 32
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 0.18671280276816613,
+        "outlet_cell_fraction": 0.19305419921875,
+        "interior_stops": 9,
+        "branch_cells": 2251,
+        "pit_area_m2": 52050380.62283742,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 12486028.450595936,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 40.764985404206215,
+            "drainage_density_km_per_km2": 0.6369528969407222,
+            "confluence_cells": 37,
+            "source_nodes": 70,
+            "max_strahler": 3
+          },
+          "1000000": {
+            "length_km": 8.74870610356723,
+            "drainage_density_km_per_km2": 0.136698532868238,
+            "confluence_cells": 11,
+            "source_nodes": 26,
+            "max_strahler": 3
+          },
+          "4000000": {
+            "length_km": 0.227220099988056,
+            "drainage_density_km_per_km2": 0.0035503140623133755,
+            "confluence_cells": 1,
+            "source_nodes": 6,
+            "max_strahler": 2
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 1878,
+        "pit_area_m2": 0.0,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 41639615.532487564,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 44.35043993874786,
+            "drainage_density_km_per_km2": 0.6929756240429354,
+            "confluence_cells": 25,
+            "source_nodes": 33,
+            "max_strahler": 3
+          },
+          "1000000": {
+            "length_km": 23.326241673466694,
+            "drainage_density_km_per_km2": 0.36447252614791714,
+            "confluence_cells": 6,
+            "source_nodes": 9,
+            "max_strahler": 2
+          },
+          "4000000": {
+            "length_km": 15.777687224674022,
+            "drainage_density_km_per_km2": 0.24652636288553162,
+            "confluence_cells": 1,
+            "source_nodes": 3,
+            "max_strahler": 2
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.183868408203125,
+        "max_fill_m": 95.55671318359542,
+        "mean_fill_m": 5.1682013629553225,
+        "p99_fill_m": 76.08510695047008
+      },
+      "slope_wasserstein_deg_vs_refs": {
+        "central-256": 5.160612027992837,
+        "south-holdout-256": 3.647229064025672,
+        "north-holdout-256": 4.940156886019504
+      }
+    },
+    "synthetic-T3": {
+      "source_npy_sha256": "829473862617400f47008b655d4e1135af06c66d7ff3751aa08b95dbbcb96c76",
+      "grid": [
+        256,
+        256
+      ],
+      "dx_m": 31.372549019607842,
+      "surface": {
+        "relief_m": 415.94835942205987,
+        "height_m_p0_p10_p50_p90_p100": [
+          0.0,
+          115.18980218198527,
+          229.96865756989015,
+          326.7183055261539,
+          415.94835942205987
+        ],
+        "hyps_integral": 0.537757154923628,
+        "slope_deg_p10_p50_p90_p99_max": [
+          1.7074146678109159,
+          7.277659496673353,
+          10.270058721566423,
+          10.86125179817636,
+          11.17223854355178
+        ],
+        "slope_hist_fraction": [
+          0.3144989013671875,
+          0.53143310546875,
+          0.1540679931640625,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "laplacian_per_m_p10_p50_p90": [
+          -0.00016961736824420778,
+          -5.457166294759628e-07,
+          0.0007091661803883362
+        ],
+        "local_relief_m_p10_p50_p90": {
+          "5": [
+            14.13155767566387,
+            49.147683490296686,
+            72.51806600521607
+          ],
+          "16": [
+            48.04179626900152,
+            134.59872047890696,
+            170.66798709393498
+          ],
+          "32": [
+            129.90453434097998,
+            203.3100357238821,
+            230.4514280315654
+          ]
+        },
+        "nearflat_lt0p5deg_fraction": 4.57763671875e-05,
+        "largest_4connected_nearflat_component_cells": 1
+      },
+      "raw_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 2736,
+        "pit_area_m2": 0.0,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 63499515.570934236,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 49.250098715505096,
+            "drainage_density_km_per_km2": 0.7695327924297672,
+            "confluence_cells": 36,
+            "source_nodes": 37,
+            "max_strahler": 4
+          },
+          "1000000": {
+            "length_km": 31.62404321226434,
+            "drainage_density_km_per_km2": 0.49412567519163036,
+            "confluence_cells": 9,
+            "source_nodes": 10,
+            "max_strahler": 3
+          },
+          "4000000": {
+            "length_km": 17.879107022550006,
+            "drainage_density_km_per_km2": 0.2793610472273439,
+            "confluence_cells": 5,
+            "source_nodes": 6,
+            "max_strahler": 2
+          }
+        }
+      },
+      "conditioned_d8": {
+        "raw_or_conditioned_outlet_area_fraction": 1.0,
+        "outlet_cell_fraction": 1.0,
+        "interior_stops": 0,
+        "branch_cells": 2736,
+        "pit_area_m2": 0.0,
+        "area_m2": 63999999.99999999,
+        "max_accum_m2": 63499515.570934236,
+        "stream_thresholds": {
+          "250000": {
+            "length_km": 49.250098715505096,
+            "drainage_density_km_per_km2": 0.7695327924297672,
+            "confluence_cells": 36,
+            "source_nodes": 37,
+            "max_strahler": 4
+          },
+          "1000000": {
+            "length_km": 31.62404321226434,
+            "drainage_density_km_per_km2": 0.49412567519163036,
+            "confluence_cells": 9,
+            "source_nodes": 10,
+            "max_strahler": 3
+          },
+          "4000000": {
+            "length_km": 17.879107022550006,
+            "drainage_density_km_per_km2": 0.2793610472273439,
+            "confluence_cells": 5,
+            "source_nodes": 6,
+            "max_strahler": 2
+          }
+        }
+      },
+      "priority_flood_fill": {
+        "changed_cell_fraction": 0.0,
+        "max_fill_m": 0.0,
+        "mean_fill_m": 0.0,
+        "p99_fill_m": 0.0
+      },
+      "slope_wasserstein_deg_vs_refs": {
+        "central-256": 5.090616217344269,
+        "south-holdout-256": 3.5804984672407207,
+        "north-holdout-256": 4.872453546659055
+      }
+    }
+  }
+}
