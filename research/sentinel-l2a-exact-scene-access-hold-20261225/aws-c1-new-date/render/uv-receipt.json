@@ -1,0 +1,37 @@
+{
+  "source_geometry_exact": true,
+  "signed_raw_source_H_exact": true,
+  "source_raster_gt": [
+    34.99986111111111,
+    0.0002777777777777778,
+    0.0,
+    32.00013888888889,
+    0.0,
+    -0.0002777777777777778
+  ],
+  "source_crs": "EPSG4326\u2192EPSG32636, offline always_xy",
+  "geometry_vertices": 635085,
+  "source_UV_f32_max_coordinate_error_m": 0.0029706754759395437,
+  "uv_minmax": [
+    [
+      -2.348731517791748,
+      -0.8341723084449768
+    ],
+    [
+      5.904763221740723,
+      5.510114669799805
+    ]
+  ],
+  "all_node_utm_inside_count": 175607,
+  "uv_npz_sha": "deecb206dfd9bd734b7927a09e5bf600c3ef904ae7133c91c9d375c0d7e6e02b",
+  "raw_crop_sha": "e3590840a80351a4e9175d38b0b3ddda0d3f2f63d84fa48de801c43fd7749f05",
+  "screen_ground_pixels": 43273,
+  "stable_screen_ground_pixels": 43273,
+  "screen_max_hit_plane_distance_m": 0.0016347487550145326,
+  "screen_stable_crop_inside_pixels": 42406,
+  "screen_stable_valid_texture_pixels": 42406,
+  "screen_stable_positive_mask_pixels": 42406,
+  "screen_stable_full_mask_pixels": 42404,
+  "screen_stable_integrated_mask_mean": 0.979961386141474,
+  "mask_formula": "SCL-safe nearest * smoothstep inward200m from crop box; UV outside CLIP"
+}
