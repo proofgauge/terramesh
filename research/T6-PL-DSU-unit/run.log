@@ -1,0 +1,8 @@
+original events 4 exact triangle comparisons 2304
+expanded events 6 exact triangle comparisons 3840
+opposite_diagonal events 3 exact triangle comparisons 256
+true_diagonal events 2 exact triangle comparisons 256
+multiway events 5 exact triangle comparisons 1584
+multiway_external events 4 exact triangle comparisons 1296
+double_saddle_flat_minima events 4 exact triangle comparisons 1296
+PASS_SMALL_PL_DSU_EXACT_WITH_EXPECTED_BRANCH_HOLDS actual fixtures 7 time 0.5011797769984696 RSS 14080
