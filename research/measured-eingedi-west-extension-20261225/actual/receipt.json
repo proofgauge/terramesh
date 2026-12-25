@@ -1,0 +1,40 @@
+{
+  "source_doi": "10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001",
+  "license": "NASA CC0",
+  "source_sha": "5f02b244262667c1cf0c6f3f55f0c75b96eb3db1ff388b7bc782e62f38d40c21",
+  "native_source_H_exact": true,
+  "old_native_display_exact_PF": true,
+  "extension_R_C": [
+    3,
+    2499,
+    6,
+    694
+  ],
+  "stride": 8,
+  "full_native_outer_and_seam": true,
+  "historical": false,
+  "glb_sha256": "88816ef11c703f2aad5c6a78c7647f9476c8aa42abccc70ae5f1f7482bf39c70",
+  "glb_bytes": 30339384,
+  "positions_indices_normals_exact": true,
+  "npz_sha": "e08eb6ce37fee6168e53de9aacc16df5a8602cee7a0ddcce03c2c67f5a2627b3",
+  "old_unaffected_normals_exact": true,
+  "new_native_point_count": 30306,
+  "new_faces": 59236,
+  "vertices": 635085,
+  "faces": 1257992,
+  "edges": 1893076,
+  "boundary_edges": 12176,
+  "min_xy_area_m2": 399.1978507041931,
+  "source_strip_height_minmax": [
+    131,
+    1018
+  ],
+  "datum_parity": {
+    "vertical_output_angle_drift_max_deg": 7.105427357601002e-15,
+    "geoid_independent_max_abs_m": 1.9184653865522705e-13,
+    "ecef_analytic_max_abs_m": 0.0,
+    "inverse_lonlat_max_abs_deg": 7.460698725481052e-14,
+    "inverse_H_max_abs_m": 6.6015672928188e-09
+  },
+  "elapsed_s": 6.25325600799988
+}
