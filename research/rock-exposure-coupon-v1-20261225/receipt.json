@@ -1,0 +1,48 @@
+{
+  "scope": "closed synthetic coupon not measured terrain, same geometry and lighting A/B, independent mineral material only",
+  "size_m": [
+    2.0,
+    1.5
+  ],
+  "vertices": 31052,
+  "faces": 62100,
+  "closed_manifold_edges": 93150,
+  "position_hash": "cab1ce4668b9fe8d14a478f09438f24bc476764c5ae8a55c8bedad562e961cd8",
+  "faces_hash": "12392f6d7a6e0349e5e7e836fad5603e2b627de2d86eca146700bef05e18272b",
+  "normal_hash": "7578acd1990bddc58f37d12303cef8d0119e18d9241ac01e66539c0b609ae0d8",
+  "color_attribute_hash": "703e21057219ac389a2f29345cb3c7cb31d76b7688f71a92d5fd2bf54e5e55c9",
+  "sample_step_m": 0.01,
+  "camera": [
+    1.5,
+    -2.9000000953674316,
+    1.75
+  ],
+  "target": [
+    0.0,
+    0.699999988079071,
+    0.4300000071525574
+  ],
+  "sun_rotation_elevation_deg": [
+    90,
+    55
+  ],
+  "render_size": [
+    480,
+    320
+  ],
+  "samples": 24,
+  "CPU_threads": 2,
+  "cracks_max_depth_m": 0.032,
+  "actual_aggregate_scale_m": 0.067,
+  "min_face_area_m2": 5.000023648064701e-05,
+  "references_not_copied": true,
+  "A.png": {
+    "elapsed_s": 11.523997369004064,
+    "sha256": "1972ff4c15bc4422f3da83bb522e4d07eecffa3c8df41bf88de1430692603743"
+  },
+  "B.png": {
+    "elapsed_s": 12.144031539995922,
+    "sha256": "b1cf5c8194c5679bff9b5da0d7e8a1f9fad5dc4690d999a03296ef4864fe8434"
+  },
+  "elapsed_s": 24.244984165008646
+}
