@@ -1,0 +1,41 @@
+{
+  "authored_geometry_only": true,
+  "terrain_vertices": 872865,
+  "terrain_triangles": 1741920,
+  "rocks": 117,
+  "rock_population": {
+    "large_layered": 3,
+    "rounded": 87,
+    "gravel": 27,
+    "contact_rejected": 1
+  },
+  "talus_rocks": 305,
+  "talus_contact_rejected": 0,
+  "talus_shelves": 21,
+  "eye": [
+    -610.0,
+    200.0,
+    333.577392578125
+  ],
+  "target": [
+    450.0,
+    2800.0,
+    120.0
+  ],
+  "geometry_extent": [
+    -6000.0,
+    5990.0,
+    -1400.0,
+    11990.0
+  ],
+  "samples": 8,
+  "size": [
+    320,
+    180
+  ],
+  "cpu_threads": 2,
+  "no_source_dem": true,
+  "scene_scope": "illustrative arid rockscape, not exact historical or erosion simulation",
+  "elapsed_s": 15.831328393993317,
+  "image_sha256": "accac0d5143d1ba98c7c307d8a9155607914ecc9588c29815cf3cd387923e447"
+}
