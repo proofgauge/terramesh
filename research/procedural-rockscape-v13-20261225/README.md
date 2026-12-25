@@ -1,0 +1,5 @@
+# V13: broken chalk exposure (art HOLD)
+2026-12-25. One actual 320×180 8spp CPU2 render in 12.66 s. V10 geometry outside the exposure design remains unchanged in source; same topology count 1,011,441 vertices / 2,019,072 triangles and original stone population 117. Same fixed camera, light, exposure, and no new atmospheric effect. Local ledges and rockchips actual geometry in existing exposure patch; aggregate mineral color and footprint-faded bump on that same exposure only. No real photograph copied. See PLAN.md for reference and authored scope.
+
+New candidate compared directly with V10: 12,373 changed pixels, mean absolute RGB channel difference 1.628/255. More varied texture locally, but the remaining pale smooth faces still look more like fabric/snow than broken rocky surfaces. HOLD. No 1280 continuation. Keep V10 as distant reference and V12 as separate atmospheric diagnostic.
+Worst faults: (1) smooth pale surfaces still read as snow or cloth, (2) rocky right wall still looks repetitive and overly dark in places, (3) far hill range and complex natural terrain scale remain visually insufficient. No adoption or production changes.
