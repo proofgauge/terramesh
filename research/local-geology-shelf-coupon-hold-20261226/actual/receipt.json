@@ -1,0 +1,73 @@
+{
+  "mode": "authored local geologic detail hypothesis, not measured",
+  "old_measured_native_vertices_exact": true,
+  "raw_dem_untouched": true,
+  "source": "NASA NASADEM source, DOI10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001; separate illustrative shape",
+  "source_photo_copied": false,
+  "author_assumption": true,
+  "glb_sha256": "713f7de50772e015ed0c2781fa12b8f644a6c497fab7289d4a3129adfcdc0738",
+  "glb_bytes": 31127328,
+  "positions_indices_normals_exact": true,
+  "input_old_geometry_sha": "e08eb6ce37fee6168e53de9aacc16df5a8602cee7a0ddcce03c2c67f5a2627b3",
+  "output_geometry_sha": "ad6e8aef3f8de7fb0fb38758a90fcf6c404bbb0d1821dc1e61a1435a2b37aec0",
+  "source_raw_H_sha": "c75dac31f49b8104cc24ba9426bbda6fbb81826c2695f71430a92ef99dbcabb2",
+  "native_rectangle": [
+    1926,
+    1942,
+    1287,
+    1303
+  ],
+  "center_world": [
+    5643.367816598723,
+    -22575.352296548983,
+    -562.598501768047
+  ],
+  "source_face": 981845,
+  "source_depth_m": 1808.42236328125,
+  "source_normal_world": [
+    0.31787115437420727,
+    -0.4746530161567104,
+    0.8207694216222644
+  ],
+  "downslope": [
+    0.5564390370714472,
+    -0.8308884389754142
+  ],
+  "refined_original_native_faces": 512,
+  "transition_original_faces": 64,
+  "unaffected_old_faces_exact": 1257416,
+  "unaffected_old_normals_exact_count": 634732,
+  "new_hypothesis_vertices": 16416,
+  "triangle_count": 1290824,
+  "new_delta_z_minmax_m": [
+    -8.703090553411867,
+    10.071798211963303
+  ],
+  "new_delta_abs_p95_m": 1.243892994000694,
+  "patch_boundary_delta_max_m": 0.0,
+  "minimum_projected_triangle_area_m2": 6.293348789215088,
+  "source_outer_same": true,
+  "satellite_UV_old_exact": true,
+  "field_params_ours": {
+    "support_downhill_contour_m": [
+      100,
+      180
+    ],
+    "dip": 0.02,
+    "upper": [
+      3,
+      11,
+      5,
+      24
+    ],
+    "lower": [
+      -31,
+      6,
+      4,
+      16
+    ],
+    "subdivision": 8
+  },
+  "mesh_scope": "old measured raw file untouched, display-only hypothetical inside local patch",
+  "elapsed_s": 6.373867920003249
+}
