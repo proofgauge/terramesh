@@ -1,0 +1,80 @@
+{
+  "status": "GEOMETRY_SCREEN_PASS",
+  "lod_precision": "HOLD",
+  "geodetic_precision": "HOLD",
+  "topology": {
+    "vertices": 421344,
+    "faces": 841336,
+    "boundary_edges": 1350,
+    "edges": 1262679,
+    "euler": 1,
+    "vertex_link_components": 421344,
+    "min_projected_area_m2": 405.5036096572876,
+    "min_area_m2": 405.5037417411804
+  },
+  "horizon": {
+    "outer_edges": 1350,
+    "clipped_edges": 252,
+    "point_edges": 0,
+    "covered_edges": 252,
+    "uncovered_edge_indices": [],
+    "exact_witness_count": 466,
+    "planar_boundary_occluded": true,
+    "sufficiency": "represented f32 coordinates, fixed f64 camera transform/limits exact rationals; conservative whole-triangle closer by >1m; no epsilon in actual union"
+  },
+  "lod": {
+    "omitted_native_count": 6832441,
+    "matched_count": 6827979,
+    "unmatched_count": 4462,
+    "unmatched_interior": 0,
+    "unmatched_raw_view": 840,
+    "raw_interpolation_signed_m": {
+      "n": 6827979,
+      "min": -150.7490997314453,
+      "max": 193.49887084960938,
+      "rmse": 8.701017126849177,
+      "p95_abs": 19.125080108642578,
+      "mean": 0.0005871888133697212
+    },
+    "view_screen_error_px": {
+      "n": 2427280,
+      "min": 0.0,
+      "max": 3.038278835389949,
+      "rmse": 0.07732531601178201,
+      "p95_abs": 0.1484090757912831,
+      "mean": 0.03760669441677056
+    },
+    "screen_count": 2427280,
+    "precision_gate": false,
+    "no_extrapolation": true
+  },
+  "curvature": {
+    "rays": 401,
+    "outer_intersection_m": [
+      66303.14541551181,
+      73374.60592352414
+    ],
+    "flat_skyline_deg": [
+      0.1939337734052762,
+      0.39847531716688783
+    ],
+    "sag_skyline_deg": [
+      0.007344506024238278,
+      0.23088941690313097
+    ],
+    "sag_screen_delta_px": {
+      "n": 401,
+      "min": 0.9269685615790046,
+      "max": 1.6983627440194562,
+      "rmse": 1.1966993330000824,
+      "p95_abs": 1.5852934763554498,
+      "mean": 1.1802357156313703
+    },
+    "max_spherical_drop_m": 422.52651031490063,
+    "max_conservative_angular_bound_deg": 0.3299331953191983,
+    "geodetic_precision_gate": false,
+    "model": "separate sag-only spherical diagnostic; source orthometric heights and actual geometry unchanged; no geoid/atmosphere or beyond tile claim"
+  },
+  "elapsed_s": 12.418900107993977,
+  "no_render": true
+}
