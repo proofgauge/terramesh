@@ -1,0 +1,27 @@
+{
+  "source_GLb_SHA": "a9aecccf85bcb002278c7b8865033bcfe8a274a5a9de0020a4a2c9b5b75e08b0",
+  "geometry_exact": true,
+  "eye_ENU": [
+    11000.0,
+    -3500.0,
+    -792.88671875
+  ],
+  "ground_z": -840.88671875,
+  "camera_az_el_deg": [
+    286,
+    7
+  ],
+  "horizontal_fov_deg": 56,
+  "sun_az_alt_deg": [
+    210,
+    25
+  ],
+  "exposure": -3.8,
+  "material": "authored slope/rock variation/bump only; not measured geology",
+  "render_size": [
+    320,
+    180
+  ],
+  "samples": 8,
+  "CPU_threads": 2
+}
