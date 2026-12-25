@@ -1,0 +1,165 @@
+{
+  "status": "HOLD_GRAPH",
+  "gates": {
+    "energy_strict": true,
+    "root_area": true,
+    "true_edge_acyclic": true,
+    "density025": false,
+    "density1": true,
+    "confluences": false,
+    "qualified_both_roots": true,
+    "all_qualified_angles": true,
+    "budget": true
+  },
+  "source_sha256": "87ad86713b2365e5815dc3448de88389f21a5847ffc28556c8c8a37c1fd61d21",
+  "audit_sha256": "115d1771df69fd07e1f8509cc296293d5f43fbc0becd8f47ef22fec874c4f1f9",
+  "initial_sha256": "0e3ea9115de59108550b383dfbdcc3b28d43dd724a8a94cb7745fb8fea579d60",
+  "final_sha256": "1adf6ee35fca890581e4313175edf6edb750597bad90146f67cfc4006b1788dc",
+  "accepted_trace_sha256": "7c7aa9f885a2dd1d5e9c6ca0ceb766590733222764703469cff8e641797cf068",
+  "area_sha256": "44b9d955c76464195fc5c0420d95086c05fb1d82a8df1420da07bcdfcaca5b76",
+  "source_units": "nominal projected barycentric integer area",
+  "accepted": 6694,
+  "proposals": 270400,
+  "initial_energy_interval": [
+    "47646172820438235",
+    "47646172820442200"
+  ],
+  "final_energy_interval": [
+    "35650668996889515",
+    "35650668996893514"
+  ],
+  "min_certified_margin_extra_scaled": "87734306",
+  "energy_decrease_lower_fraction": 0.25176216920403205,
+  "root_area_units": {
+    "16": 13536,
+    "48": 11040
+  },
+  "root_area_fraction": {
+    "16": 0.55078125,
+    "48": 0.44921875
+  },
+  "thresholds": {
+    "250000": {
+      "active_edges": 156,
+      "length_m": 5089.041676410868,
+      "density": 1.2623402977318448,
+      "per_root_edges": {
+        "16": 100,
+        "48": 56
+      }
+    },
+    "1000000": {
+      "active_edges": 43,
+      "length_m": 1413.9942842938187,
+      "density": 0.35074225744707327,
+      "per_root_edges": {
+        "16": 18,
+        "48": 25
+      }
+    }
+  },
+  "confluences": 3,
+  "confluence_nodes": [
+    471,
+    1189,
+    2520
+  ],
+  "qualified_by_root": {
+    "16": 2,
+    "48": 1
+  },
+  "angles": [
+    {
+      "node": 471,
+      "xy": [
+        16,
+        7
+      ],
+      "root": 16,
+      "angle_deg": 78.11134196037202
+    },
+    {
+      "node": 1189,
+      "xy": [
+        19,
+        18
+      ],
+      "root": 16,
+      "angle_deg": 45.00000000000001
+    },
+    {
+      "node": 2520,
+      "xy": [
+        50,
+        38
+      ],
+      "root": 48,
+      "angle_deg": 55.49147701233159
+    }
+  ],
+  "segments": [
+    {
+      "start": 471,
+      "end": 16,
+      "length_m": 219.6078431372549,
+      "sinuosity": 1.0,
+      "root": 16
+    },
+    {
+      "start": 1189,
+      "end": 471,
+      "length_m": 384.08284508609523,
+      "sinuosity": 1.0737506192132489,
+      "root": 16
+    },
+    {
+      "start": 2161,
+      "end": 1189,
+      "length_m": 564.7058823529411,
+      "sinuosity": 1.176696810829104,
+      "root": 16
+    },
+    {
+      "start": 2520,
+      "end": 48,
+      "length_m": 1218.1467333253706,
+      "sinuosity": 1.0203884108344627,
+      "root": 48
+    },
+    {
+      "start": 2608,
+      "end": 471,
+      "length_m": 1286.2745098039215,
+      "sinuosity": 1.2074501313102088,
+      "root": 16
+    },
+    {
+      "start": 2692,
+      "end": 1189,
+      "length_m": 825.5281097720708,
+      "sinuosity": 1.0805744950761191,
+      "root": 16
+    },
+    {
+      "start": 2905,
+      "end": 2520,
+      "length_m": 345.09803921568624,
+      "sinuosity": 1.4084056792618558,
+      "root": 48
+    },
+    {
+      "start": 2977,
+      "end": 2520,
+      "length_m": 245.5977137175275,
+      "sinuosity": 1.0753171646863509,
+      "root": 48
+    }
+  ],
+  "sinuosity_median": 1.077945829881235,
+  "generator_wall_s": 0.670456851,
+  "audit_wall_s": 0.7918678810019628,
+  "peak_rss_kib": 31840,
+  "graph_only": true,
+  "actual_height_generated": false,
+  "actual_drained_terrain_claim": false
+}
