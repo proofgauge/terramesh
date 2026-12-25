@@ -1,0 +1,144 @@
+{
+  "status": "MODELED_GEODETIC_DISPLAY_LIMITED_PASS",
+  "raw_H_immutable": true,
+  "F_exact": true,
+  "datum": {
+    "grid_sha": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+    "grid_bytes": 4153000,
+    "grid_header": [
+      -90.0,
+      -180.0,
+      0.25,
+      0.25,
+      721,
+      1440
+    ],
+    "operation": "axis order change (2D) + Inverse of WGS 84 to EGM96 height (1) + axis order change (2D)",
+    "pipeline": "proj=pipeline step proj=unitconvert xy_in=deg xy_out=rad step proj=vgridshift grids=us_nga_egm96_15.tif multiplier=1 step proj=unitconvert xy_in=rad xy_out=deg",
+    "operation_accuracy_m": 1.0,
+    "grid_alias": "us_nga_egm96_15.tif",
+    "grid_url": "https://cdn.proj.org/us_nga_egm96_15.tif",
+    "PROJ": "9.6.0",
+    "pyproj": "3.7.1",
+    "network": false
+  },
+  "frame": {
+    "origin_lonlat": [
+      35.300555555555555,
+      31.666388888888893
+    ],
+    "origin_H_m": 463.0,
+    "origin_ellipsoidal_h_m": 482.7335484189634,
+    "eye_ellipsoidal_h_m": 602.7335484189634,
+    "actual_eye_ENU": [
+      -4.1676884166008676e-10,
+      -5.070361908110499e-10,
+      120.00000000045037
+    ],
+    "represented_eye": [
+      0.0,
+      0.0,
+      120.0
+    ],
+    "max_eye_error_m": 5.070361908110499e-10,
+    "vertical_output_angle_drift_max_deg": 0.0,
+    "geoid_independent_max_abs_m": 4.263256414560601e-14,
+    "ecef_analytic_max_abs_m": 0.0,
+    "inverse_lonlat_max_abs_deg": 1.0658141036401503e-14,
+    "inverse_H_max_abs_m": 1.5178329704212956e-09
+  },
+  "topology": {
+    "vertices": 430794,
+    "faces": 850786,
+    "boundary_edges": 10800,
+    "edges": 1281579,
+    "euler": 1,
+    "vertex_link_components": 430794,
+    "min_projected_area_m2": 403.74185276031494,
+    "min_area_m2": 405.367808792404
+  },
+  "datum_parity": {
+    "vertical_output_angle_drift_max_deg": 7.105427357601002e-15,
+    "geoid_independent_max_abs_m": 2.1316282072803006e-13,
+    "ecef_analytic_max_abs_m": 0.0,
+    "inverse_lonlat_max_abs_deg": 8.526512829121202e-14,
+    "inverse_H_max_abs_m": 6.048594514140859e-09
+  },
+  "numerical_quantization": {
+    "f32_coordinate_max_abs_m": 0.0039061731658875942,
+    "roundtrip_orthometric_H_from_f32_max_abs_m": 6.913289996646199e-05
+  },
+  "horizon": {
+    "outer_edges": 10800,
+    "clipped_edges": 2006,
+    "point_edges": 0,
+    "covered_edges": 2006,
+    "uncovered_edge_indices": [],
+    "exact_witness_count": 2102,
+    "planar_boundary_occluded": true,
+    "sufficiency": "represented f32 coordinates, fixed f64 camera transform/limits exact rationals; conservative whole-triangle closer by >1m; no epsilon in actual union"
+  },
+  "lod": {
+    "omitted_native_count": 6822991,
+    "matched_count": 6822991,
+    "unmatched_count": 0,
+    "unmatched_raw_view": 0,
+    "interpolation_signed_ENU_U_m": {
+      "n": 6822991,
+      "min": -150.87486267089844,
+      "max": 193.59677124023438,
+      "rmse": 8.696045676341228,
+      "p95_abs": 19.125423431396484,
+      "mean": -0.0007986968848854303
+    },
+    "view_screen_error_px": {
+      "n": 2427142,
+      "min": 2.4548396591193772e-08,
+      "max": 3.040654295994576,
+      "rmse": 0.0773390500848483,
+      "p95_abs": 0.14840133509443396,
+      "mean": 0.03760742296576394
+    },
+    "screen_count": 2427142,
+    "precision_gate": true,
+    "no_extrapolation": true
+  },
+  "skyline": {
+    "rays": 401,
+    "planar_vs_enu_signed_skyline_pixel_delta": {
+      "n": 401,
+      "min": -1.688587943938126,
+      "max": -0.9229449118078339,
+      "rmse": 1.191682406172315,
+      "p95_abs": 1.575502497606557,
+      "mean": -1.175530479469546
+    },
+    "abs_delta_px_max": 1.688587943938126,
+    "planar_outer_range_m": [
+      66303.14541787705,
+      73374.60686277194
+    ],
+    "enu_outer_range_m": [
+      66284.21927627063,
+      73356.62763601352
+    ],
+    "planar_sky_witness_range_m": [
+      34047.25111527944,
+      68360.6889945057
+    ],
+    "enu_sky_witness_range_m": [
+      34042.53345324742,
+      57094.78668006751
+    ],
+    "collinear_edge_ray_counts": [
+      0,
+      0
+    ],
+    "model_difference_only": true
+  },
+  "max_positive_camera_depth_m": 66506.85034373058,
+  "far_clip_m": 100000.0,
+  "geodetic_true_skyline_unverified": true,
+  "elapsed_s": 28.08618310300517,
+  "no_render": true
+}
