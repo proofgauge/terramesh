@@ -1,0 +1,5381 @@
+{
+  "status": "M2_RESEARCH_ARCHIVE_HOLD",
+  "date": "2026-12-25",
+  "raw_data_not_included": true,
+  "independent_readback": {
+    "D": {
+      "note_sha256": "8687a1793bd569706cedc61cebdb445fe3ee84a3ff8568d590da6ca090f0e72c",
+      "auditor_source_sha256": "a7c1a27d391c1708bddeaea2755dea97b2fa0f56296c8c1211b04dd2769c1514",
+      "scope": "saved-only independent actual field proof; high strict normal 21/54402 beyond 2e-6, original adaptive bound pass; low all strict; material RGB strict all"
+    },
+    "B": {
+      "note_sha256": "fcd434efd51cd6ab40b165a92d9a2b137a59d16e9a8badade5737c5b56275518",
+      "auditor_source_sha256": "049108a6af2f0f2283c98d6bbbc63e5d9090ac2d3506b6ca810e6b51df9e756f",
+      "scope": "saved-only independent actual B compare, all old noncolor pass bytes/masks/rays equal, low sky raw and PNG exact, four contact-sheet cells exact original RGB, 8spp outside AOV mean max roundoff 2.98e-8; 1spp robust outside exact separately",
+      "display_contrast_stops": {
+        "high_A": 0.44703,
+        "high_B": 0.42706,
+        "low_A": 0.21577,
+        "low_B": 0.2281
+      },
+      "art": "HOLD"
+    }
+  },
+  "old_setup_no_draw": {
+    "source_sha": "2f8e073e2735e5accdf17047df827cdaed3718cc2078ec6682504b81472b70f4",
+    "log_sha": "3dfbc93510f10dbbb03dd1f979969266c75d58b9b8fe04e334a1b4a9d9cd879c",
+    "fault": "duplicate internal node name; changed only the second node identifier; no render"
+  },
+  "timing_hold": {
+    "original_pair_wall_s": 30.065,
+    "low_continuation_wall_s": 16.207,
+    "high_not_rerendered": true
+  },
+  "records": [
+    {
+      "logical_record": "terramesh-measured-geology-g1-plan-private-20261225/evidence.json",
+      "source_sha256": "2d1c798b589301ce92e8d101edf47aaab6394c8558e69e2537ce743fde285e59",
+      "record": {
+        "status": "PASS_NUMERICAL_PROXY_ONLY",
+        "rows": [
+          {
+            "view": "high",
+            "stable_count": 54409,
+            "patch_count": 46643,
+            "patch_fraction": 0.8572662610965097,
+            "core": 31795,
+            "outside_exact_uniform": true,
+            "mean_luma_shift": 0.020231038432629776,
+            "abs_delta_luma_ge_002_fraction": 0.538458710875039,
+            "Luma_B_all": {
+              "n": 54409,
+              "min": 0.29874141593277453,
+              "p10": 0.3129459312349558,
+              "median": 0.33580967525839805,
+              "p90": 0.3577837265241146,
+              "p99": 0.38256122190380093,
+              "max": 0.390476993983984,
+              "mean": 0.3331769696675856,
+              "p90_p10": 0.04483779528915882
+            },
+            "Luma_B_patch": {
+              "n": 46643,
+              "min": 0.29874141593277453,
+              "p10": 0.31435391284465786,
+              "median": 0.3371422846853733,
+              "p90": 0.36013817078828814,
+              "p99": 0.3833738032521009,
+              "max": 0.390476993983984,
+              "mean": 0.33654541175895625,
+              "p90_p10": 0.04578425794363028
+            },
+            "RGB_B_mean": [
+              0.38379661755880046,
+              0.3270668620062741,
+              0.24464804802904908
+            ],
+            "RGB_B_bounds": [
+              0.2208716720342636,
+              0.4345499873161316
+            ],
+            "adjacent_pair_count": 107504,
+            "adjacent_abs_luma_delta_p99": 0.01939478565523037,
+            "adjacent_abs_luma_delta": {
+              "n": 107504,
+              "min": 0.0,
+              "p10": 0.0,
+              "median": 0.0008811748310923462,
+              "p90": 0.006873031342625652,
+              "p99": 0.01939478565523037,
+              "max": 0.07142625789642332,
+              "mean": 0.002467171726274356,
+              "p90_p10": 0.006873031342625652
+            },
+            "core_pairs": 62953,
+            "strat_neighbor_abs_delta": {
+              "n": 62953,
+              "min": 2.3033240211134398e-05,
+              "p10": 0.35261222273777565,
+              "median": 1.8015540762278022,
+              "p90": 4.672400614001879,
+              "p99": 9.01761131203059,
+              "max": 28.76369801792083,
+              "mean": 2.2581229036544026,
+              "p90_p10": 4.319788391264104
+            },
+            "transition_projected_p99_pixels": 2.2178822426419695,
+            "layer_chert_weight_gt005_fraction": 0.24108143873256263,
+            "layer_marl_weight_gt005_fraction": 0.029425278906063335,
+            "checks": {
+              "physical_bounds": true,
+              "patch_visible": true,
+              "mean_luma_shift": true,
+              "support_abs_delta_luma_ge_002": true,
+              "patch_contrast": true,
+              "adjacent_p99_le_010": true,
+              "transition_projected_p99_ge2px": true
+            },
+            "status": "PASS"
+          },
+          {
+            "view": "low",
+            "stable_count": 8715,
+            "patch_count": 8268,
+            "patch_fraction": 0.9487091222030981,
+            "core": 8152,
+            "outside_exact_uniform": true,
+            "mean_luma_shift": 0.0231951133822526,
+            "abs_delta_luma_ge_002_fraction": 0.6847963281698222,
+            "Luma_B_all": {
+              "n": 8715,
+              "min": 0.30284559642374514,
+              "p10": 0.3158867255592346,
+              "median": 0.3371422846853733,
+              "p90": 0.353507095785141,
+              "p99": 0.38235796599400046,
+              "max": 0.38994423288106916,
+              "mean": 0.33614104461720834,
+              "p90_p10": 0.03762037022590642
+            },
+            "Luma_B_patch": {
+              "n": 8268,
+              "min": 0.30284559642374514,
+              "p10": 0.3183200904384255,
+              "median": 0.3371422846853733,
+              "p90": 0.35410415946006774,
+              "p99": 0.38341590061354636,
+              "max": 0.38994423288106916,
+              "mean": 0.33739506199527636,
+              "p90_p10": 0.03578406902164222
+            },
+            "RGB_B_mean": [
+              0.3859460820395305,
+              0.33020397988599537,
+              0.24829669198255325
+            ],
+            "RGB_B_bounds": [
+              0.2208716720342636,
+              0.4340760111808777
+            ],
+            "adjacent_pair_count": 15789,
+            "adjacent_abs_luma_delta_p99": 0.01459284995400898,
+            "adjacent_abs_luma_delta": {
+              "n": 15789,
+              "min": 0.0,
+              "p10": 0.0,
+              "median": 0.00021902364194398283,
+              "p90": 0.002017904096245749,
+              "p99": 0.01459284995400898,
+              "max": 0.049527570593356995,
+              "mean": 0.0010115709526206341,
+              "p90_p10": 0.002017904096245749
+            },
+            "core_pairs": 15021,
+            "strat_neighbor_abs_delta": {
+              "n": 15021,
+              "min": 5.537689645507271e-05,
+              "p10": 0.02711712622789264,
+              "median": 0.34116882222264167,
+              "p90": 2.2077990538438144,
+              "p99": 7.435476424281819,
+              "max": 9.551492822425416,
+              "mean": 0.7734978044374051,
+              "p90_p10": 2.1806819276159217
+            },
+            "transition_projected_p99_pixels": 2.6898074660941136,
+            "layer_chert_weight_gt005_fraction": 0.33264486517498565,
+            "layer_marl_weight_gt005_fraction": 0.07194492254733219,
+            "checks": {
+              "physical_bounds": true,
+              "patch_visible": true,
+              "mean_luma_shift": true,
+              "support_abs_delta_luma_ge_002": true,
+              "patch_contrast": true,
+              "adjacent_p99_le_010": true,
+              "transition_projected_p99_ge2px": true
+            },
+            "status": "PASS"
+          }
+        ],
+        "vertex_RGB_bounds": [
+          0.2208716720342636,
+          0.4345499873161316
+        ],
+        "vertex_patch_count": 15493,
+        "vertex_outside_RGB_exact": true,
+        "shader_graph_not_tested": true,
+        "no_render": true,
+        "elapsed_s": 1.4310833549970994
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-plan-private-20261225/RAW-RECEIPT.json",
+      "source_sha256": "54dd92bdb572cfbcd042403c138c7a1427198c1961894f3637808b1192512eaa",
+      "record": {
+        "source_geometry": "adb07cac90efeded104f77c41af388e7e534f641b6bdc5fa1b58b9d733747426",
+        "source_glb": "a9aecccf85bcb002278c7b8865033bcfe8a274a5a9de0020a4a2c9b5b75e08b0",
+        "source_P": "1d8cd92d393516d1ebd5ae86fd4db4c515b8262a95f87c5f518cd31feb9a1446",
+        "source_F": "1c8fc200db701724cfb81917c2bec103a8329a3c5394e9a514c75833e1b0ac69",
+        "source_N": "4bd42215a752a174a9ccab9b9fb3b90a95b4828dcf32c701560a19e863428780",
+        "source_H": "5716af1728bcef6f14a3518f2c7b490b15c59ceab4628e7db71a832157ffd1c2",
+        "A_exact": "8aa0c28364144b46994e86c9740a9314e5a81226c65864734c902eb13a85c803",
+        "source_sha": "e595f93a2865f6ddd747b910bc8c1e63a062b872199b12212b496ec3b077f629",
+        "plan_sha": "94e8a0f960d422c64635d9f882dbd28f9e2b5a9f6a4f00c2842e76ef80a3e2d5",
+        "field_proxy_sha": "28ab1ec7a67c2d5ebec02574d1f432250d08cdef1dfbcb57e4c7413d11a7633f",
+        "test_sha": "8cd50c8ec7fc2ddae168daaaa4eb6c2ed31ddc6c8e6ba30a187f2dc7bae8eb4b",
+        "actual_vertices": 430794,
+        "actual_faces": 850786,
+        "no_render": true,
+        "elapsed_s": 1.427217913995264
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/evidence.json",
+      "source_sha256": "0153ec6d8fa00215eca6395f3bd0b3e27cc759988de919e9e29fa62954308e21",
+      "record": {
+        "status": "PASS_DIAGNOSTIC_ONLY",
+        "views": [
+          {
+            "status": "PASS",
+            "view": "high",
+            "one_sample": true,
+            "normal": {
+              "status": "PASS",
+              "stable_ground": 54409,
+              "definite_source_face": 54402,
+              "near_edge_excluded": 7,
+              "coverage": 0.9998713448142771,
+              "component_error_max": 3.3526904616304476e-06,
+              "component_error_p95": 5.054844686991352e-07,
+              "angular_error_deg_max": 0.00019476077706830257,
+              "unit_error_max": 1.987720794627279e-07,
+              "position_uncertainty_m_max": 0.0036299585986808744,
+              "allowed_bound_max": 6.876556846805667e-05,
+              "bound_fail_count": 0,
+              "strict_2e_6_component_count": 54381,
+              "strict_2e_6_component_fraction": 0.9996139847799713,
+              "physical_BSDF_internal_normal_not_claimed": true,
+              "position_checks": {
+                "exr": {
+                  "version": 2,
+                  "channels": [
+                    "S1.Combined.A",
+                    "S1.Combined.B",
+                    "S1.Combined.G",
+                    "S1.Combined.R",
+                    "S1.Depth.Z",
+                    "S1.IndexOB.X",
+                    "S1.MaterialRGB.A",
+                    "S1.MaterialRGB.B",
+                    "S1.MaterialRGB.G",
+                    "S1.MaterialRGB.R",
+                    "S1.MaterialWeights.A",
+                    "S1.MaterialWeights.B",
+                    "S1.MaterialWeights.G",
+                    "S1.MaterialWeights.R",
+                    "S1.Position.X",
+                    "S1.Position.Y",
+                    "S1.Position.Z",
+                    "S1.SourceNormal.A",
+                    "S1.SourceNormal.B",
+                    "S1.SourceNormal.G",
+                    "S1.SourceNormal.R"
+                  ],
+                  "width": 320,
+                  "height": 180,
+                  "compression": "NONE",
+                  "sha256": "ec1dbfe7380dac013b44abc6857d190cb518cfb109c02ab7adffab42860225fe",
+                  "bytes": 4842620
+                },
+                "ground": 57600,
+                "sky": 0,
+                "stable_ground": 54409,
+                "stable_sky": 0,
+                "transition": 3191,
+                "projection_error_px_max": 0.0,
+                "forward_Z_error_m_max": 0.000807020428510441,
+                "first_hit_error_m_max": 0.0032962892938583326,
+                "sky_Z_finite": 0,
+                "sky_Z_minmax": null,
+                "linear_luma": {
+                  "n": 57600,
+                  "p10": 0.9048242554008963,
+                  "p50": 9.920151202154159,
+                  "p90": 14.726149276390075
+                },
+                "distance_bins": [
+                  {
+                    "range_m": [
+                      0,
+                      2000
+                    ],
+                    "distance": {
+                      "n": 0
+                    },
+                    "linear_luma": {
+                      "n": 0
+                    }
+                  },
+                  {
+                    "range_m": [
+                      2000,
+                      8000
+                    ],
+                    "distance": {
+                      "n": 52635,
+                      "p10": 4611.87009497418,
+                      "p50": 5589.3326232783875,
+                      "p90": 7218.512900602721
+                    },
+                    "linear_luma": {
+                      "n": 52635,
+                      "p10": 0.9114659214949608,
+                      "p50": 10.05846447877884,
+                      "p90": 14.8192684815979
+                    }
+                  },
+                  {
+                    "range_m": [
+                      8000,
+                      20000
+                    ],
+                    "distance": {
+                      "n": 1774,
+                      "p10": 8025.031587410258,
+                      "p50": 8143.305007182756,
+                      "p90": 8370.322404953127
+                    },
+                    "linear_luma": {
+                      "n": 1774,
+                      "p10": 0.8275048617863657,
+                      "p50": 9.777575901269913,
+                      "p90": 13.878489003925322
+                    }
+                  },
+                  {
+                    "range_m": [
+                      20000,
+                      40000
+                    ],
+                    "distance": {
+                      "n": 0
+                    },
+                    "linear_luma": {
+                      "n": 0
+                    }
+                  },
+                  {
+                    "range_m": [
+                      40000,
+                      null
+                    ],
+                    "distance": {
+                      "n": 0
+                    },
+                    "linear_luma": {
+                      "n": 0
+                    }
+                  }
+                ]
+              }
+            },
+            "definite": 54402,
+            "checks": {
+              "finite": true,
+              "physical_RGB": true,
+              "weights": true,
+              "RGB_error_bound": true,
+              "weights_error_bound": true,
+              "robust_outside": true,
+              "robust_core": true,
+              "robust_fade": true
+            },
+            "RGB_error_max": 5.066394805908203e-07,
+            "RGB_error_p95": 8.940696716308594e-08,
+            "RGB_strict_5e6_count": 54402,
+            "RGB_bound_max": 0.00014810008908702305,
+            "weight_error_max": [
+              5.960464477539062e-07,
+              8.106231689453125e-06,
+              5.185604095458984e-06
+            ],
+            "weight_error_p95": [
+              2.086162567138672e-07,
+              1.4007091522216797e-06,
+              0.0
+            ],
+            "weight_strict_5e6_count": [
+              54402,
+              54391,
+              54401
+            ],
+            "weight_bound_max": [
+              1.861234474505328e-05,
+              0.00012670960271374818,
+              0.00015714595828751897
+            ],
+            "robust_outside": 7766,
+            "outside_exact_A_k0_count": 7766,
+            "robust_core": 31789,
+            "robust_fade": 14698,
+            "uncertain_outer_boundary": 1,
+            "source_proxy_readback": {
+              "samples": 54409,
+              "bit_exact_count": 54409,
+              "component_error_max": 0.0,
+              "same_pixel_position_delta_m_max": 0.003275754228302064,
+              "same_pixel_rgb_delta_max": 3.2186508178710938e-06
+            },
+            "arrays_sha": "ad8049734d3be0cec67b6f0569da36bb35df1f2bc25aa69a87de0f8b208c64ae"
+          },
+          {
+            "status": "PASS",
+            "view": "low",
+            "one_sample": true,
+            "normal": {
+              "status": "PASS",
+              "stable_ground": 8715,
+              "definite_source_face": 8715,
+              "near_edge_excluded": 0,
+              "coverage": 1.0,
+              "component_error_max": 1.1646052037739274e-06,
+              "component_error_p95": 2.139021503338996e-07,
+              "angular_error_deg_max": 8.885771729998833e-05,
+              "unit_error_max": 2.018391027647226e-07,
+              "position_uncertainty_m_max": 0.007922289937236218,
+              "allowed_bound_max": 2.0095497579921022e-05,
+              "bound_fail_count": 0,
+              "strict_2e_6_component_count": 8715,
+              "strict_2e_6_component_fraction": 1.0,
+              "physical_BSDF_internal_normal_not_claimed": true,
+              "position_checks": {
+                "exr": {
+                  "version": 2,
+                  "channels": [
+                    "S1.Combined.A",
+                    "S1.Combined.B",
+                    "S1.Combined.G",
+                    "S1.Combined.R",
+                    "S1.Depth.Z",
+                    "S1.IndexOB.X",
+                    "S1.MaterialRGB.A",
+                    "S1.MaterialRGB.B",
+                    "S1.MaterialRGB.G",
+                    "S1.MaterialRGB.R",
+                    "S1.MaterialWeights.A",
+                    "S1.MaterialWeights.B",
+                    "S1.MaterialWeights.G",
+                    "S1.MaterialWeights.R",
+                    "S1.Position.X",
+                    "S1.Position.Y",
+                    "S1.Position.Z",
+                    "S1.SourceNormal.A",
+                    "S1.SourceNormal.B",
+                    "S1.SourceNormal.G",
+                    "S1.SourceNormal.R"
+                  ],
+                  "width": 320,
+                  "height": 180,
+                  "compression": "NONE",
+                  "sha256": "5c1cb1a6bf641f432a50e15c60f47324124a7642c257015305f42208baeca786",
+                  "bytes": 4842619
+                },
+                "ground": 32879,
+                "sky": 24721,
+                "stable_ground": 8715,
+                "stable_sky": 23787,
+                "transition": 25098,
+                "projection_error_px_max": 0.0,
+                "forward_Z_error_m_max": 0.0009720022171677556,
+                "first_hit_error_m_max": 0.005943019209098807,
+                "sky_Z_finite": 24721,
+                "sky_Z_minmax": [
+                  10000000000.0,
+                  10000000000.0
+                ],
+                "linear_luma": {
+                  "n": 57600,
+                  "p10": 2.2512438815212246,
+                  "p50": 7.170066413545609,
+                  "p90": 13.883028528432847
+                },
+                "distance_bins": [
+                  {
+                    "range_m": [
+                      0,
+                      2000
+                    ],
+                    "distance": {
+                      "n": 7631,
+                      "p10": 504.8675007458629,
+                      "p50": 656.6386083389007,
+                      "p90": 1435.5563377913074
+                    },
+                    "linear_luma": {
+                      "n": 7631,
+                      "p10": 1.0138237161755561,
+                      "p50": 11.828930399131776,
+                      "p90": 15.496427018356323
+                    }
+                  },
+                  {
+                    "range_m": [
+                      2000,
+                      8000
+                    ],
+                    "distance": {
+                      "n": 822,
+                      "p10": 2903.0799146009963,
+                      "p50": 3241.110420416772,
+                      "p90": 4527.617287315806
+                    },
+                    "linear_luma": {
+                      "n": 822,
+                      "p10": 0.9237653544497494,
+                      "p50": 13.334096408510208,
+                      "p90": 17.886068075141903
+                    }
+                  },
+                  {
+                    "range_m": [
+                      8000,
+                      20000
+                    ],
+                    "distance": {
+                      "n": 0
+                    },
+                    "linear_luma": {
+                      "n": 0
+                    }
+                  },
+                  {
+                    "range_m": [
+                      20000,
+                      40000
+                    ],
+                    "distance": {
+                      "n": 262,
+                      "p10": 26141.687998900714,
+                      "p50": 26780.741546811118,
+                      "p90": 28561.0474093248
+                    },
+                    "linear_luma": {
+                      "n": 262,
+                      "p10": 0.8267864917099476,
+                      "p50": 13.15092420082092,
+                      "p90": 16.31386517889023
+                    }
+                  },
+                  {
+                    "range_m": [
+                      40000,
+                      null
+                    ],
+                    "distance": {
+                      "n": 0
+                    },
+                    "linear_luma": {
+                      "n": 0
+                    }
+                  }
+                ]
+              }
+            },
+            "definite": 8715,
+            "checks": {
+              "finite": true,
+              "physical_RGB": true,
+              "weights": true,
+              "RGB_error_bound": true,
+              "weights_error_bound": true,
+              "robust_outside": true,
+              "robust_core": true,
+              "robust_fade": true
+            },
+            "RGB_error_max": 3.8743019104003906e-07,
+            "RGB_error_p95": 8.940696716308594e-08,
+            "RGB_strict_5e6_count": 8715,
+            "RGB_bound_max": 0.00010708952608284508,
+            "weight_error_max": [
+              4.76837158203125e-07,
+              7.808208465576172e-06,
+              4.857778549194336e-06
+            ],
+            "weight_error_p95": [
+              0.0,
+              1.8775463104248047e-06,
+              1.4901161193847656e-07
+            ],
+            "weight_strict_5e6_count": [
+              8715,
+              8710,
+              8715
+            ],
+            "weight_bound_max": [
+              3.470858726463582e-05,
+              0.0003410513609373637,
+              0.0004089567032565313
+            ],
+            "robust_outside": 447,
+            "outside_exact_A_k0_count": 447,
+            "robust_core": 8152,
+            "robust_fade": 112,
+            "uncertain_outer_boundary": 0,
+            "source_proxy_readback": {
+              "samples": 8715,
+              "bit_exact_count": 8715,
+              "component_error_max": 0.0,
+              "same_pixel_position_delta_m_max": 0.005680110940675162,
+              "same_pixel_rgb_delta_max": 7.748603820800781e-07
+            },
+            "arrays_sha": "c8abe2938955b137c3196a8baaf4737584a89b35c33050f8b9c9cce3227c8c4d"
+          }
+        ],
+        "preflight_sha": "2436130dede6aa30998b4fc03612d6de6869c36470bcc15dbe86de16196af2a6",
+        "elapsed_s": 18.846132282997132,
+        "no_beauty": true,
+        "art_unjudged": true
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/preflight.json",
+      "source_sha256": "2436130dede6aa30998b4fc03612d6de6869c36470bcc15dbe86de16196af2a6",
+      "record": {
+        "status": "PASS",
+        "contract": {
+          "source_settings": {
+            "camera_receipt": "9e474f4f669d60289b63adf528c988f074c21b4f0eef31a4ea5280210374ce15",
+            "geometry": "adb07cac90efeded104f77c41af388e7e534f641b6bdc5fa1b58b9d733747426",
+            "glb": "a9aecccf85bcb002278c7b8865033bcfe8a274a5a9de0020a4a2c9b5b75e08b0",
+            "geometry_readback": {
+              "positions": "ad886f6816fda90505d5f199c113f4197aa7fd4d4a99612d49ad96806c301814",
+              "faces": "1c8fc200db701724cfb81917c2bec103a8329a3c5394e9a514c75833e1b0ac69",
+              "world_normals": "8a40b738d812e8c4ed8436d73a46f3c880a7ac4d0372485fe0cc243f8106380a",
+              "native_imported_corner_error_max": 0.004459556459888714,
+              "native_imported_normal_gate": "HOLD; unchanged and not the shader input"
+            },
+            "source_attribute_sha": "3146ad10ba8bed842e1e3772dd30c4d9a323c7adc0013146ad86ff1e64fa1518",
+            "source_attribute_exact": true,
+            "old_native_gate_HOLD": true,
+            "shader_normal_contract": "source world POINT F32 -> NORMALIZE -> Principled.Normal; same encoded AOV separate; internal BSDF correction unverified",
+            "linear_RGB": [
+              0.36836448311805725,
+              0.3057672083377838,
+              0.2208716720342636
+            ],
+            "rough": 0.8999999761581421,
+            "metal": 0.0,
+            "sun_readback": [
+              -0.7068465048217131,
+              -0.3713481785485278,
+              0.6020536096644705
+            ],
+            "sun_rotation": 4.228660583496094,
+            "sun_elevation": 0.6460705995559692,
+            "sun_size": 0.009250245057046413,
+            "altitude": 583.0,
+            "sun_intensity": 1.0,
+            "air": 1.0,
+            "dust": 1.0,
+            "ozone": 1.0,
+            "samples": 8,
+            "adaptive": false,
+            "denoise": false,
+            "seed": 20261225,
+            "filter": "BOX",
+            "filter_width": 1.0,
+            "exposure": -2.0,
+            "gamma": 1.0,
+            "look": "None",
+            "view": "AgX",
+            "display": "sRGB",
+            "threads": 2,
+            "world_volume": false,
+            "lights": 0,
+            "render_source_sha": "cc7183da8a57d36bd3c91d15e1700c7626aaaa81a70346f19cba74c73030dba2",
+            "plan_sha": "7ac8d278e68f1b1da4b1e860d3d4bc37ff7bb2be09bac54872c87e9ad27141d3"
+          },
+          "graph": {
+            "nodes": {
+              "Principled BSDF": {
+                "type": "ShaderNodeBsdfPrincipled",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Base Color",
+                    [
+                      0.36836448311805725,
+                      0.3057672083377838,
+                      0.2208716720342636,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Metallic",
+                    0.0
+                  ],
+                  [
+                    "Roughness",
+                    0.8999999761581421
+                  ],
+                  [
+                    "IOR",
+                    1.5
+                  ],
+                  [
+                    "Alpha",
+                    1.0
+                  ],
+                  [
+                    "Normal",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Weight",
+                    0.0
+                  ],
+                  [
+                    "Diffuse Roughness",
+                    0.0
+                  ],
+                  [
+                    "Subsurface Weight",
+                    0.0
+                  ],
+                  [
+                    "Subsurface Radius",
+                    [
+                      1.0,
+                      0.20000000298023224,
+                      0.10000000149011612
+                    ]
+                  ],
+                  [
+                    "Subsurface Scale",
+                    0.05000000074505806
+                  ],
+                  [
+                    "Subsurface IOR",
+                    1.399999976158142
+                  ],
+                  [
+                    "Subsurface Anisotropy",
+                    0.0
+                  ],
+                  [
+                    "Specular IOR Level",
+                    0.5
+                  ],
+                  [
+                    "Specular Tint",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Anisotropic",
+                    0.0
+                  ],
+                  [
+                    "Anisotropic Rotation",
+                    0.0
+                  ],
+                  [
+                    "Tangent",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Transmission Weight",
+                    0.0
+                  ],
+                  [
+                    "Coat Weight",
+                    0.0
+                  ],
+                  [
+                    "Coat Roughness",
+                    0.029999999329447746
+                  ],
+                  [
+                    "Coat IOR",
+                    1.5
+                  ],
+                  [
+                    "Coat Tint",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Coat Normal",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Sheen Weight",
+                    0.0
+                  ],
+                  [
+                    "Sheen Roughness",
+                    0.5
+                  ],
+                  [
+                    "Sheen Tint",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Emission Color",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Emission Strength",
+                    0.0
+                  ],
+                  [
+                    "Thin Film Thickness",
+                    0.0
+                  ],
+                  [
+                    "Thin Film IOR",
+                    1.3300000429153442
+                  ]
+                ]
+              },
+              "Material Output": {
+                "type": "ShaderNodeOutputMaterial",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Displacement",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Thickness",
+                    0.0
+                  ]
+                ]
+              },
+              "Attribute": {
+                "type": "ShaderNodeAttribute",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": "source_normal_world",
+                "attribute_type": "GEOMETRY",
+                "aov": null,
+                "socket": []
+              },
+              "Vector Math": {
+                "type": "ShaderNodeVectorMath",
+                "op": "NORMALIZE",
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_001",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_002",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Scale",
+                    1.0
+                  ]
+                ]
+              },
+              "Vector Math.001": {
+                "type": "ShaderNodeVectorMath",
+                "op": "SCALE",
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_001",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_002",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Scale",
+                    0.5
+                  ]
+                ]
+              },
+              "Vector Math.002": {
+                "type": "ShaderNodeVectorMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_001",
+                    [
+                      0.5,
+                      0.5,
+                      0.5
+                    ]
+                  ],
+                  [
+                    "Vector_002",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Scale",
+                    1.0
+                  ]
+                ]
+              },
+              "AOV Output": {
+                "type": "ShaderNodeOutputAOV",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": "SourceNormal",
+                "socket": [
+                  [
+                    "Color",
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Value",
+                    0.0
+                  ]
+                ]
+              },
+              "M2 native signed EGM96 H": {
+                "type": "ShaderNodeAttribute",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": "source_raw_H",
+                "attribute_type": "GEOMETRY",
+                "aov": null,
+                "socket": []
+              },
+              "M2 actual world Position": {
+                "type": "ShaderNodeNewGeometry",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": []
+              },
+              "M2 ENU XYZ": {
+                "type": "ShaderNodeSeparateXYZ",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ]
+                ]
+              },
+              "M2 delta E": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1999.477294921875
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 delta N": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    -46.00864028930664
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 bed dip x": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.037057895213365555
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 bed dip y": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    -0.037057895213365555
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 bed dip sum": {
+                "type": "ShaderNodeMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 strat H coordinate": {
+                "type": "ShaderNodeMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry offset": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    322.1986083984375
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry scale": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.05000000074505806
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry t2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry 2t": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry 3minus2t": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    3.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert entry smooth": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit offset": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    354.1986083984375
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit scale": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.05000000074505806
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit t2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit 2t": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit 3minus2t": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    3.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit smooth": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert exit inverse": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    1.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 chert band": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 strike x": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.7071067690849304
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 strike y": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.7071067690849304
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 strike sum": {
+                "type": "ShaderNodeMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 strike normalized": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0008333333535119891
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 dip x": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.7071067690849304
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 dip y": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    -0.7071067690849304
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 dip sum": {
+                "type": "ShaderNodeMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 dip normalized": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0020000000949949026
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue radius x2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue radius y2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue radius sum": {
+                "type": "ShaderNodeMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue radius sqrt": {
+                "type": "ShaderNodeMath",
+                "op": "SQRT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry offset": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    377.1986083984375
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry scale": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.05000000074505806
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry t2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry 2t": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry 3minus2t": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    3.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl entry smooth": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit offset": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    405.1986083984375
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit scale": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.05000000074505806
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit t2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit 2t": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit 3minus2t": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    3.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit smooth": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl exit inverse": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    1.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl band": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper offset": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.6499999761581421
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper scale": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.857142925262451
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper t2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper 2t": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper 3minus2t": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    3.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue taper smooth": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 tongue inverse": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    1.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl finite": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 source N components": {
+                "type": "ShaderNodeSeparateXYZ",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ]
+                ]
+              },
+              "M2 N lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    -1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 N upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 N angle": {
+                "type": "ShaderNodeMath",
+                "op": "ARCCOSINE",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 N degrees": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    57.295780181884766
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure offset": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    8.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure scale": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.05000000074505806
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure t2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure 2t": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure 3minus2t": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    3.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure smooth": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure weight span": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.6499999761581421
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 exposure blend": {
+                "type": "ShaderNodeMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.20000000298023224
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 actual world patch radius x2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 actual world patch radius y2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 actual world patch radius sum": {
+                "type": "ShaderNodeMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 actual world patch radius sqrt": {
+                "type": "ShaderNodeMath",
+                "op": "SQRT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper offset": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1600.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper scale": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0024999999441206455
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper lower": {
+                "type": "ShaderNodeMath",
+                "op": "MAXIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper upper": {
+                "type": "ShaderNodeMath",
+                "op": "MINIMUM",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    1.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper t2": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper 2t": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    2.0
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper 3minus2t": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    3.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch taper smooth": {
+                "type": "ShaderNodeMath",
+                "op": "MULTIPLY",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    0.5
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 world patch mask": {
+                "type": "ShaderNodeMath",
+                "op": "SUBTRACT",
+                "blend": null,
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Value",
+                    1.0
+                  ],
+                  [
+                    "Value_001",
+                    0.5
+                  ],
+                  [
+                    "Value_002",
+                    0.5
+                  ]
+                ]
+              },
+              "M2 marl bed mixture": {
+                "type": "ShaderNodeMixRGB",
+                "op": null,
+                "blend": "MIX",
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Fac",
+                    0.5
+                  ],
+                  [
+                    "Color1",
+                    [
+                      0.445499986410141,
+                      0.39899998903274536,
+                      0.31450000405311584,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Color2",
+                    [
+                      0.36000001430511475,
+                      0.30000001192092896,
+                      0.2199999988079071,
+                      1.0
+                    ]
+                  ]
+                ]
+              },
+              "M2 chert bed mixture": {
+                "type": "ShaderNodeMixRGB",
+                "op": null,
+                "blend": "MIX",
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Fac",
+                    0.5
+                  ],
+                  [
+                    "Color1",
+                    [
+                      0.5,
+                      0.5,
+                      0.5,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Color2",
+                    [
+                      0.3400000035762787,
+                      0.289000004529953,
+                      0.2199999988079071,
+                      1.0
+                    ]
+                  ]
+                ]
+              },
+              "M2 surface rock/soil mixture": {
+                "type": "ShaderNodeMixRGB",
+                "op": null,
+                "blend": "MIX",
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Fac",
+                    0.5
+                  ],
+                  [
+                    "Color1",
+                    [
+                      0.3725000023841858,
+                      0.31424999237060547,
+                      0.23250000178813934,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Color2",
+                    [
+                      0.5,
+                      0.5,
+                      0.5,
+                      1.0
+                    ]
+                  ]
+                ]
+              },
+              "M2 localized color": {
+                "type": "ShaderNodeMixRGB",
+                "op": null,
+                "blend": "MIX",
+                "clamp": false,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Fac",
+                    0.5
+                  ],
+                  [
+                    "Color1",
+                    [
+                      0.36836448311805725,
+                      0.3057672083377838,
+                      0.2208716720342636,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Color2",
+                    [
+                      0.5,
+                      0.5,
+                      0.5,
+                      1.0
+                    ]
+                  ]
+                ]
+              },
+              "M2 MaterialRGB AOV": {
+                "type": "ShaderNodeOutputAOV",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": "MaterialRGB",
+                "socket": [
+                  [
+                    "Color",
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Value",
+                    0.0
+                  ]
+                ]
+              },
+              "M2 weights k c m": {
+                "type": "ShaderNodeCombineXYZ",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "X",
+                    0.0
+                  ],
+                  [
+                    "Y",
+                    0.0
+                  ],
+                  [
+                    "Z",
+                    0.0
+                  ]
+                ]
+              },
+              "M2 MaterialWeights AOV": {
+                "type": "ShaderNodeOutputAOV",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": "MaterialWeights",
+                "socket": [
+                  [
+                    "Color",
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Value",
+                    0.0
+                  ]
+                ]
+              }
+            },
+            "links": [
+              [
+                "Attribute",
+                "Vector",
+                "Vector Math",
+                "Vector"
+              ],
+              [
+                "M2 ENU XYZ",
+                "X",
+                "M2 delta E",
+                "Value"
+              ],
+              [
+                "M2 ENU XYZ",
+                "Y",
+                "M2 delta N",
+                "Value"
+              ],
+              [
+                "M2 N angle",
+                "Value",
+                "M2 N degrees",
+                "Value"
+              ],
+              [
+                "M2 N degrees",
+                "Value",
+                "M2 exposure offset",
+                "Value"
+              ],
+              [
+                "M2 N lower",
+                "Value",
+                "M2 N upper",
+                "Value"
+              ],
+              [
+                "M2 N upper",
+                "Value",
+                "M2 N angle",
+                "Value"
+              ],
+              [
+                "M2 actual world Position",
+                "Position",
+                "M2 ENU XYZ",
+                "Vector"
+              ],
+              [
+                "M2 actual world patch radius sqrt",
+                "Value",
+                "M2 world patch taper offset",
+                "Value"
+              ],
+              [
+                "M2 actual world patch radius sum",
+                "Value",
+                "M2 actual world patch radius sqrt",
+                "Value"
+              ],
+              [
+                "M2 actual world patch radius x2",
+                "Value",
+                "M2 actual world patch radius sum",
+                "Value"
+              ],
+              [
+                "M2 actual world patch radius y2",
+                "Value",
+                "M2 actual world patch radius sum",
+                "Value_001"
+              ],
+              [
+                "M2 bed dip sum",
+                "Value",
+                "M2 strat H coordinate",
+                "Value_001"
+              ],
+              [
+                "M2 bed dip x",
+                "Value",
+                "M2 bed dip sum",
+                "Value"
+              ],
+              [
+                "M2 bed dip y",
+                "Value",
+                "M2 bed dip sum",
+                "Value_001"
+              ],
+              [
+                "M2 chert band",
+                "Value",
+                "M2 chert bed mixture",
+                "Fac"
+              ],
+              [
+                "M2 chert band",
+                "Value",
+                "M2 weights k c m",
+                "Y"
+              ],
+              [
+                "M2 chert bed mixture",
+                "Color",
+                "M2 surface rock/soil mixture",
+                "Color2"
+              ],
+              [
+                "M2 chert entry 2t",
+                "Value",
+                "M2 chert entry 3minus2t",
+                "Value_001"
+              ],
+              [
+                "M2 chert entry 3minus2t",
+                "Value",
+                "M2 chert entry smooth",
+                "Value_001"
+              ],
+              [
+                "M2 chert entry lower",
+                "Value",
+                "M2 chert entry upper",
+                "Value"
+              ],
+              [
+                "M2 chert entry offset",
+                "Value",
+                "M2 chert entry scale",
+                "Value"
+              ],
+              [
+                "M2 chert entry scale",
+                "Value",
+                "M2 chert entry lower",
+                "Value"
+              ],
+              [
+                "M2 chert entry smooth",
+                "Value",
+                "M2 chert band",
+                "Value"
+              ],
+              [
+                "M2 chert entry t2",
+                "Value",
+                "M2 chert entry smooth",
+                "Value"
+              ],
+              [
+                "M2 chert entry upper",
+                "Value",
+                "M2 chert entry 2t",
+                "Value"
+              ],
+              [
+                "M2 chert entry upper",
+                "Value",
+                "M2 chert entry t2",
+                "Value"
+              ],
+              [
+                "M2 chert entry upper",
+                "Value",
+                "M2 chert entry t2",
+                "Value_001"
+              ],
+              [
+                "M2 chert exit 2t",
+                "Value",
+                "M2 chert exit 3minus2t",
+                "Value_001"
+              ],
+              [
+                "M2 chert exit 3minus2t",
+                "Value",
+                "M2 chert exit smooth",
+                "Value_001"
+              ],
+              [
+                "M2 chert exit inverse",
+                "Value",
+                "M2 chert band",
+                "Value_001"
+              ],
+              [
+                "M2 chert exit lower",
+                "Value",
+                "M2 chert exit upper",
+                "Value"
+              ],
+              [
+                "M2 chert exit offset",
+                "Value",
+                "M2 chert exit scale",
+                "Value"
+              ],
+              [
+                "M2 chert exit scale",
+                "Value",
+                "M2 chert exit lower",
+                "Value"
+              ],
+              [
+                "M2 chert exit smooth",
+                "Value",
+                "M2 chert exit inverse",
+                "Value_001"
+              ],
+              [
+                "M2 chert exit t2",
+                "Value",
+                "M2 chert exit smooth",
+                "Value"
+              ],
+              [
+                "M2 chert exit upper",
+                "Value",
+                "M2 chert exit 2t",
+                "Value"
+              ],
+              [
+                "M2 chert exit upper",
+                "Value",
+                "M2 chert exit t2",
+                "Value"
+              ],
+              [
+                "M2 chert exit upper",
+                "Value",
+                "M2 chert exit t2",
+                "Value_001"
+              ],
+              [
+                "M2 delta E",
+                "Value",
+                "M2 actual world patch radius x2",
+                "Value"
+              ],
+              [
+                "M2 delta E",
+                "Value",
+                "M2 actual world patch radius x2",
+                "Value_001"
+              ],
+              [
+                "M2 delta E",
+                "Value",
+                "M2 bed dip x",
+                "Value"
+              ],
+              [
+                "M2 delta E",
+                "Value",
+                "M2 dip x",
+                "Value"
+              ],
+              [
+                "M2 delta E",
+                "Value",
+                "M2 strike x",
+                "Value"
+              ],
+              [
+                "M2 delta N",
+                "Value",
+                "M2 actual world patch radius y2",
+                "Value"
+              ],
+              [
+                "M2 delta N",
+                "Value",
+                "M2 actual world patch radius y2",
+                "Value_001"
+              ],
+              [
+                "M2 delta N",
+                "Value",
+                "M2 bed dip y",
+                "Value"
+              ],
+              [
+                "M2 delta N",
+                "Value",
+                "M2 dip y",
+                "Value"
+              ],
+              [
+                "M2 delta N",
+                "Value",
+                "M2 strike y",
+                "Value"
+              ],
+              [
+                "M2 dip normalized",
+                "Value",
+                "M2 tongue radius y2",
+                "Value"
+              ],
+              [
+                "M2 dip normalized",
+                "Value",
+                "M2 tongue radius y2",
+                "Value_001"
+              ],
+              [
+                "M2 dip sum",
+                "Value",
+                "M2 dip normalized",
+                "Value"
+              ],
+              [
+                "M2 dip x",
+                "Value",
+                "M2 dip sum",
+                "Value"
+              ],
+              [
+                "M2 dip y",
+                "Value",
+                "M2 dip sum",
+                "Value_001"
+              ],
+              [
+                "M2 exposure 2t",
+                "Value",
+                "M2 exposure 3minus2t",
+                "Value_001"
+              ],
+              [
+                "M2 exposure 3minus2t",
+                "Value",
+                "M2 exposure smooth",
+                "Value_001"
+              ],
+              [
+                "M2 exposure blend",
+                "Value",
+                "M2 surface rock/soil mixture",
+                "Fac"
+              ],
+              [
+                "M2 exposure lower",
+                "Value",
+                "M2 exposure upper",
+                "Value"
+              ],
+              [
+                "M2 exposure offset",
+                "Value",
+                "M2 exposure scale",
+                "Value"
+              ],
+              [
+                "M2 exposure scale",
+                "Value",
+                "M2 exposure lower",
+                "Value"
+              ],
+              [
+                "M2 exposure smooth",
+                "Value",
+                "M2 exposure weight span",
+                "Value_001"
+              ],
+              [
+                "M2 exposure t2",
+                "Value",
+                "M2 exposure smooth",
+                "Value"
+              ],
+              [
+                "M2 exposure upper",
+                "Value",
+                "M2 exposure 2t",
+                "Value"
+              ],
+              [
+                "M2 exposure upper",
+                "Value",
+                "M2 exposure t2",
+                "Value"
+              ],
+              [
+                "M2 exposure upper",
+                "Value",
+                "M2 exposure t2",
+                "Value_001"
+              ],
+              [
+                "M2 exposure weight span",
+                "Value",
+                "M2 exposure blend",
+                "Value_001"
+              ],
+              [
+                "M2 localized color",
+                "Color",
+                "M2 MaterialRGB AOV",
+                "Color"
+              ],
+              [
+                "M2 localized color",
+                "Color",
+                "Principled BSDF",
+                "Base Color"
+              ],
+              [
+                "M2 marl band",
+                "Value",
+                "M2 marl finite",
+                "Value"
+              ],
+              [
+                "M2 marl bed mixture",
+                "Color",
+                "M2 chert bed mixture",
+                "Color1"
+              ],
+              [
+                "M2 marl entry 2t",
+                "Value",
+                "M2 marl entry 3minus2t",
+                "Value_001"
+              ],
+              [
+                "M2 marl entry 3minus2t",
+                "Value",
+                "M2 marl entry smooth",
+                "Value_001"
+              ],
+              [
+                "M2 marl entry lower",
+                "Value",
+                "M2 marl entry upper",
+                "Value"
+              ],
+              [
+                "M2 marl entry offset",
+                "Value",
+                "M2 marl entry scale",
+                "Value"
+              ],
+              [
+                "M2 marl entry scale",
+                "Value",
+                "M2 marl entry lower",
+                "Value"
+              ],
+              [
+                "M2 marl entry smooth",
+                "Value",
+                "M2 marl band",
+                "Value"
+              ],
+              [
+                "M2 marl entry t2",
+                "Value",
+                "M2 marl entry smooth",
+                "Value"
+              ],
+              [
+                "M2 marl entry upper",
+                "Value",
+                "M2 marl entry 2t",
+                "Value"
+              ],
+              [
+                "M2 marl entry upper",
+                "Value",
+                "M2 marl entry t2",
+                "Value"
+              ],
+              [
+                "M2 marl entry upper",
+                "Value",
+                "M2 marl entry t2",
+                "Value_001"
+              ],
+              [
+                "M2 marl exit 2t",
+                "Value",
+                "M2 marl exit 3minus2t",
+                "Value_001"
+              ],
+              [
+                "M2 marl exit 3minus2t",
+                "Value",
+                "M2 marl exit smooth",
+                "Value_001"
+              ],
+              [
+                "M2 marl exit inverse",
+                "Value",
+                "M2 marl band",
+                "Value_001"
+              ],
+              [
+                "M2 marl exit lower",
+                "Value",
+                "M2 marl exit upper",
+                "Value"
+              ],
+              [
+                "M2 marl exit offset",
+                "Value",
+                "M2 marl exit scale",
+                "Value"
+              ],
+              [
+                "M2 marl exit scale",
+                "Value",
+                "M2 marl exit lower",
+                "Value"
+              ],
+              [
+                "M2 marl exit smooth",
+                "Value",
+                "M2 marl exit inverse",
+                "Value_001"
+              ],
+              [
+                "M2 marl exit t2",
+                "Value",
+                "M2 marl exit smooth",
+                "Value"
+              ],
+              [
+                "M2 marl exit upper",
+                "Value",
+                "M2 marl exit 2t",
+                "Value"
+              ],
+              [
+                "M2 marl exit upper",
+                "Value",
+                "M2 marl exit t2",
+                "Value"
+              ],
+              [
+                "M2 marl exit upper",
+                "Value",
+                "M2 marl exit t2",
+                "Value_001"
+              ],
+              [
+                "M2 marl finite",
+                "Value",
+                "M2 marl bed mixture",
+                "Fac"
+              ],
+              [
+                "M2 marl finite",
+                "Value",
+                "M2 weights k c m",
+                "Z"
+              ],
+              [
+                "M2 native signed EGM96 H",
+                "Fac",
+                "M2 strat H coordinate",
+                "Value"
+              ],
+              [
+                "M2 source N components",
+                "Z",
+                "M2 N lower",
+                "Value"
+              ],
+              [
+                "M2 strat H coordinate",
+                "Value",
+                "M2 chert entry offset",
+                "Value"
+              ],
+              [
+                "M2 strat H coordinate",
+                "Value",
+                "M2 chert exit offset",
+                "Value"
+              ],
+              [
+                "M2 strat H coordinate",
+                "Value",
+                "M2 marl entry offset",
+                "Value"
+              ],
+              [
+                "M2 strat H coordinate",
+                "Value",
+                "M2 marl exit offset",
+                "Value"
+              ],
+              [
+                "M2 strike normalized",
+                "Value",
+                "M2 tongue radius x2",
+                "Value"
+              ],
+              [
+                "M2 strike normalized",
+                "Value",
+                "M2 tongue radius x2",
+                "Value_001"
+              ],
+              [
+                "M2 strike sum",
+                "Value",
+                "M2 strike normalized",
+                "Value"
+              ],
+              [
+                "M2 strike x",
+                "Value",
+                "M2 strike sum",
+                "Value"
+              ],
+              [
+                "M2 strike y",
+                "Value",
+                "M2 strike sum",
+                "Value_001"
+              ],
+              [
+                "M2 surface rock/soil mixture",
+                "Color",
+                "M2 localized color",
+                "Color2"
+              ],
+              [
+                "M2 tongue inverse",
+                "Value",
+                "M2 marl finite",
+                "Value_001"
+              ],
+              [
+                "M2 tongue radius sqrt",
+                "Value",
+                "M2 tongue taper offset",
+                "Value"
+              ],
+              [
+                "M2 tongue radius sum",
+                "Value",
+                "M2 tongue radius sqrt",
+                "Value"
+              ],
+              [
+                "M2 tongue radius x2",
+                "Value",
+                "M2 tongue radius sum",
+                "Value"
+              ],
+              [
+                "M2 tongue radius y2",
+                "Value",
+                "M2 tongue radius sum",
+                "Value_001"
+              ],
+              [
+                "M2 tongue taper 2t",
+                "Value",
+                "M2 tongue taper 3minus2t",
+                "Value_001"
+              ],
+              [
+                "M2 tongue taper 3minus2t",
+                "Value",
+                "M2 tongue taper smooth",
+                "Value_001"
+              ],
+              [
+                "M2 tongue taper lower",
+                "Value",
+                "M2 tongue taper upper",
+                "Value"
+              ],
+              [
+                "M2 tongue taper offset",
+                "Value",
+                "M2 tongue taper scale",
+                "Value"
+              ],
+              [
+                "M2 tongue taper scale",
+                "Value",
+                "M2 tongue taper lower",
+                "Value"
+              ],
+              [
+                "M2 tongue taper smooth",
+                "Value",
+                "M2 tongue inverse",
+                "Value_001"
+              ],
+              [
+                "M2 tongue taper t2",
+                "Value",
+                "M2 tongue taper smooth",
+                "Value"
+              ],
+              [
+                "M2 tongue taper upper",
+                "Value",
+                "M2 tongue taper 2t",
+                "Value"
+              ],
+              [
+                "M2 tongue taper upper",
+                "Value",
+                "M2 tongue taper t2",
+                "Value"
+              ],
+              [
+                "M2 tongue taper upper",
+                "Value",
+                "M2 tongue taper t2",
+                "Value_001"
+              ],
+              [
+                "M2 weights k c m",
+                "Vector",
+                "M2 MaterialWeights AOV",
+                "Color"
+              ],
+              [
+                "M2 world patch mask",
+                "Value",
+                "M2 localized color",
+                "Fac"
+              ],
+              [
+                "M2 world patch mask",
+                "Value",
+                "M2 weights k c m",
+                "X"
+              ],
+              [
+                "M2 world patch taper 2t",
+                "Value",
+                "M2 world patch taper 3minus2t",
+                "Value_001"
+              ],
+              [
+                "M2 world patch taper 3minus2t",
+                "Value",
+                "M2 world patch taper smooth",
+                "Value_001"
+              ],
+              [
+                "M2 world patch taper lower",
+                "Value",
+                "M2 world patch taper upper",
+                "Value"
+              ],
+              [
+                "M2 world patch taper offset",
+                "Value",
+                "M2 world patch taper scale",
+                "Value"
+              ],
+              [
+                "M2 world patch taper scale",
+                "Value",
+                "M2 world patch taper lower",
+                "Value"
+              ],
+              [
+                "M2 world patch taper smooth",
+                "Value",
+                "M2 world patch mask",
+                "Value_001"
+              ],
+              [
+                "M2 world patch taper t2",
+                "Value",
+                "M2 world patch taper smooth",
+                "Value"
+              ],
+              [
+                "M2 world patch taper upper",
+                "Value",
+                "M2 world patch taper 2t",
+                "Value"
+              ],
+              [
+                "M2 world patch taper upper",
+                "Value",
+                "M2 world patch taper t2",
+                "Value"
+              ],
+              [
+                "M2 world patch taper upper",
+                "Value",
+                "M2 world patch taper t2",
+                "Value_001"
+              ],
+              [
+                "Principled BSDF",
+                "BSDF",
+                "Material Output",
+                "Surface"
+              ],
+              [
+                "Vector Math",
+                "Vector",
+                "M2 source N components",
+                "Vector"
+              ],
+              [
+                "Vector Math",
+                "Vector",
+                "Principled BSDF",
+                "Normal"
+              ],
+              [
+                "Vector Math",
+                "Vector",
+                "Vector Math.001",
+                "Vector"
+              ],
+              [
+                "Vector Math.001",
+                "Vector",
+                "Vector Math.002",
+                "Vector"
+              ],
+              [
+                "Vector Math.002",
+                "Vector",
+                "AOV Output",
+                "Color"
+              ]
+            ]
+          },
+          "old_graph": {
+            "nodes": {
+              "Principled BSDF": {
+                "type": "ShaderNodeBsdfPrincipled",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Base Color",
+                    [
+                      0.36836448311805725,
+                      0.3057672083377838,
+                      0.2208716720342636,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Metallic",
+                    0.0
+                  ],
+                  [
+                    "Roughness",
+                    0.8999999761581421
+                  ],
+                  [
+                    "IOR",
+                    1.5
+                  ],
+                  [
+                    "Alpha",
+                    1.0
+                  ],
+                  [
+                    "Normal",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Weight",
+                    0.0
+                  ],
+                  [
+                    "Diffuse Roughness",
+                    0.0
+                  ],
+                  [
+                    "Subsurface Weight",
+                    0.0
+                  ],
+                  [
+                    "Subsurface Radius",
+                    [
+                      1.0,
+                      0.20000000298023224,
+                      0.10000000149011612
+                    ]
+                  ],
+                  [
+                    "Subsurface Scale",
+                    0.05000000074505806
+                  ],
+                  [
+                    "Subsurface IOR",
+                    1.399999976158142
+                  ],
+                  [
+                    "Subsurface Anisotropy",
+                    0.0
+                  ],
+                  [
+                    "Specular IOR Level",
+                    0.5
+                  ],
+                  [
+                    "Specular Tint",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Anisotropic",
+                    0.0
+                  ],
+                  [
+                    "Anisotropic Rotation",
+                    0.0
+                  ],
+                  [
+                    "Tangent",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Transmission Weight",
+                    0.0
+                  ],
+                  [
+                    "Coat Weight",
+                    0.0
+                  ],
+                  [
+                    "Coat Roughness",
+                    0.029999999329447746
+                  ],
+                  [
+                    "Coat IOR",
+                    1.5
+                  ],
+                  [
+                    "Coat Tint",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Coat Normal",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Sheen Weight",
+                    0.0
+                  ],
+                  [
+                    "Sheen Roughness",
+                    0.5
+                  ],
+                  [
+                    "Sheen Tint",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Emission Color",
+                    [
+                      1.0,
+                      1.0,
+                      1.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Emission Strength",
+                    0.0
+                  ],
+                  [
+                    "Thin Film Thickness",
+                    0.0
+                  ],
+                  [
+                    "Thin Film IOR",
+                    1.3300000429153442
+                  ]
+                ]
+              },
+              "Material Output": {
+                "type": "ShaderNodeOutputMaterial",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Displacement",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Thickness",
+                    0.0
+                  ]
+                ]
+              },
+              "Attribute": {
+                "type": "ShaderNodeAttribute",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": "source_normal_world",
+                "attribute_type": "GEOMETRY",
+                "aov": null,
+                "socket": []
+              },
+              "Vector Math": {
+                "type": "ShaderNodeVectorMath",
+                "op": "NORMALIZE",
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_001",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_002",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Scale",
+                    1.0
+                  ]
+                ]
+              },
+              "Vector Math.001": {
+                "type": "ShaderNodeVectorMath",
+                "op": "SCALE",
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_001",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_002",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Scale",
+                    0.5
+                  ]
+                ]
+              },
+              "Vector Math.002": {
+                "type": "ShaderNodeVectorMath",
+                "op": "ADD",
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": null,
+                "socket": [
+                  [
+                    "Vector",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Vector_001",
+                    [
+                      0.5,
+                      0.5,
+                      0.5
+                    ]
+                  ],
+                  [
+                    "Vector_002",
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    "Scale",
+                    1.0
+                  ]
+                ]
+              },
+              "AOV Output": {
+                "type": "ShaderNodeOutputAOV",
+                "op": null,
+                "blend": null,
+                "clamp": null,
+                "attribute": null,
+                "attribute_type": null,
+                "aov": "SourceNormal",
+                "socket": [
+                  [
+                    "Color",
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  [
+                    "Value",
+                    0.0
+                  ]
+                ]
+              }
+            },
+            "links": [
+              [
+                "Attribute",
+                "Vector",
+                "Vector Math",
+                "Vector"
+              ],
+              [
+                "Principled BSDF",
+                "BSDF",
+                "Material Output",
+                "Surface"
+              ],
+              [
+                "Vector Math",
+                "Vector",
+                "Principled BSDF",
+                "Normal"
+              ],
+              [
+                "Vector Math",
+                "Vector",
+                "Vector Math.001",
+                "Vector"
+              ],
+              [
+                "Vector Math.001",
+                "Vector",
+                "Vector Math.002",
+                "Vector"
+              ],
+              [
+                "Vector Math.002",
+                "Vector",
+                "AOV Output",
+                "Color"
+              ]
+            ]
+          },
+          "raw_H_sha": "ebd4fe607bd93e2152f6e588e00e5444ebb000bd2319012fdf22ecf0ef4821ea",
+          "source_H_sha": "5716af1728bcef6f14a3518f2c7b490b15c59ceab4628e7db71a832157ffd1c2",
+          "source_H_range": [
+            -423,
+            1053
+          ],
+          "exposure": -4.0,
+          "field_sha": "e595f93a2865f6ddd747b910bc8c1e63a062b872199b12212b496ec3b077f629",
+          "field_proxy_sha": "28ab1ec7a67c2d5ebec02574d1f432250d08cdef1dfbcb57e4c7413d11a7633f",
+          "plan_sha": "a623d1112e2348a61f86eea788ad8b062b911b6a3e9f256ec5e2ec5208f23d0d",
+          "source_sha": "954257a86305d9d1980054a7e8a0e31242b5aca6bfdb222e8559c4bfce3e7d02",
+          "add_nodes": 102,
+          "expected_channels": [
+            "S1.Combined.A",
+            "S1.Combined.B",
+            "S1.Combined.G",
+            "S1.Combined.R",
+            "S1.Depth.Z",
+            "S1.IndexOB.X",
+            "S1.MaterialRGB.A",
+            "S1.MaterialRGB.B",
+            "S1.MaterialRGB.G",
+            "S1.MaterialRGB.R",
+            "S1.MaterialWeights.A",
+            "S1.MaterialWeights.B",
+            "S1.MaterialWeights.G",
+            "S1.MaterialWeights.R",
+            "S1.Position.X",
+            "S1.Position.Y",
+            "S1.Position.Z",
+            "S1.SourceNormal.A",
+            "S1.SourceNormal.B",
+            "S1.SourceNormal.G",
+            "S1.SourceNormal.R"
+          ]
+        },
+        "synthetic_field": true,
+        "synthetic_BVH": true,
+        "planned_spp": 1,
+        "no_beauty": true
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/BEAUTY-MANIFEST.json",
+      "source_sha256": "34a6796f8fea5603a8e2ec00e7ec9482d435d8aaac00d37c2321ca92a3f0ecca",
+      "record": {
+        "status": "PREPARED_ONLY_AWAITING_INDEPENDENT_QA_AND_PARENT_APPROVAL",
+        "no_beauty_run": true,
+        "read_only_inputs": [
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/PLAN.md",
+            "bytes": 7229,
+            "sha256": "a623d1112e2348a61f86eea788ad8b062b911b6a3e9f256ec5e2ec5208f23d0d"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/shader.py",
+            "bytes": 19407,
+            "sha256": "954257a86305d9d1980054a7e8a0e31242b5aca6bfdb222e8559c4bfce3e7d02"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/evidence.json",
+            "bytes": 11825,
+            "sha256": "0153ec6d8fa00215eca6395f3bd0b3e27cc759988de919e9e29fa62954308e21"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/preflight.json",
+            "bytes": 87353,
+            "sha256": "2436130dede6aa30998b4fc03612d6de6869c36470bcc15dbe86de16196af2a6"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic.log",
+            "bytes": 10373,
+            "sha256": "3b65bb0e98cbd418f02298b3de516c047ab4a9a3024e1281bc893bd12c4caa4c"
+          },
+          {
+            "path": "terramesh-measured-geodetic-g1-private-20261225/actual/geometry.npz",
+            "bytes": 61489566,
+            "sha256": "adb07cac90efeded104f77c41af388e7e534f641b6bdc5fa1b58b9d733747426"
+          },
+          {
+            "path": "terramesh-measured-geodetic-g1-private-20261225/actual/enu-display.glb",
+            "bytes": 20551440,
+            "sha256": "a9aecccf85bcb002278c7b8865033bcfe8a274a5a9de0020a4a2c9b5b75e08b0"
+          },
+          {
+            "path": "terramesh-measured-scenic-s1-adapter-private-20261225/adapter.py",
+            "bytes": 23035,
+            "sha256": "cc7183da8a57d36bd3c91d15e1700c7626aaaa81a70346f19cba74c73030dba2"
+          },
+          {
+            "path": "terramesh-measured-s1-exposure-e1-private-20261225/evidence.json",
+            "bytes": 4214,
+            "sha256": "5ecf19f6268aaf193f0b433f8f0c2f6b2baa59e26b7df8cc8c621be7b64a351b"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/high.exr",
+            "bytes": 4842620,
+            "sha256": "ec1dbfe7380dac013b44abc6857d190cb518cfb109c02ab7adffab42860225fe"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/high-RAW-RECEIPT.json",
+            "bytes": 236,
+            "sha256": "716ca7c3cd1412fb29fbcffb5bb66434e4eee6bdc1ba5b02b412fdba94e10956"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/high/evidence.json",
+            "bytes": 4885,
+            "sha256": "504391478af0c2e424efeeb5e60870d90e67ee481f3e18184cf7870748c0b068"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/high/actual-material.npz",
+            "bytes": 8708376,
+            "sha256": "ad8049734d3be0cec67b6f0569da36bb35df1f2bc25aa69a87de0f8b208c64ae"
+          },
+          {
+            "path": "terramesh-measured-scenic-s1-adapter-private-20261225/render-actual/high.exr",
+            "bytes": 2999140,
+            "sha256": "f4e0c058459ebdd66db509979ddda4fdcbff189bdb0a3ff27608ed1805b554ce"
+          },
+          {
+            "path": "terramesh-measured-s1-exposure-e1-private-20261225/fixed/high.png",
+            "bytes": 100019,
+            "sha256": "48bc8730daabb8c23a28658fc46d30bdd05337d0700ee2e0fb7614916f54a29d"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/low.exr",
+            "bytes": 4842619,
+            "sha256": "5c1cb1a6bf641f432a50e15c60f47324124a7642c257015305f42208baeca786"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/low-RAW-RECEIPT.json",
+            "bytes": 235,
+            "sha256": "01600e0e05fb2e2ef48c45e99c5222f487f08b175317cd9cc1872a3eb420ec05"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/low/evidence.json",
+            "bytes": 5134,
+            "sha256": "7bf7eb73baa816ae3bc8e060904887c0779ddca793438332b25acf3787357291"
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/low/actual-material.npz",
+            "bytes": 1398456,
+            "sha256": "c8abe2938955b137c3196a8baaf4737584a89b35c33050f8b9c9cce3227c8c4d"
+          },
+          {
+            "path": "terramesh-measured-scenic-s1-adapter-private-20261225/render-actual/low.exr",
+            "bytes": 2999139,
+            "sha256": "4c68eaa55992096cced50f6776624a797ae545346a68863eb3c48df0c58887c4"
+          },
+          {
+            "path": "terramesh-measured-s1-exposure-e1-private-20261225/fixed/low.png",
+            "bytes": 70640,
+            "sha256": "3d84f22c0af4dfcdf01b36ef1dcbc4765c4a09f6fed2a3e78001c8f91082285c"
+          }
+        ],
+        "fixed": {
+          "views": [
+            "high",
+            "low"
+          ],
+          "samples": 8,
+          "resolution": [
+            320,
+            180
+          ],
+          "CPU_threads": 2,
+          "hard_wall_seconds": 30,
+          "render_seed": 20261225,
+          "filter": "BOX1",
+          "exposure": -4,
+          "look": "AgX None",
+          "roughness": 0.9,
+          "normal_contract": "same exact source world normalized POINT attribute",
+          "source_geometry_unchanged": true,
+          "only_material_change": "M2 B Base Color graph (same D preflight), no other material/light/camera/geometry change",
+          "diagnostic_AOVs": [
+            "SourceNormal",
+            "MaterialRGB",
+            "MaterialWeights"
+          ],
+          "output": "uncompressed float32 multilayer EXR + same render native 8bit RGBA PNG, one each",
+          "A": "existing exact S1 raw + E1 display only, no rerender",
+          "no_8spp_AOV_firsthit_equality": true
+        },
+        "command": [
+          "timeout",
+          "-s",
+          "TERM",
+          "30s",
+          "blender",
+          "--background",
+          "--factory-startup",
+          "--disable-autoexec",
+          "--threads",
+          "2",
+          "--python-exit-code",
+          "1",
+          "--python",
+          "terramesh-measured-geology-g1-shader-private-20261225/shader.py",
+          "--",
+          "beauty"
+        ],
+        "prereq": "Independent D actual raw EXR QA and parent explicit approval; assert manifest hashes/beauty directory absent before command; no rerender or retune if actual fails",
+        "art": "Independent art after technical only. No exact geology/ancient reconstruction claim or main integration."
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/LOW-CONTINUATION-MANIFEST.json",
+      "source_sha256": "cf7f6423094ff0235dfaed4a7992fbfe755e06ffa113cfefd93c469238438494",
+      "record": {
+        "status": "PREPARED_ONLY_AWAITING_PARENT_DECISION",
+        "no_render": true,
+        "old_aggregate_time_failure_preserved": true,
+        "identical_loop_body_AST_text_comparison": true,
+        "immutable": [
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/low_continuation.py",
+            "sha256": "dea28adccd67f1cca514ec213abf8ac2e4c5aa478479623f33bb69ecd0b8bf5f",
+            "bytes": 4356
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/shader.py",
+            "sha256": "954257a86305d9d1980054a7e8a0e31242b5aca6bfdb222e8559c4bfce3e7d02",
+            "bytes": 19407
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/PLAN.md",
+            "sha256": "a623d1112e2348a61f86eea788ad8b062b911b6a3e9f256ec5e2ec5208f23d0d",
+            "bytes": 7229
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/BEAUTY-MANIFEST.json",
+            "sha256": "34a6796f8fea5603a8e2ec00e7ec9482d435d8aaac00d37c2321ca92a3f0ecca",
+            "bytes": 6077
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/evidence.json",
+            "sha256": "0153ec6d8fa00215eca6395f3bd0b3e27cc759988de919e9e29fa62954308e21",
+            "bytes": 11825
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/diagnostic-actual/preflight.json",
+            "sha256": "2436130dede6aa30998b4fc03612d6de6869c36470bcc15dbe86de16196af2a6",
+            "bytes": 87353
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/beauty-actual/PARTIAL-HOLD.json",
+            "sha256": "6ec7f2659ab95fc8557e31ef1ecc56f3a26c9dcee69ef603516f5ce277ffd010",
+            "bytes": 1573
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/beauty-actual/high.exr",
+            "sha256": "e5af71af4df8012e1e20814e84a530f4d6e26934719c09a61ca083c65e46c571",
+            "bytes": 4842620
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/beauty-actual/high.png",
+            "sha256": "5e71bb78ac17bb0a0f6b0f93ae387169358aab8a0ae076ecd0961645d8239f02",
+            "bytes": 99779
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/beauty-actual/high-evidence.json",
+            "sha256": "bcb9e266c09fb65e1369d49387c1e0dc5339263e7900e8acab49168ee4717f16",
+            "bytes": 3933
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/beauty-actual/high-comparison.png",
+            "sha256": "59f168fadc3fe86715b36cb5104a184999f9119b73d15538d51997cd761e0b7c",
+            "bytes": 158746
+          },
+          {
+            "path": "terramesh-measured-geology-g1-shader-private-20261225/beauty.log",
+            "sha256": "4476e7357e8b00f111d834623d02fc7f14f13d99877cc32a5da01aae92ec682c",
+            "bytes": 8880
+          }
+        ],
+        "only_view": "low",
+        "sample_count": 8,
+        "resolution": [
+          320,
+          180
+        ],
+        "CPU_threads": 2,
+        "hard_wall_seconds": 30,
+        "source_unchanged": true,
+        "no_high_rerender": true,
+        "command": [
+          "timeout",
+          "-s",
+          "TERM",
+          "30s",
+          "blender",
+          "--background",
+          "--factory-startup",
+          "--disable-autoexec",
+          "--threads",
+          "2",
+          "--python-exit-code",
+          "1",
+          "--python",
+          "terramesh-measured-geology-g1-shader-private-20261225/low_continuation.py",
+          "--",
+          "low-only"
+        ],
+        "disposition": "High art not clear gain. Low separate trial only if parent judges complementary comparison worthwhile. Original 30sec full pair performance remains HOLD even if low separately passes. No coefficient changes or retry."
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/beauty-actual/high-evidence.json",
+      "source_sha256": "bcb9e266c09fb65e1369d49387c1e0dc5339263e7900e8acab49168ee4717f16",
+      "record": {
+        "raw": {
+          "view": "high",
+          "raw_exr_sha": "e5af71af4df8012e1e20814e84a530f4d6e26934719c09a61ca083c65e46c571",
+          "png_sha": "5e71bb78ac17bb0a0f6b0f93ae387169358aab8a0ae076ecd0961645d8239f02",
+          "render_s": 5.414272238995181
+        },
+        "passes": {
+          "exr": {
+            "version": 2,
+            "channels": [
+              "S1.Combined.A",
+              "S1.Combined.B",
+              "S1.Combined.G",
+              "S1.Combined.R",
+              "S1.Depth.Z",
+              "S1.IndexOB.X",
+              "S1.MaterialRGB.A",
+              "S1.MaterialRGB.B",
+              "S1.MaterialRGB.G",
+              "S1.MaterialRGB.R",
+              "S1.MaterialWeights.A",
+              "S1.MaterialWeights.B",
+              "S1.MaterialWeights.G",
+              "S1.MaterialWeights.R",
+              "S1.Position.X",
+              "S1.Position.Y",
+              "S1.Position.Z",
+              "S1.SourceNormal.A",
+              "S1.SourceNormal.B",
+              "S1.SourceNormal.G",
+              "S1.SourceNormal.R"
+            ],
+            "width": 320,
+            "height": 180,
+            "compression": "NONE",
+            "sha256": "e5af71af4df8012e1e20814e84a530f4d6e26934719c09a61ca083c65e46c571",
+            "bytes": 4842620
+          },
+          "ground": 57600,
+          "sky": 0,
+          "stable_ground": 54409,
+          "stable_sky": 0,
+          "transition": 3191,
+          "projection_error_px_max": 0.0,
+          "forward_Z_error_m_max": 0.000807020428510441,
+          "first_hit_error_m_max": 0.0032962892938583326,
+          "sky_Z_finite": 0,
+          "sky_Z_minmax": null,
+          "linear_luma": {
+            "n": 57600,
+            "p10": 6.6286456542205805,
+            "p50": 9.112238358545303,
+            "p90": 11.607874227647782
+          },
+          "distance_bins": [
+            {
+              "range_m": [
+                0,
+                2000
+              ],
+              "distance": {
+                "n": 0
+              },
+              "linear_luma": {
+                "n": 0
+              }
+            },
+            {
+              "range_m": [
+                2000,
+                8000
+              ],
+              "distance": {
+                "n": 52635,
+                "p10": 4611.87009497418,
+                "p50": 5589.3326232783875,
+                "p90": 7218.512900602721
+              },
+              "linear_luma": {
+                "n": 52635,
+                "p10": 6.760827915439606,
+                "p50": 9.210876894950866,
+                "p90": 11.678981391906738
+              }
+            },
+            {
+              "range_m": [
+                8000,
+                20000
+              ],
+              "distance": {
+                "n": 1774,
+                "p10": 8025.031587410258,
+                "p50": 8143.305007182756,
+                "p90": 8370.322404953127
+              },
+              "linear_luma": {
+                "n": 1774,
+                "p10": 6.721460685491562,
+                "p50": 8.691687564134597,
+                "p90": 10.898147144327163
+              }
+            },
+            {
+              "range_m": [
+                20000,
+                40000
+              ],
+              "distance": {
+                "n": 0
+              },
+              "linear_luma": {
+                "n": 0
+              }
+            },
+            {
+              "range_m": [
+                40000,
+                null
+              ],
+              "distance": {
+                "n": 0
+              },
+              "linear_luma": {
+                "n": 0
+              }
+            }
+          ]
+        },
+        "scene_linear_A": {
+          "n": 54409,
+          "min": 3.4468910672187807,
+          "p10": 6.382267825002669,
+          "median": 8.724010730457307,
+          "p90": 10.994608070678712,
+          "p99": 12.456784154937743,
+          "max": 14.36168980331421,
+          "mean": 8.700605727047586,
+          "p90_p10": 4.612340245676043
+        },
+        "scene_linear_B": {
+          "n": 54409,
+          "min": 3.4588945799350737,
+          "p10": 6.7592077619552615,
+          "median": 9.193011583709717,
+          "p90": 11.656218473091128,
+          "p99": 13.969911630714414,
+          "max": 16.986086008644104,
+          "mean": 9.215106254697131,
+          "p90_p10": 4.8970107111358665
+        },
+        "paired_linear_delta": {
+          "n": 54409,
+          "min": -0.5086954948425291,
+          "p10": 0.0,
+          "median": 0.5158717607498167,
+          "p90": 1.139273365526199,
+          "p99": 2.1293424270019496,
+          "max": 3.367139454364775,
+          "mean": 0.514500527649545,
+          "p90_p10": 1.139273365526199
+        },
+        "raw_pass_sha": "e5e097468cc756b967fcf745d3b1db4e4509d60fc5b241b71412fd9a970a9a9e",
+        "A_unchanged": true,
+        "no_8spp_AOV_vs_firsthit_claim": true
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/beauty-actual/PARTIAL-HOLD.json",
+      "source_sha256": "6ec7f2659ab95fc8557e31ef1ecc56f3a26c9dcee69ef603516f5ce277ffd010",
+      "record": {
+        "status": "HIGH_ONLY_TECHNICAL_PASS_LOW_INCOMPLETE_TIME_CAP_HOLD",
+        "wall_s": 30.065,
+        "log_sha": "4476e7357e8b00f111d834623d02fc7f14f13d99877cc32a5da01aae92ec682c",
+        "high_EXR_sha": "e5af71af4df8012e1e20814e84a530f4d6e26934719c09a61ca083c65e46c571",
+        "high_PNG_sha": "5e71bb78ac17bb0a0f6b0f93ae387169358aab8a0ae076ecd0961645d8239f02",
+        "comparison_sha": "59f168fadc3fe86715b36cb5104a184999f9119b73d15538d51997cd761e0b7c",
+        "A_PNG_sha": "48bc8730daabb8c23a28658fc46d30bdd05337d0700ee2e0fb7614916f54a29d",
+        "B_low_exr": false,
+        "B_low_png": false,
+        "display_stats": {
+          "mean_linear_luma_A": 0.4033798751544074,
+          "mean_linear_luma_B": 0.4165511431022841,
+          "linear_luma_p90_p10_A": 0.12483489213711568,
+          "linear_luma_p90_p10_B": 0.12589092680742142,
+          "pure_clip_A": 0,
+          "pure_clip_B": 0,
+          "pixels_changed": 46729
+        },
+        "high_scene_linear_A": {
+          "n": 54409,
+          "min": 3.4468910672187807,
+          "p10": 6.382267825002669,
+          "median": 8.724010730457307,
+          "p90": 10.994608070678712,
+          "p99": 12.456784154937743,
+          "max": 14.36168980331421,
+          "mean": 8.700605727047586,
+          "p90_p10": 4.612340245676043
+        },
+        "high_scene_linear_B": {
+          "n": 54409,
+          "min": 3.4588945799350737,
+          "p10": 6.7592077619552615,
+          "median": 9.193011583709717,
+          "p90": 11.656218473091128,
+          "p99": 13.969911630714414,
+          "max": 16.986086008644104,
+          "mean": 9.215106254697131,
+          "p90_p10": 4.8970107111358665
+        },
+        "source_normal_D_high_strict_unproven_21_of_54402": true,
+        "full_art_comparison_not_completed": true,
+        "no_retry": true
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/beauty-low-continuation-actual/evidence.json",
+      "source_sha256": "3cdb45d0741a1117fe73e77471e39c38bb624a1ff5c5c5a488234fc98eacc6ea",
+      "record": {
+        "status": "TECHNICAL_LOW_CONTINUATION_ONLY",
+        "views": [
+          {
+            "raw": {
+              "view": "low",
+              "raw_exr_sha": "d11a93cce1f77d7bceab594d14d2d0aa0caacf3837e4c728f4d63d218aefc9c4",
+              "png_sha": "719ae7b49dc89f8318b27bface70da149b7117fc008e159fcdf3d3b928abe928",
+              "render_s": 4.110672248993069
+            },
+            "passes": {
+              "exr": {
+                "version": 2,
+                "channels": [
+                  "S1.Combined.A",
+                  "S1.Combined.B",
+                  "S1.Combined.G",
+                  "S1.Combined.R",
+                  "S1.Depth.Z",
+                  "S1.IndexOB.X",
+                  "S1.MaterialRGB.A",
+                  "S1.MaterialRGB.B",
+                  "S1.MaterialRGB.G",
+                  "S1.MaterialRGB.R",
+                  "S1.MaterialWeights.A",
+                  "S1.MaterialWeights.B",
+                  "S1.MaterialWeights.G",
+                  "S1.MaterialWeights.R",
+                  "S1.Position.X",
+                  "S1.Position.Y",
+                  "S1.Position.Z",
+                  "S1.SourceNormal.A",
+                  "S1.SourceNormal.B",
+                  "S1.SourceNormal.G",
+                  "S1.SourceNormal.R"
+                ],
+                "width": 320,
+                "height": 180,
+                "compression": "NONE",
+                "sha256": "d11a93cce1f77d7bceab594d14d2d0aa0caacf3837e4c728f4d63d218aefc9c4",
+                "bytes": 4842619
+              },
+              "ground": 32879,
+              "sky": 24721,
+              "stable_ground": 8715,
+              "stable_sky": 23787,
+              "transition": 25098,
+              "projection_error_px_max": 0.0,
+              "forward_Z_error_m_max": 0.0009720022171677556,
+              "first_hit_error_m_max": 0.005943019209098807,
+              "sky_Z_finite": 24721,
+              "sky_Z_minmax": [
+                10000000000.0,
+                10000000000.0
+              ],
+              "linear_luma": {
+                "n": 57600,
+                "p10": 4.722058233361245,
+                "p50": 7.942753578138351,
+                "p90": 10.994056839923859
+              },
+              "distance_bins": [
+                {
+                  "range_m": [
+                    0,
+                    2000
+                  ],
+                  "distance": {
+                    "n": 7631,
+                    "p10": 504.8675007458629,
+                    "p50": 656.6386083389007,
+                    "p90": 1435.5563377913074
+                  },
+                  "linear_luma": {
+                    "n": 7631,
+                    "p10": 8.976244418430328,
+                    "p50": 10.16482093667984,
+                    "p90": 12.153928208732603
+                  }
+                },
+                {
+                  "range_m": [
+                    2000,
+                    8000
+                  ],
+                  "distance": {
+                    "n": 822,
+                    "p10": 2903.0799146009963,
+                    "p50": 3241.110420416772,
+                    "p90": 4527.617287315806
+                  },
+                  "linear_luma": {
+                    "n": 822,
+                    "p10": 9.938429297523498,
+                    "p50": 11.399178138446809,
+                    "p90": 14.293562869091033
+                  }
+                },
+                {
+                  "range_m": [
+                    8000,
+                    20000
+                  ],
+                  "distance": {
+                    "n": 0
+                  },
+                  "linear_luma": {
+                    "n": 0
+                  }
+                },
+                {
+                  "range_m": [
+                    20000,
+                    40000
+                  ],
+                  "distance": {
+                    "n": 262,
+                    "p10": 26141.687998900714,
+                    "p50": 26780.741546811118,
+                    "p90": 28561.0474093248
+                  },
+                  "linear_luma": {
+                    "n": 262,
+                    "p10": 9.933883738136291,
+                    "p50": 11.09215557346344,
+                    "p90": 12.461355321159363
+                  }
+                },
+                {
+                  "range_m": [
+                    40000,
+                    null
+                  ],
+                  "distance": {
+                    "n": 0
+                  },
+                  "linear_luma": {
+                    "n": 0
+                  }
+                }
+              ]
+            },
+            "scene_linear_A": {
+              "n": 8715,
+              "min": 6.250010175085068,
+              "p10": 8.528130920505523,
+              "median": 9.708083578014373,
+              "p90": 11.43853636302948,
+              "p99": 12.988423291921626,
+              "max": 14.184772273635865,
+              "mean": 9.846695348427149,
+              "p90_p10": 2.910405442523956
+            },
+            "scene_linear_B": {
+              "n": 8715,
+              "min": 6.904672703742981,
+              "p10": 9.027180822048187,
+              "median": 10.313392824649812,
+              "p90": 12.374356970806122,
+              "p99": 14.580585042007462,
+              "max": 17.654447595787047,
+              "mean": 10.521320200730573,
+              "p90_p10": 3.347176148757935
+            },
+            "paired_linear_delta": {
+              "n": 8715,
+              "min": -0.3412460499763501,
+              "p10": 0.07976522291183451,
+              "median": 0.6386701101303096,
+              "p90": 1.2843919058990476,
+              "p99": 2.4276513272914957,
+              "max": 3.533551515579223,
+              "mean": 0.6746248523034245,
+              "p90_p10": 1.2046266829872132
+            },
+            "raw_pass_sha": "e9df87611a3dc86c5bd545af909d000dcd8304612a4a8aca6e94bef5ce9b6eea",
+            "A_unchanged": true,
+            "no_8spp_AOV_vs_firsthit_claim": true
+          }
+        ],
+        "elapsed_s": 13.267294436998782,
+        "art_unjudged": true,
+        "no_geology_calibration": true,
+        "original_aggregate_30s_HOLD_retained": true,
+        "high_no_rerender": true,
+        "continuation_source_sha": "dea28adccd67f1cca514ec213abf8ac2e4c5aa478479623f33bb69ecd0b8bf5f"
+      }
+    },
+    {
+      "logical_record": "terramesh-measured-geology-g1-shader-private-20261225/beauty-low-continuation-actual/BOTH-RECEIPT.json",
+      "source_sha256": "c5d77f89031c2377dbf11f1ce3d500ba328ab69d6f8b73a95c7615280a1501ed",
+      "record": {
+        "status": "BOTH_IMAGES_TECHNICAL_COMPLETION_SEPARATE_BUDGET_ORIGINAL_PAIR_HOLD_ART_PENDING",
+        "low_wall_s": 16.207,
+        "original_pair_timeout_s": 30.065,
+        "high_not_rerendered": true,
+        "low_completed_only_once": true,
+        "low_source_sha": "dea28adccd67f1cca514ec213abf8ac2e4c5aa478479623f33bb69ecd0b8bf5f",
+        "low_EXR_sha": "d11a93cce1f77d7bceab594d14d2d0aa0caacf3837e4c728f4d63d218aefc9c4",
+        "low_PNG_sha": "719ae7b49dc89f8318b27bface70da149b7117fc008e159fcdf3d3b928abe928",
+        "low_evidence_sha": "3cdb45d0741a1117fe73e77471e39c38bb624a1ff5c5c5a488234fc98eacc6ea",
+        "low_comparison_sha": "91391ab3a956841dfe586b38eddcdef164d4c66bded91a0c84a06d9acd4b6e25",
+        "combined_comparison_sha": "e71a28d8cb8f656725123f106e3a25005ecc4ab0c9c523ce06c4ad374aefc432",
+        "A_unchanged": true,
+        "high_unchanged": true,
+        "low_stable_ground_mean_linear_luma_A": 0.4367889363297585,
+        "low_stable_ground_mean_linear_luma_B": 0.45234786742824606,
+        "low_stable_ground_contrast_p90_p10_A": 0.06537055085194182,
+        "low_stable_ground_contrast_p90_p10_B": 0.07182418305065497,
+        "pure_clip_A": 0,
+        "pure_clip_B": 0,
+        "pixels_changed": 24251,
+        "source_normal_D_high_strict_unproven_21_of_54402": true,
+        "no_historical_geology_claim": true
+      }
+    }
+  ]
+}
