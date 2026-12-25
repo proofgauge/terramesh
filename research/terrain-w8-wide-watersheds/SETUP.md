@@ -1,0 +1,1 @@
+Initial compilation only failed missing standard <numeric> header (std::accumulate/std::iota), SHA13b3c6555b1d716c8fbf2bbdda9ad0e6e3bf19c0d28b25e5cbb3f661c4bd4ef1. Header addition only before any units or actual terrain. No equations changed.

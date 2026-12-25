@@ -1,0 +1,115 @@
+{
+  "scope": "Stored arrays only; inclusive both-node counts not five-arm strict central proof; no render, no gate change",
+  "hashes": {
+    "coarse-final.bin": "4a504b3aef06706e1af553b45606517a8b1cbae495684c1064fc1bf89dd9b416",
+    "fine-final.bin": "52b9cec733e9cd275924e26b7738742fea60748322b9b2e0473f5c57e4125088",
+    "global-graphs.json": "ff7e088f5a3809e91b39aca2dd68e294f248ad66cdfc0a61ca2c85979d3dc557",
+    "fine-f32-D8-raw-receiver.i32": "23ab234186bb263e1d61b91ad93957c70367ffaf311b8ca8b3b1be310bf5e36a",
+    "fine-f32-D8-raw-strahler025.i32": "c147bba5e06a373ef85af68794e85c503ee0ecbaeb48a3546b201f08dd25c54c",
+    "fine-f32-PL-raw-receiver.i32": "74176340c1a0f295db260ff559dec1d0b1e83b7c3eca9ba358f4f96b86fef159",
+    "fine-f32-PL-raw-strahler025.i32": "59070df9929a317880d3e5d089e9a3e0e3ea14fdc71a078be474c5c706c1396e"
+  },
+  "global": {
+    "rms_m": 1.3711294314671012,
+    "max_m": 17.301963319679217,
+    "max_location": [
+      17,
+      134
+    ],
+    "n_gt10": 207,
+    "hard_hold": true
+  },
+  "crop": {
+    "center": {
+      "rms_m": 0.0020127718609188176,
+      "max_m": 0.008194615550053186,
+      "n_gt10": 0
+    },
+    "south": {
+      "rms_m": 0.24880095332076535,
+      "max_m": 2.7034108662133605,
+      "n_gt10": 0
+    },
+    "north": {
+      "rms_m": 0.459211045005642,
+      "max_m": 5.190878752501007,
+      "n_gt10": 0
+    },
+    "west": {
+      "rms_m": 0.43765393700098204,
+      "max_m": 3.6226560659119826,
+      "n_gt10": 0
+    },
+    "east": {
+      "rms_m": 0.9578137284915164,
+      "max_m": 6.002813302142954,
+      "n_gt10": 0
+    }
+  },
+  "graph": {
+    "D8": {
+      "global_active_edges": 1567,
+      "global_incoming_ge2": 20,
+      "global_max_strahler": 3,
+      "windows": {
+        "center": {
+          "inclusive_internal_active_edges": 89,
+          "inclusive_incoming_ge2": 3,
+          "in_window_max_strahler": 2
+        },
+        "south": {
+          "inclusive_internal_active_edges": 78,
+          "inclusive_incoming_ge2": 3,
+          "in_window_max_strahler": 2
+        },
+        "north": {
+          "inclusive_internal_active_edges": 85,
+          "inclusive_incoming_ge2": 0,
+          "in_window_max_strahler": 1
+        },
+        "west": {
+          "inclusive_internal_active_edges": 92,
+          "inclusive_incoming_ge2": 3,
+          "in_window_max_strahler": 2
+        },
+        "east": {
+          "inclusive_internal_active_edges": 141,
+          "inclusive_incoming_ge2": 3,
+          "in_window_max_strahler": 3
+        }
+      }
+    },
+    "PL": {
+      "global_active_edges": 1079,
+      "global_incoming_ge2": 12,
+      "global_max_strahler": 2,
+      "windows": {
+        "center": {
+          "inclusive_internal_active_edges": 49,
+          "inclusive_incoming_ge2": 1,
+          "in_window_max_strahler": 2
+        },
+        "south": {
+          "inclusive_internal_active_edges": 63,
+          "inclusive_incoming_ge2": 2,
+          "in_window_max_strahler": 2
+        },
+        "north": {
+          "inclusive_internal_active_edges": 58,
+          "inclusive_incoming_ge2": 0,
+          "in_window_max_strahler": 1
+        },
+        "west": {
+          "inclusive_internal_active_edges": 90,
+          "inclusive_incoming_ge2": 1,
+          "in_window_max_strahler": 2
+        },
+        "east": {
+          "inclusive_internal_active_edges": 115,
+          "inclusive_incoming_ge2": 3,
+          "in_window_max_strahler": 2
+        }
+      }
+    }
+  }
+}
