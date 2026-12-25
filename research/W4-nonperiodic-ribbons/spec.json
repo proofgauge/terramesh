@@ -1,0 +1,26 @@
+{
+  "N":65,
+  "dx":31.372549019607842,
+  "seed":20261225,
+  "seed_digits":[2,0,2,6,1,2,2,5],
+  "bezier_segments":8,
+  "ribbons":[
+    {"id":"A","controls_xy":[[0,0.25],[0.26,0.132],[0.45,0.414],[0.71,0.46]],"outlet_m":8.0,"grade":0.048,"left":[0.86,18,140,65,430],"right":[1.18,22,170,72,500]},
+    {"id":"B","controls_xy":[[0.61,0],[0.74,0.25],[0.58,0.41],[0.44,0.68]],"outlet_m":0.0,"grade":0.052,"left":[1.16,17,145,57,395],"right":[0.88,20,160,68,455]},
+    {"id":"C","controls_xy":[[1,0.74],[0.81,0.88],[0.65,0.76],[0.47,0.65]],"outlet_m":24.0,"grade":0.038,"left":[0.91,19,155,75,510],"right":[1.12,16,135,60,430]}
+  ],
+  "smoothmin_k_m":8.0,
+  "negative_pit_radius_grid":1.5,
+  "negative_pits_row_col_amp_m":[[10,12,0.70],[19,49,0.60],[27,29,0.70],[38,57,0.90],[46,14,0.65],[53,41,0.70]],
+  "shape_gate_precision":["f64","f32"],
+  "branch_count_minmax":[1,2],
+  "angle_count_min":1,
+  "angle_deg_minmax":[45,114],
+  "crosssection_n_min":10,
+  "crosssection_two_sided_min":0.90,
+  "crosssection_width_minmax_m":[84.68862987403756,113.20184484574727],
+  "crosssection_flank_minmax_m":[5.95982141818817,9.301573086133686],
+  "storage_D8_upper":[0.014485207100591724,0.01024199897720969,3.1679595947265633],
+  "storage_PL_upper":[0.02044970414201185,0.015303701162338257,3.4386352539062504],
+  "macro_spectral_bin_indexes":[2,3,4,5,6]
+}
