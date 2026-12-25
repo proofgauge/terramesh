@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "actual_rows": 17,
+  "serial": 5,
+  "nested": 5,
+  "channel": 4,
+  "negative": 3,
+  "actual_sha256": "02c40586a6634ffa03d8ecf36ab126bf95c9140bfe14fa85aa92f1b90befb949",
+  "exact_fraction_balances": true,
+  "scope": "analytical static known-graph units only; no landscape or coefficients calibrated"
+}
