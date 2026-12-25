@@ -1,0 +1,9 @@
+# T6 PL hierarchy: fixed small unit readback (2026-12-25)
+
+**Scoped PASS with intended ambiguous-branch HOLDs.** Seven fixed fixtures (including the prior unchanged exact terrain controls), 10,832 forward/reverse exact triangle-level comparisons; all strict/non-strict partition, saddle, and storage results agreed against the prior BFS and rational triangle clipping oracle. CPU elapsed 0.501 s, peak RSS 14,080 KiB. An independent readback without importing the DSU separately reconstructed the same seven grids/PL faces, all stored partitions and 5,416 exact triangle-level clipping comparisons, matching every asserted result.
+
+Multiway h=4 capacities: A=3/2, B=39/49, C=4/9 cubic metres; from A at capacity + 1/1,000,000 cubic metres, multiple underfilled receivers make allocation ambiguous and HOLD. Simultaneous exterior h=4 capacities: 11/6, 39/49, 2/3 cubic metres, similarly HOLD with closed siblings and external receiver. Two disconnected equal saddle cells linking the same pair of lower components are one merge; capacities 37/6, 205/49, single destination diagnostic only.
+
+No full landscape, scalable implementation, continuous hydrodynamics, water/solids allocation at ambiguous events, erosion or render validated. D8 connectivity remains a separate diagnostic. Fixed-diagonal actual PL edges only in this unit.
+
+Full evidence `actual.json.gz.b64` is gzip compressed and Base64 encoded; decompress with Python standard library and compare SHA256 `39df8bb41b5ebe819b6e6ee07a1afc687ba66801db8a120123b5b4521b4ad23c`. Source SHA256 `7ea0c21296173245616f9dd1b99c7dc2fa8c0e7b1d6ccb71c68a896c0bb1f33f`. Prior oracle SHA256 `f66b900b3641c5ddc064fd663e19f5990a724ad691762e2b86c965989bcc3cb3`. See prior research archive for unchanged oracle; no code copied from external sources.
