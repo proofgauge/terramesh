@@ -1,0 +1,65 @@
+{
+  "status": "PASS_SYNTHETIC_NO_TERRAIN_CANDIDATE",
+  "operator_sha256": "689646225efb774319af577f1349072c412b03eea01e84c1c8a992fab7e724cb",
+  "selftest_sha256": "068ac55cf6b14dda8a3dfdee136a5d4b9b4fa003e24cb4b0182cb0e05243b961",
+  "plan_sha256": "78d5a1ddbbbb19499862ba22318a14dcbf54610eda69455b1dcdab91d30949a3",
+  "spec_sha256": "8f3059773eff57510c3bf626fff958a9187c664de60c89427e9e24ed9b37ec60",
+  "geometry": {
+    "vertices": 16,
+    "triangles": 18,
+    "unique_edges": 33,
+    "boundary_edges": 12,
+    "interior_edges": 21,
+    "Euler": 1,
+    "connected_cardinal_grid": true,
+    "exact_projected_nonoverlap_by_grid_partition": true,
+    "positive_projected_area": true,
+    "correct_x_axis": true,
+    "correct_y_axis": true,
+    "strict_axis_order": true,
+    "min_face_projected_area_m2": 0.5,
+    "max_face_projected_area_m2": 0.5,
+    "total_projected_area_m2": 9.0,
+    "actual_lumped_area_m2": 9.0,
+    "pass_geometry": true
+  },
+  "flat_zero_pass": true,
+  "plane_harmonic_pass": true,
+  "unit_positive_pass": true,
+  "coverage_positive_cardinal": 24,
+  "coverage_zero_diag": 9,
+  "residual_HB": {
+    "max_abs_residual_m": 0.0,
+    "max_scaled_abs": 0.0,
+    "max_positive_relative": 0.0,
+    "min_operator_value_m": 0.0,
+    "pass_abs": true,
+    "pass_relative_positive": true
+  },
+  "residual_U": {
+    "max_abs_residual_m": 2.7755575615628914e-17,
+    "max_scaled_abs": 2.7755575615628914e-17,
+    "max_positive_relative": 1.1102230246251568e-16,
+    "min_operator_value_m": 0.24999999999999994,
+    "pass_abs": true,
+    "pass_relative_positive": true
+  },
+  "root_scale": {
+    "a": 0.0029296874999999996,
+    "b": -6.954738571814989e-19,
+    "c": -0.011718749999999998,
+    "discriminant": 0.00013732910156249997,
+    "roots": [
+      -2.0,
+      2.0
+    ],
+    "selected_positive_root": 2.0,
+    "predicted_rms_m": 0.10825317547305481,
+    "pass_root": true
+  },
+  "relief_pass_and_negative_test": true,
+  "invalid_matrix_rejected": true,
+  "negative_D_rejected": true,
+  "synthetic_minimax_bound_pass": true,
+  "real_terrain_generated": false
+}
