@@ -1,0 +1,33 @@
+{
+  "geo_source": "exact fixed primary field coordinates DOI10.1002/ece3.71265, access 2026-12-25",
+  "lat": 31.3457222,
+  "lon": 35.1227222,
+  "grid_pitch_m": 31.372549019607842,
+  "extent_utm_36n": [
+    700914.8890984288,
+    3468844.5179634024,
+    702954.1047847032,
+    3470883.733649677
+  ],
+  "old_bbox_clearance_m": [
+    {
+      "old": "central",
+      "disjoint_bbox_gap_m": 30920.235279951547
+    },
+    {
+      "old": "south-holdout",
+      "disjoint_bbox_gap_m": 21085.793267675108
+    },
+    {
+      "old": "north-holdout",
+      "disjoint_bbox_gap_m": 41394.367834360535
+    }
+  ],
+  "actual_source_resolution": [
+    65,
+    65
+  ],
+  "invalid": 0,
+  "source_npy_sha256": "3d722572b0fe41d5643d3eb2e00b55395fd4df64475d66a517cfd53e3d54b1cb",
+  "source_tif_sha256": "5f02b244262667c1cf0c6f3f55f0c75b96eb3db1ff388b7bc782e62f38d40c21"
+}
