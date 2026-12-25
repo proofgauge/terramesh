@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "name": "high",
+      "stable_pixels": 54409,
+      "clip_black_fraction": 0.0,
+      "clip_white_fraction": 0.0,
+      "display_luma_p1_p50_p99": [
+        201.6126,
+        218.3318,
+        226.4762
+      ],
+      "visibility_pass": true
+    },
+    {
+      "name": "low",
+      "stable_pixels": 8715,
+      "clip_black_fraction": 0.0,
+      "clip_white_fraction": 0.0,
+      "display_luma_p1_p50_p99": [
+        213.5444,
+        220.61659999999998,
+        227.4762
+      ],
+      "visibility_pass": true
+    }
+  ]
+}
