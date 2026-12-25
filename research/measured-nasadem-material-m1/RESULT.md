@@ -1,0 +1,3 @@
+# Measured-mode material M1 — technical pass, art HOLD
+
+Same measured GLB/actual imported V/F/normal and fixed cameras/lights, uniform A matches B's area-weighted linear RGB mean (component max 9.95e-9). Four actual 320 previews, first A two finished before cloud interruption, untouched; then authorized only two remaining B renders. Spatial warm chalk/marl-inspired variation is modest and both shots remain model-like, no 640 or retry. Site Munsell data refer to local present-day soil, material colors/patch scales ours, no direct measured spectral or historical reconstruction. Exact 18 file private archive SHA 2a55009937e566f1fede4343cd3c5e3ac3cdf4d363658c892f351b9bf84da236, includes field/4 images and both render logs. Old measured GLB still valid geometry only.

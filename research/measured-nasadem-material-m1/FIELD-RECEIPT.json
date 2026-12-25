@@ -1,0 +1,9 @@
+{
+  "field_sha256": "d5e1d8cfdfb0f334e85e29533ac0f81bb2f4eea5d0b3e3b4257fc79b7dcc0bd0",
+  "source_GLBSHA": "68d9e4f5f39360295e067f3807fde33bd97c6e459d954b055e29d308cccdff2d",
+  "source_geometrySHA": "01f4b37d9615b2b65d782d092cb92df354b5d56d9a27155eb5fafb3c9a8c4481",
+  "source_positions_sha": "4e76adbefb765f7e3ccf253475c6e088fb9c592a89f6db5bfe664755d093d7d9",
+  "source_faces_sha": "2f1b5473eb1418d2f8a48bae7c6a87fa19512561c401c2c65bbc46c9fd45f9c4",
+  "source_normals_sha": "7e88a93a4d09e1a0675435a058ac4630ef0b0a3c86e7b1eb8fc2683cdbb78923",
+  "recorded_before_images": true
+}

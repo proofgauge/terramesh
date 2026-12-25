@@ -1,0 +1,27 @@
+{
+  "images": [
+    {
+      "arm": "B_distribution",
+      "view": "west",
+      "sha256": "b5d7f7ab2d7032ae4987d8eb41772f4a7f667e87c11dd1f3ec9ec61f9c5eda6a",
+      "render_s": 2.4363536940072663,
+      "linear_color_sha256": "16821702a1f8e87f466f91154ba9a56aa094686015bf2058b633954b90e15380",
+      "exact_geometry": true
+    },
+    {
+      "arm": "B_distribution",
+      "view": "southwest",
+      "sha256": "fa3ed5cb97e259b378a447e837476856c991d403139f800147a9f2cfbfcb1497",
+      "render_s": 2.2514377210027305,
+      "linear_color_sha256": "16821702a1f8e87f466f91154ba9a56aa094686015bf2058b633954b90e15380",
+      "exact_geometry": true
+    }
+  ],
+  "exact_cameras": true,
+  "exact_geometry_and_corner_normals": true,
+  "roughness": 0.8999999761581421,
+  "cpu_threads": 2,
+  "samples": 8,
+  "denoise": false,
+  "total_s": 7.965348683996126
+}
