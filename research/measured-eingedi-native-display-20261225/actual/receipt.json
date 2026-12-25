@@ -1,0 +1,63 @@
+{
+  "source_doi": "10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001",
+  "source_sha": "5f02b244262667c1cf0c6f3f55f0c75b96eb3db1ff388b7bc782e62f38d40c21",
+  "license": "NASA CC0",
+  "old_G1_exact": true,
+  "native_patch": [
+    1779,
+    2179,
+    1006,
+    1446
+  ],
+  "source_H_exact": true,
+  "historical": false,
+  "source_mask_unknown": "NUM/SWB not checked",
+  "display": "same verified G1 ENU with additional true native 1arcsec points; no invented smaller scale",
+  "glb_sha256": "701cf0fb0062ec11727b28965fdaee836255ba37e788da4d8da16af02da464dd",
+  "glb_bytes": 28901292,
+  "positions_indices_normals_exact": true,
+  "npz_sha": "893069215470da5456a0c9008d3eec72525ce36672760efb673ededabe98ebe3",
+  "old_position_exact": true,
+  "old_unaffected_faces": 844866,
+  "old_untouched_normal_max_component_delta": 0.0,
+  "new_native_vertices": 173985,
+  "new_fine_faces": 352000,
+  "transition_faces": 1890,
+  "vertices": 604779,
+  "faces": 1198756,
+  "edges": 1803534,
+  "boundary_edges": 10800,
+  "min_xy_face_area_m2": 399.1978507041931,
+  "native_H_range_m": [
+    -420,
+    489
+  ],
+  "datum": {
+    "grid_sha": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+    "grid_bytes": 4153000,
+    "grid_header": [
+      -90.0,
+      -180.0,
+      0.25,
+      0.25,
+      721,
+      1440
+    ],
+    "operation": "axis order change (2D) + Inverse of WGS 84 to EGM96 height (1) + axis order change (2D)",
+    "pipeline": "proj=pipeline step proj=unitconvert xy_in=deg xy_out=rad step proj=vgridshift grids=us_nga_egm96_15.tif multiplier=1 step proj=unitconvert xy_in=rad xy_out=deg",
+    "operation_accuracy_m": 1.0,
+    "grid_alias": "us_nga_egm96_15.tif",
+    "grid_url": "https://cdn.proj.org/us_nga_egm96_15.tif",
+    "PROJ": "9.6.0",
+    "pyproj": "3.7.1",
+    "network": false
+  },
+  "datum_parity": {
+    "vertical_output_angle_drift_max_deg": 7.105427357601002e-15,
+    "geoid_independent_max_abs_m": 1.1723955140041653e-13,
+    "ecef_analytic_max_abs_m": 0.0,
+    "inverse_lonlat_max_abs_deg": 2.842170943040401e-14,
+    "inverse_H_max_abs_m": 4.185210400464712e-09
+  },
+  "elapsed_s": 2.7011876619944815
+}
