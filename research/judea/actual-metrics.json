@@ -1,0 +1,123 @@
+{
+  "results": {
+    "H0": {
+      "relief_m": 400.0,
+      "height_p10_p50_p90_m": [
+        99.980464592385,
+        200.53132018067134,
+        300.90995672686967
+      ],
+      "slope_deg_p10_p50_p90_p99_max": [
+        2.805500703601643,
+        6.200708945220162,
+        11.018307244841079,
+        13.189305739745787,
+        14.394629154697697
+      ],
+      "storage_m3": 12812283085.71588,
+      "delta_storage_m3": 0.0,
+      "relative_storage_change": 0.0,
+      "rms_change_m": 0.0,
+      "maximum_abs_change_m": 0.0,
+      "data_sha256": "b9b776969813535a6b62e145582db09a010e14227265e41cc2c97cd6dc173045",
+      "outlet_connected_cell_fraction": 0.19305419921875,
+      "outlet_connected_area_fraction": 0.18671280276816613,
+      "interior_pit_count": 9,
+      "branch_count": 2251,
+      "outlet_flow_total_m2": 11949619.377162637,
+      "terminal_pit_flow_total_m2": 52050380.62283742,
+      "all_surface_area_m2": 63999999.99999999,
+      "max_accumulation_m2": 12486028.450595936
+    },
+    "T0": {
+      "relief_m": 400.0,
+      "height_p10_p50_p90_m": [
+        99.42031502723694,
+        199.98379349708557,
+        299.94901418685913
+      ],
+      "slope_deg_p10_p50_p90_p99_max": [
+        2.809076224537292,
+        6.281206548171028,
+        11.287667536436828,
+        23.193083533521822,
+        65.9740323654264
+      ],
+      "storage_m3": 12777302877.25639,
+      "delta_storage_m3": -34980208.45948982,
+      "relative_storage_change": -0.002730208833622202,
+      "rms_change_m": 2.659781597348306,
+      "maximum_abs_change_m": 50.6705818250029,
+      "data_sha256": "20ec650ff7b3edea21d117fc6304e6d154fb9f29d22dcddc2d42e2826c17f695",
+      "outlet_connected_cell_fraction": 0.15301513671875,
+      "outlet_connected_area_fraction": 0.1463590926566705,
+      "interior_pit_count": 28,
+      "branch_count": 3991,
+      "outlet_flow_total_m2": 9366981.930026917,
+      "terminal_pit_flow_total_m2": 54633018.06997312,
+      "all_surface_area_m2": 63999999.99999999,
+      "max_accumulation_m2": 5831603.229527107
+    },
+    "T1": {
+      "relief_m": 399.99898782861766,
+      "height_p10_p50_p90_m": [
+        100.024992108034,
+        200.55350227574587,
+        300.8643000452694
+      ],
+      "slope_deg_p10_p50_p90_p99_max": [
+        2.8084761022636924,
+        6.201353748343242,
+        11.00079065177756,
+        13.150341077805868,
+        14.325823544332932
+      ],
+      "storage_m3": 12812283085.715878,
+      "delta_storage_m3": -1.9073486328125e-06,
+      "relative_storage_change": -1.488687550885415e-16,
+      "rms_change_m": 0.05705118775568401,
+      "maximum_abs_change_m": 0.8573797665274867,
+      "data_sha256": "fd7b6c5a05077026a2d07dcd9339f136bc2b0b9a1cfcd837d4088c4acf89d2a2",
+      "outlet_connected_cell_fraction": 0.1929779052734375,
+      "outlet_connected_area_fraction": 0.1866359092656671,
+      "interior_pit_count": 9,
+      "branch_count": 2250,
+      "outlet_flow_total_m2": 11944698.193002697,
+      "terminal_pit_flow_total_m2": 52055301.80699735,
+      "all_surface_area_m2": 63999999.99999999,
+      "max_accumulation_m2": 12489965.397923887
+    },
+    "T2": {
+      "relief_m": 400.0,
+      "height_p10_p50_p90_m": [
+        99.41271245692894,
+        200.27036091336495,
+        300.8868480305616
+      ],
+      "slope_deg_p10_p50_p90_p99_max": [
+        2.818831810432287,
+        6.367917069090096,
+        11.302545580338675,
+        13.83758839064509,
+        32.355923949239
+      ],
+      "storage_m3": 12796209964.972118,
+      "delta_storage_m3": -16073120.743761063,
+      "relative_storage_change": -0.0012545087113849847,
+      "rms_change_m": 1.264523932679185,
+      "maximum_abs_change_m": 23.195678902533217,
+      "data_sha256": "370326c2d26d5872ad9f18c1d0d186a5ab9e282a9edb29075dd7c8c65ac6d093",
+      "outlet_connected_cell_fraction": 0.192474365234375,
+      "outlet_connected_area_fraction": 0.18612841214917342,
+      "interior_pit_count": 9,
+      "branch_count": 3857,
+      "outlet_flow_total_m2": 11912218.377547098,
+      "terminal_pit_flow_total_m2": 52087781.62245294,
+      "all_surface_area_m2": 63999999.99999999,
+      "max_accumulation_m2": 12565751.633986935
+    }
+  },
+  "wall_s": 0.8426598849982838,
+  "raw_downhill_strict_no_priority_fill": true,
+  "units": "meters and degrees, dual-cell plan area"
+}

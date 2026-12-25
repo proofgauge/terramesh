@@ -1,0 +1,18 @@
+{
+  "method": "legacy unchanged normalized hydraulic + thermal erosion, negative control",
+  "input_SHA256": "10db77ba6c0984b5837512416946a5681e09de9df88e08291b0544f8f4202792",
+  "output_SHA256": "1af6bf6cabe4637bb4f810328b60ed881f66af43eec48b872459f299400acca5",
+  "seed": 20261225,
+  "strength": 0.38,
+  "iterations": 24,
+  "repeat_exact": true,
+  "wall_s": 0.20519766199868172,
+  "maxrss_KiB": 37332,
+  "minimum_m": 0.0,
+  "maximum_m": 400.0,
+  "rms_change_m": 2.659781597348306,
+  "net_height_volume_delta_m3": -41410677.31174698,
+  "relative_integral_change": -0.003206856251367987,
+  "mass_budget_pass": false,
+  "note": "existing method renormalizes relief, removes material and uses wrapped thermal neighbors; not a conservation claim"
+}
