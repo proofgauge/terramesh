@@ -1,0 +1,28 @@
+{
+  "elapsed_s": 12.489472973000375,
+  "linear_exr_sha": "2d6d3200e61a1d621a4ef74066a8af55a8bf3dd838b1f86562fd3d2f305f72a8",
+  "baseline_png_sha": "9fb4efb8bd238c45afcd37bcb67cf4d4ce46f837ab653866745555effaf5bee6",
+  "control_png_sha": "5a400e1266e91820af85a5aba4cfe87235b29334aece5309486f6b4781b246e3",
+  "candidate_png_sha": "fbb5637386658e7d358030ed2b70143550386d9068e4d4c0893a943583caa379",
+  "beta_m_inverse": 5e-05,
+  "sky_radiance_linear_RGB": [
+    4.942018747329712,
+    6.485114336013794,
+    7.060194969177246
+  ],
+  "actual_stable_terrain_pixels": 37326,
+  "sky_reference_pixels": 5088,
+  "sky_and_edge_linear_unchanged": true,
+  "Z_forward_max_error_m": 0.001338055555606843,
+  "distance_min_max_m": [
+    40.19171365965814,
+    8888.362055921752
+  ],
+  "T_100m_1km_3km_6km": [
+    0.9950124791926823,
+    0.951229424500714,
+    0.8607079764250578,
+    0.7408182206817179
+  ],
+  "scope": "single-scattering path radiance approximation on actual terrain pixels, no change to ground assets/light/sky pixels; no physical weather calibration"
+}
