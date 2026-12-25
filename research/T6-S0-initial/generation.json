@@ -1,0 +1,91 @@
+{
+  "scope": "one initial-only source aggregate statistical surrogate; no erosion/physical claim",
+  "source_aggregate_sha256": "6275dbc0d6da03286659346d65696d80c74c0ee95bdd9d2ca1833968fb20bfc7",
+  "source_sha256": "4297f247c12e1b67ee884a24fc155535cd31d917830da32144929de267d5dd7e",
+  "seed": 20261225,
+  "parent_n": 1024,
+  "dx_m": 31.372549019607842,
+  "crop": [
+    192,
+    832
+  ],
+  "inner_crop": [
+    192,
+    448
+  ],
+  "wide_crop": [
+    128,
+    512
+  ],
+  "xy_formula": "(index\u2212192)*dx",
+  "trend_g": 0.0394787855246879,
+  "prior_median_RMS": 50.2633187655297,
+  "prior_scale": 1.2926034186307542,
+  "prior_band_energy": [
+    281.55847720183726,
+    475.81011092325093,
+    957.967773998707,
+    427.32725291988936,
+    270.16927956747094,
+    100.54294429493564,
+    12.46384170092718,
+    0.5506327892160007,
+    0.010899929015401233
+  ],
+  "prior_beta": [
+    0.0,
+    -1.160333806105843,
+    -2.1822489833060605,
+    -2.9520579993383764,
+    -3.0641872689735052,
+    -4.218724790961487,
+    -5.754875506175848,
+    -6.13166976321403,
+    -5.636314174671155
+  ],
+  "band_counts": [
+    4,
+    148,
+    608,
+    2436,
+    9724,
+    38924,
+    155600,
+    615982,
+    225105
+  ],
+  "canonical_pairs": 524264,
+  "self_conjugate_modes": 3,
+  "actual_parent_energy": [
+    281.5584772018372,
+    475.81011092325105,
+    957.9677739987073,
+    427.3272529198896,
+    270.169279567471,
+    100.54294429493567,
+    12.463841700927185,
+    0.5506327892160008,
+    0.010899929015401235
+  ],
+  "parent_relative_error": 5.320832544369867e-16,
+  "parent_imaginary_max_m": 4.789103433826483e-14,
+  "parent_dc_m": 3.3306690738754696e-16,
+  "datum_shift_m": 76.21565244850048,
+  "actual_initial_sha256": "e2bb4f0de9b269b6b04dcf796629aad2169ca95aa7620164090622318a520c03",
+  "height_data_sha256": "eaf0b5510ced410e8b6fb6693f80350ab1826bb406b3e80df5dd24704cba0dbc",
+  "shape": [
+    640,
+    640
+  ],
+  "minmax_m": [
+    -273.6487748427414,
+    736.2944681329085
+  ],
+  "generation_wall_s": 0.6054408330019214,
+  "peak_rss_kib": 128912,
+  "generation_gate": true,
+  "new_geometry_only": true,
+  "source_raw_read": false,
+  "eroded": false,
+  "rendered": false
+}
