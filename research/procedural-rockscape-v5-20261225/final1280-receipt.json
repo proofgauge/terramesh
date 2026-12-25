@@ -1,0 +1,38 @@
+{
+  "authored_geometry_only": true,
+  "terrain_vertices": 872865,
+  "terrain_triangles": 1741920,
+  "rocks": 117,
+  "rock_population": {
+    "large_layered": 3,
+    "rounded": 87,
+    "gravel": 27,
+    "contact_rejected": 1
+  },
+  "eye": [
+    -117.0,
+    100.0,
+    138.867919921875
+  ],
+  "target": [
+    145.0,
+    870.0,
+    80.0
+  ],
+  "geometry_extent": [
+    -6000.0,
+    5990.0,
+    -1400.0,
+    11990.0
+  ],
+  "samples": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "cpu_threads": 2,
+  "no_source_dem": true,
+  "scene_scope": "illustrative arid rockscape, not exact historical or erosion simulation",
+  "elapsed_s": 102.41680012500728,
+  "image_sha256": "cf517801449e9cd6a48e77ce877dc91e68cb9e545d1dcb47e0b29b1cfcd88682"
+}
