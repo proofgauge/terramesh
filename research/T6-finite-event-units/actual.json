@@ -1,0 +1,481 @@
+{
+  "model": "authored event ledger, known depression topology; not physical calibration",
+  "phi": "7/20",
+  "capacity_concentration": "1/100",
+  "slope_reference": "1/10",
+  "rows": [
+    {
+      "name": "underflow",
+      "type": "serial",
+      "local": [
+        [
+          "6",
+          "3/50"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "rows": [
+        {
+          "w_in": "6",
+          "s_in": "3/50",
+          "capacity": "10",
+          "retained": "6",
+          "w_out": "0",
+          "deposited_solid": "3/50",
+          "s_out": "0",
+          "bulk_deposit": "6/65"
+        },
+        {
+          "w_in": "0",
+          "s_in": "0",
+          "capacity": "6",
+          "retained": "0",
+          "w_out": "0",
+          "deposited_solid": "0",
+          "s_out": "0",
+          "bulk_deposit": "0"
+        },
+        {
+          "w_in": "0",
+          "s_in": "0",
+          "capacity": "4",
+          "retained": "0",
+          "w_out": "0",
+          "deposited_solid": "0",
+          "s_out": "0",
+          "bulk_deposit": "0"
+        }
+      ],
+      "water_in": "6",
+      "solid_in": "3/50",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "at_saddle",
+      "type": "serial",
+      "local": [
+        [
+          "10",
+          "1/10"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "rows": [
+        {
+          "w_in": "10",
+          "s_in": "1/10",
+          "capacity": "10",
+          "retained": "10",
+          "w_out": "0",
+          "deposited_solid": "1/10",
+          "s_out": "0",
+          "bulk_deposit": "2/13"
+        },
+        {
+          "w_in": "0",
+          "s_in": "0",
+          "capacity": "6",
+          "retained": "0",
+          "w_out": "0",
+          "deposited_solid": "0",
+          "s_out": "0",
+          "bulk_deposit": "0"
+        },
+        {
+          "w_in": "0",
+          "s_in": "0",
+          "capacity": "4",
+          "retained": "0",
+          "w_out": "0",
+          "deposited_solid": "0",
+          "s_out": "0",
+          "bulk_deposit": "0"
+        }
+      ],
+      "water_in": "10",
+      "solid_in": "1/10",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "serial_spill14",
+      "type": "serial",
+      "local": [
+        [
+          "14",
+          "7/50"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "rows": [
+        {
+          "w_in": "14",
+          "s_in": "7/50",
+          "capacity": "10",
+          "retained": "10",
+          "w_out": "4",
+          "deposited_solid": "1/10",
+          "s_out": "1/25",
+          "bulk_deposit": "2/13"
+        },
+        {
+          "w_in": "4",
+          "s_in": "1/25",
+          "capacity": "6",
+          "retained": "4",
+          "w_out": "0",
+          "deposited_solid": "1/25",
+          "s_out": "0",
+          "bulk_deposit": "4/65"
+        },
+        {
+          "w_in": "0",
+          "s_in": "0",
+          "capacity": "4",
+          "retained": "0",
+          "w_out": "0",
+          "deposited_solid": "0",
+          "s_out": "0",
+          "bulk_deposit": "0"
+        }
+      ],
+      "water_in": "14",
+      "solid_in": "7/50",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "serial_outlet26",
+      "type": "serial",
+      "local": [
+        [
+          "26",
+          "13/50"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "rows": [
+        {
+          "w_in": "26",
+          "s_in": "13/50",
+          "capacity": "10",
+          "retained": "10",
+          "w_out": "16",
+          "deposited_solid": "1/10",
+          "s_out": "4/25",
+          "bulk_deposit": "2/13"
+        },
+        {
+          "w_in": "16",
+          "s_in": "4/25",
+          "capacity": "6",
+          "retained": "6",
+          "w_out": "10",
+          "deposited_solid": "3/50",
+          "s_out": "1/10",
+          "bulk_deposit": "6/65"
+        },
+        {
+          "w_in": "10",
+          "s_in": "1/10",
+          "capacity": "4",
+          "retained": "4",
+          "w_out": "6",
+          "deposited_solid": "1/25",
+          "s_out": "3/50",
+          "bulk_deposit": "4/65"
+        }
+      ],
+      "water_in": "26",
+      "solid_in": "13/50",
+      "water_export": "6",
+      "solid_export": "3/50"
+    },
+    {
+      "name": "serial_confluence",
+      "type": "serial",
+      "local": [
+        [
+          "14",
+          "7/50"
+        ],
+        [
+          "4",
+          "1/25"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "rows": [
+        {
+          "w_in": "14",
+          "s_in": "7/50",
+          "capacity": "10",
+          "retained": "10",
+          "w_out": "4",
+          "deposited_solid": "1/10",
+          "s_out": "1/25",
+          "bulk_deposit": "2/13"
+        },
+        {
+          "w_in": "8",
+          "s_in": "2/25",
+          "capacity": "6",
+          "retained": "6",
+          "w_out": "2",
+          "deposited_solid": "3/50",
+          "s_out": "1/50",
+          "bulk_deposit": "6/65"
+        },
+        {
+          "w_in": "2",
+          "s_in": "1/50",
+          "capacity": "4",
+          "retained": "2",
+          "w_out": "0",
+          "deposited_solid": "1/50",
+          "s_out": "0",
+          "bulk_deposit": "2/65"
+        }
+      ],
+      "water_in": "18",
+      "solid_in": "9/50",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "nested_partial",
+      "type": "nested",
+      "local_water": [
+        "6",
+        "0"
+      ],
+      "retained": [
+        "3",
+        "3",
+        "0"
+      ],
+      "deposited_solid": [
+        "3/100",
+        "3/100",
+        "0"
+      ],
+      "water_in": "6",
+      "solid_in": "3/50",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "nested_merge",
+      "type": "nested",
+      "local_water": [
+        "12",
+        "0"
+      ],
+      "retained": [
+        "3",
+        "5",
+        "4"
+      ],
+      "deposited_solid": [
+        "3/100",
+        "1/20",
+        "1/25"
+      ],
+      "water_in": "12",
+      "solid_in": "3/25",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "nested_spill",
+      "type": "nested",
+      "local_water": [
+        "20",
+        "0"
+      ],
+      "retained": [
+        "3",
+        "5",
+        "7"
+      ],
+      "deposited_solid": [
+        "3/100",
+        "1/20",
+        "7/100"
+      ],
+      "water_in": "20",
+      "solid_in": "1/5",
+      "water_export": "5",
+      "solid_export": "1/20"
+    },
+    {
+      "name": "nested_reverse",
+      "type": "nested",
+      "local_water": [
+        "0",
+        "12"
+      ],
+      "retained": [
+        "3",
+        "5",
+        "4"
+      ],
+      "deposited_solid": [
+        "3/100",
+        "1/20",
+        "1/25"
+      ],
+      "water_in": "12",
+      "solid_in": "3/25",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "nested_joint",
+      "type": "nested",
+      "local_water": [
+        "4",
+        "8"
+      ],
+      "retained": [
+        "3",
+        "5",
+        "4"
+      ],
+      "deposited_solid": [
+        "3/100",
+        "1/20",
+        "1/25"
+      ],
+      "water_in": "12",
+      "solid_in": "3/25",
+      "water_export": "0",
+      "solid_export": "0"
+    },
+    {
+      "name": "excess",
+      "type": "channel",
+      "w": "100",
+      "m": "7/10",
+      "slope": "1/20",
+      "stock0": "0",
+      "area": "1",
+      "capacity": "1/2",
+      "deposited_solid": "1/5",
+      "entrained_solid": "0",
+      "bedrock_solid": "0",
+      "solid_out": "1/2",
+      "stock1": "1/5",
+      "bedrock_dz": "0",
+      "alluvium_dz": "4/13",
+      "water_out": "100"
+    },
+    {
+      "name": "deficit",
+      "type": "channel",
+      "w": "100",
+      "m": "1/10",
+      "slope": "1/20",
+      "stock0": "1/4",
+      "area": "1",
+      "capacity": "1/2",
+      "deposited_solid": "0",
+      "entrained_solid": "1/4",
+      "bedrock_solid": "3/20",
+      "solid_out": "1/2",
+      "stock1": "0",
+      "bedrock_dz": "-3/20",
+      "alluvium_dz": "-5/13",
+      "water_out": "100"
+    },
+    {
+      "name": "dry",
+      "type": "channel",
+      "w": "0",
+      "m": "0",
+      "slope": "1/10",
+      "stock0": "1/4",
+      "area": "1",
+      "capacity": "0",
+      "deposited_solid": "0",
+      "entrained_solid": "0",
+      "bedrock_solid": "0",
+      "solid_out": "0",
+      "stock1": "1/4",
+      "bedrock_dz": "0",
+      "alluvium_dz": "0",
+      "water_out": "0"
+    },
+    {
+      "name": "flat",
+      "type": "channel",
+      "w": "100",
+      "m": "1/10",
+      "slope": "0",
+      "stock0": "1/4",
+      "area": "1",
+      "capacity": "0",
+      "deposited_solid": "1/10",
+      "entrained_solid": "0",
+      "bedrock_solid": "0",
+      "solid_out": "0",
+      "stock1": "7/20",
+      "bedrock_dz": "0",
+      "alluvium_dz": "2/13",
+      "water_out": "100"
+    },
+    {
+      "name": "adverse",
+      "type": "negative",
+      "rejected": true,
+      "reason": "negative stock/area/adverse route"
+    },
+    {
+      "name": "negative",
+      "type": "negative",
+      "rejected": true,
+      "reason": "invalid incoming water/sediment volume"
+    },
+    {
+      "name": "no_water_sediment",
+      "type": "negative",
+      "rejected": true,
+      "reason": "invalid incoming water/sediment volume"
+    }
+  ],
+  "wall_s": 0.0007621699987794273,
+  "source_sha256": "e1b362c2001d66557045f58e20df2089725077223d594462753c71f0474633e7",
+  "geometry_generated": false
+}
