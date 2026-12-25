@@ -1,0 +1,65 @@
+{
+  "status": "TWO_FIXED_HARD_SAFE_DIAGNOSTIC_IMAGES_NOT_ART_ACCEPTANCE",
+  "source_sha256": "3e71e493d21e1bdfecde68065c4504438c5804cb74e5d62de06e99b1e8033d12",
+  "vertices_sha256": "6f983898e166d34ee5b06b4b103a62da6a9ac8c2c46f0c18c441fb590eed2db5",
+  "faces_sha256": "b7d46ea53600ea19565fcc47cd56039520f1527b23cb50177d9f24d022a006e3",
+  "numeric_evidence_sha256": "8beeeade90721b6faf7f607f6efb658f373e29683a034a795f4cd81f3e88f9c6",
+  "blender": "4.3.2",
+  "resolution": [
+    320,
+    240
+  ],
+  "threads": 2,
+  "samples": 16,
+  "V_count": 4225,
+  "F_count": 8192,
+  "before_after_VF_exact": true,
+  "geometry_changed": false,
+  "elapsed_s": 3.2257138679997297,
+  "records": [
+    {
+      "path": "low.png",
+      "sha256": "e31dcd13976195d7505bbafe96471bb22fff4aae1dca2d23c1c04dda29d9e037",
+      "byte_length": 88122,
+      "seconds": 1.4241741220030235,
+      "eye": [
+        240.94117736816406,
+        240.94117736816406,
+        73.2298812866211
+      ],
+      "target": [
+        1269.3724365234375,
+        1044.4398193359375,
+        4.832588195800781
+      ],
+      "camera_rotation": [
+        1.5184366703033447,
+        4.5974206663856876e-09,
+        -0.9075713157653809
+      ]
+    },
+    {
+      "path": "oblique.png",
+      "sha256": "aaf9eff9b777b92f569bb8b95c70d802e7706a6030056334c4184b6339f51d70",
+      "byte_length": 90492,
+      "seconds": 1.3394785930067883,
+      "eye": [
+        321.2549133300781,
+        301.1764831542969,
+        473.6612548828125
+      ],
+      "target": [
+        1244.86279296875,
+        1204.7059326171875,
+        135.62391662597656
+      ],
+      "camera_rotation": [
+        1.3149051666259766,
+        9.83840564572347e-09,
+        -0.7963868379592896
+      ]
+    }
+  ],
+  "not_art_acceptance": true,
+  "main_changed": false
+}
