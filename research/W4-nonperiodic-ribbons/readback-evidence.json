@@ -1,0 +1,128 @@
+{
+  "status": "HOLD_FINAL_NUMERICAL_GATES_IMPOSSIBLE_FROM_SAVED_RAW_WITH_FIXED_LOWERING",
+  "old_evidence_sha256": "0208c98ee3bd3a66f532dc77b70a8f800cba7fcdb8f1cec75682a0aae5d0b158",
+  "F_sha256": "b7d46ea53600ea19565fcc47cd56039520f1527b23cb50177d9f24d022a006e3",
+  "validator_bug": "rows[:,:,1]==rows[:,0,1] incorrect column broadcast; correct [:,None] proves all fixed rows; original gate unchanged and initial stop preserved",
+  "mathematical_proof": "For pointwise Hfinal\u2208[Hraw-B,Hraw], final range >= raw range-B; detrending is orthogonal projection and contracts L2, so RMS_final>=RMS_raw-B. Both violate frozen upper limits. No final field need be generated.",
+  "actual": {
+    "f64": {
+      "raw_Hsha": "73bdd21a205322aada73c92c4d88cc32c07cc261fed5b5feeeea809b59866291",
+      "raw_Vsha": "ceecc05c75fbe823838471ad89dba119b1180378e17e556b95eceb3ac2a56c8c",
+      "correct_x_axis": true,
+      "correct_y_axis": true,
+      "strict_axis_order": true,
+      "erroneous_broadcast_equal_nodes": 65,
+      "all_faces_finite_and_positive_xy": true,
+      "min_face_projected_area_m2": 492.118415993845,
+      "actual_partition_nonintersecting": true,
+      "actual_geometry_pass": true,
+      "relief_m": 289.55172526999627,
+      "source_upper_relief_m": 268.2101959228516,
+      "max_planned_lowering_with_cast_allowance_m": 2.9000000000001136,
+      "final_relief_exact_lower_bound_m": 286.6517252699962,
+      "detrended_rms_qr_m": 56.459539915680764,
+      "source_upper_RMS_m": 36.36550266714312,
+      "final_rms_lower_bound_m": 53.55953991568065,
+      "graph": {
+        "D8": {
+          "fill_nodes": 0,
+          "max_depth_m": 0.0,
+          "filled_points": [],
+          "all_raw_edges_strict": true,
+          "all_conditioned_paths_acyclic_to_open_boundary": true
+        },
+        "PL_source": {
+          "fill_nodes": 1,
+          "max_depth_m": 0.32780019385015535,
+          "filled_points": [
+            {
+              "row_col": [
+                50,
+                60
+              ],
+              "depth_m": 0.32780019385015535
+            }
+          ],
+          "all_raw_edges_strict": true,
+          "all_conditioned_paths_acyclic_to_open_boundary": true
+        },
+        "PL_world": {
+          "fill_nodes": 1,
+          "max_depth_m": 0.32780019385015535,
+          "filled_points": [
+            {
+              "row_col": [
+                50,
+                60
+              ],
+              "depth_m": 0.32780019385015535
+            }
+          ],
+          "all_raw_edges_strict": true,
+          "all_conditioned_paths_acyclic_to_open_boundary": true
+        }
+      }
+    },
+    "f32": {
+      "raw_Hsha": "4e9754c92b8f85aab5dc223e3bd4bf7579cd4a62c48ead0bb29b1a98292e8250",
+      "raw_Vsha": "d0c9d6604c500f83d2e7b24b9bb7143a9ad4be6f5e77e679fe6fd4cf92d23363",
+      "correct_x_axis": true,
+      "correct_y_axis": true,
+      "strict_axis_order": true,
+      "erroneous_broadcast_equal_nodes": 65,
+      "all_faces_finite_and_positive_xy": true,
+      "min_face_projected_area_m2": 492.1148867085576,
+      "actual_partition_nonintersecting": true,
+      "actual_geometry_pass": true,
+      "relief_m": 289.5517177814618,
+      "source_upper_relief_m": 268.2101959228516,
+      "max_planned_lowering_with_cast_allowance_m": 2.90006103515625,
+      "final_relief_exact_lower_bound_m": 286.65165674630555,
+      "detrended_rms_qr_m": 56.459539901541916,
+      "source_upper_RMS_m": 36.36550266714312,
+      "final_rms_lower_bound_m": 53.55947886638567,
+      "graph": {
+        "D8": {
+          "fill_nodes": 0,
+          "max_depth_m": 0.0,
+          "filled_points": [],
+          "all_raw_edges_strict": true,
+          "all_conditioned_paths_acyclic_to_open_boundary": true
+        },
+        "PL_source": {
+          "fill_nodes": 1,
+          "max_depth_m": 0.3278007507324219,
+          "filled_points": [
+            {
+              "row_col": [
+                50,
+                60
+              ],
+              "depth_m": 0.3278007507324219
+            }
+          ],
+          "all_raw_edges_strict": true,
+          "all_conditioned_paths_acyclic_to_open_boundary": true
+        },
+        "PL_world": {
+          "fill_nodes": 1,
+          "max_depth_m": 0.3278007507324219,
+          "filled_points": [
+            {
+              "row_col": [
+                50,
+                60
+              ],
+              "depth_m": 0.3278007507324219
+            }
+          ],
+          "all_raw_edges_strict": true,
+          "all_conditioned_paths_acyclic_to_open_boundary": true
+        }
+      }
+    }
+  },
+  "generated_any_height": false,
+  "changed_old_evidence": false,
+  "rendered": false
+}
