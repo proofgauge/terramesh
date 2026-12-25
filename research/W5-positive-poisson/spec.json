@@ -1,0 +1,8 @@
+{
+ "N":65,"dx":31.372549019607842,"seed":20261225,"theta_deg":32.0,
+ "training_rms_m":25.81578783328898,"training_plane_span_m":148.444928982526,
+ "source_relief_cap_m":268.2101959228516,"q_base_per_m":0.0004,"D_log_max":2.5,
+ "groups":[["q_broad",2,2,[0.28,0.42],[0.13,0.23],[0.9,1.8]],["q_fine",3,3,[0.10,0.18],[0.06,0.10],[0.4,1.2]],["D",2,3,[0.18,0.32],[0.08,0.18],[0.8,1.6]]],
+ "micro_rows":[[8,25],[39,56]],"micro_cols":[[7,18],[27,37],[46,57]],"micro_amp_m":[0.65,0.80,0.55,0.75,0.90,0.60],"micro_radius_grid":1.5,
+ "residual_absolute_relative_to_max1":1e-9,"positive_rhs_relative_residual":1e-7,"rms_relative_tolerance":1e-8,"max_micro_lowering_m":0.9
+}
