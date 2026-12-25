@@ -1,0 +1,3644 @@
+{
+  "status": "HOLD_FINAL_SHAPE_OR_STORAGE_NO_REPAIR",
+  "protocol": "one frozen calibrated static shape prior; no source shape copied, no erosion or historical reconstruction",
+  "plan_sha256": "78d5a1ddbbbb19499862ba22318a14dcbf54610eda69455b1dcdab91d30949a3",
+  "spec_sha256": "8f3059773eff57510c3bf626fff958a9187c664de60c89427e9e24ed9b37ec60",
+  "probe_sha256": "4d005b93faca1257f7059c9902d2408445a405ea158aec0b862675086c22541b",
+  "operator_sha256": "689646225efb774319af577f1349072c412b03eea01e84c1c8a992fab7e724cb",
+  "synthetic_setup_sha256": "b1dc290bca10307a5742c5e1cfcdf166ee58cddb34876138601e41eca58bf0df",
+  "training_source_sha256": "52e24cba6f768094f6faf15d1762390dc0a86d6d61b0ea8171e7e76657e1a7b6",
+  "w4_gate_source_sha256": "1ffad7fe33d0f5207d0319b7eb2c030d1f7dcb0dd60ca6f6be97ffc858aa2d3c",
+  "reference_hashes": {
+    "local": "577563e4d3e6d9a44681cadf865128feb79f528b321f38e64bf585da0a1ed0dc",
+    "pl": "d06ef71ca259f124d08495cdf65a5931cdfeba3d839d481282926e166f639a2f",
+    "dir": "a4008a222f2ce6a13b502722692743c8c8934c5d65f2d98f46d5a561672d3ee7",
+    "cross": "3edc7d8c68ef494d9b8e86a51e259df71dc7b673901a1e89ecd170272d42dcc7",
+    "spectrum": "19e894b9f9cfb80a09d13afa1c077934f8b311b1dc74bb7d7a67a6b1497b152a",
+    "metrics_code": "07e816c52b593082272401b9332788ea0c7bfdc3c321871cf182a07e4543fb55",
+    "pl_code": "edb1270dd510c8490bc1d6604ddf4b4d130e3ab173204ee73757cdebc8581cb5",
+    "branches_code": "ee899d0f38fedc3f3407d05b70ac8d81ddbd9ae4dd0343c44229c8c225310f41",
+    "cross_code": "9f260c6e8df05e865323a6e2a044bb19815b94d561208640a0521d2df26e56cb"
+  },
+  "spec": {
+    "N": 65,
+    "dx": 31.372549019607842,
+    "seed": 20261225,
+    "theta_deg": 32.0,
+    "training_rms_m": 25.81578783328898,
+    "training_plane_span_m": 148.444928982526,
+    "source_relief_cap_m": 268.2101959228516,
+    "q_base_per_m": 0.0004,
+    "D_log_max": 2.5,
+    "groups": [
+      [
+        "q_broad",
+        2,
+        2,
+        [
+          0.28,
+          0.42
+        ],
+        [
+          0.13,
+          0.23
+        ],
+        [
+          0.9,
+          1.8
+        ]
+      ],
+      [
+        "q_fine",
+        3,
+        3,
+        [
+          0.1,
+          0.18
+        ],
+        [
+          0.06,
+          0.1
+        ],
+        [
+          0.4,
+          1.2
+        ]
+      ],
+      [
+        "D",
+        2,
+        3,
+        [
+          0.18,
+          0.32
+        ],
+        [
+          0.08,
+          0.18
+        ],
+        [
+          0.8,
+          1.6
+        ]
+      ]
+    ],
+    "micro_rows": [
+      [
+        8,
+        25
+      ],
+      [
+        39,
+        56
+      ]
+    ],
+    "micro_cols": [
+      [
+        7,
+        18
+      ],
+      [
+        27,
+        37
+      ],
+      [
+        46,
+        57
+      ]
+    ],
+    "micro_amp_m": [
+      0.65,
+      0.8,
+      0.55,
+      0.75,
+      0.9,
+      0.6
+    ],
+    "micro_radius_grid": 1.5,
+    "residual_absolute_relative_to_max1": 1e-09,
+    "positive_rhs_relative_residual": 1e-07,
+    "rms_relative_tolerance": 1e-08,
+    "max_micro_lowering_m": 0.9
+  },
+  "training": {
+    "rms": 25.81578783328898,
+    "span": 148.444928982526,
+    "by_design_not_independent_validation": true,
+    "holdout_seen_aggregate": true,
+    "holdout_rms": [
+      21.90401805728272,
+      27.447318555100615,
+      36.284777860462775
+    ],
+    "holdout_span": [
+      74.30804189421607,
+      118.62232077103522,
+      231.09233977854504
+    ]
+  },
+  "draw_table_sha256": "ee43a6b83176e86d7e435c91322bdcae4d24362b2fffc6095a613fecbc0df73c",
+  "matrix": {
+    "positive_cardinal_edges": 8320,
+    "zero_true_diagonal_edges": 4096,
+    "interior_free_vertices": 3969,
+    "rhs_count": 2,
+    "factorizations": 1,
+    "nnz": 19593
+  },
+  "q_stats_per_m": [
+    0.0004,
+    0.0005027289415855649,
+    0.001082114281603153
+  ],
+  "D_face_stats": [
+    0.45522266764068336,
+    1.0269395742733853,
+    2.131893140342784
+  ],
+  "unit": {
+    "HBmin_m": 0.0,
+    "HBmax_m": 148.44492898252597,
+    "Umin_m": 0.0,
+    "Umax_m": 151.49718322610255,
+    "residual_HB": {
+      "max_abs_residual_m": 3.26405569239796e-13,
+      "max_scaled_abs": 3.26405569239796e-13,
+      "max_positive_relative": 0.0,
+      "min_operator_value_m": -3.26405569239796e-13,
+      "pass_abs": true,
+      "pass_relative_positive": true
+    },
+    "residual_U": {
+      "max_abs_residual_m": 3.560485239972877e-13,
+      "max_scaled_abs": 3.560485239972877e-13,
+      "max_positive_relative": 7.283461562276924e-13,
+      "min_operator_value_m": 0.3936947327948701,
+      "pass_abs": true,
+      "pass_relative_positive": true
+    },
+    "pass_unit": true
+  },
+  "scale_roots": {
+    "a": 2065.766161705258,
+    "b": 8.130294832183738,
+    "c": -665.1811008168619,
+    "discriminant": 5496500.539587367,
+    "roots": [
+      -0.5694235901850173,
+      0.5654878616486024
+    ],
+    "selected_positive_root": 0.5654878616486024,
+    "predicted_rms_m": 25.815787833288976,
+    "pass_root": true
+  },
+  "relief_feasibility": {
+    "boundary_min_m": 0.0,
+    "boundary_max_m": 148.44492898252597,
+    "span_m": 148.44492898252597,
+    "Umax_m": 151.49718322610255,
+    "s": 0.5654878616486024,
+    "raw_relief_upper_m": 234.1147471708412,
+    "cast2ULP_m": 3.0517578125e-05,
+    "total_upper_m": 234.11477768841934,
+    "cap_m": 268.2101959228516,
+    "pass_bound": true
+  },
+  "geometry": {
+    "f64": {
+      "vertices": 4225,
+      "triangles": 8192,
+      "unique_edges": 12416,
+      "boundary_edges": 256,
+      "interior_edges": 12160,
+      "Euler": 1,
+      "connected_cardinal_grid": true,
+      "exact_projected_nonoverlap_by_grid_partition": true,
+      "positive_projected_area": true,
+      "correct_x_axis": true,
+      "correct_y_axis": true,
+      "strict_axis_order": true,
+      "min_face_projected_area_m2": 492.118415993845,
+      "max_face_projected_area_m2": 492.1184159938522,
+      "total_projected_area_m2": 4031434.0638216063,
+      "actual_lumped_area_m2": 4031434.063821606,
+      "pass_geometry": true
+    },
+    "f32": {
+      "vertices": 4225,
+      "triangles": 8192,
+      "unique_edges": 12416,
+      "boundary_edges": 256,
+      "interior_edges": 12160,
+      "Euler": 1,
+      "connected_cardinal_grid": true,
+      "exact_projected_nonoverlap_by_grid_partition": true,
+      "positive_projected_area": true,
+      "correct_x_axis": true,
+      "correct_y_axis": true,
+      "strict_axis_order": true,
+      "min_face_projected_area_m2": 492.1148867085576,
+      "max_face_projected_area_m2": 492.1187163591385,
+      "total_projected_area_m2": 4031434.073433295,
+      "actual_lumped_area_m2": 4031434.073433295,
+      "pass_geometry": true
+    }
+  },
+  "Hraw_generated": true,
+  "Hfinal_generated": true,
+  "rendered": false,
+  "repo_changed": false,
+  "raw_operator": {
+    "residual_f64": {
+      "max_abs_residual_m": 4.833911049217932e-13,
+      "max_scaled_abs": 4.833911049217932e-13,
+      "max_positive_relative": 1.6860841033208284e-12,
+      "min_operator_value_m": 0.2226295925903221,
+      "pass_abs": true,
+      "pass_relative_positive": true
+    },
+    "actual_cast": {
+      "f64": {
+        "interior_count": 3969,
+        "positive_actual_weighted_rows": 3969,
+        "actual_lower_cardinal_neighbor_count": 3969,
+        "min_actual_weighted_row": 0.2226295925903221,
+        "pass_positive": true
+      },
+      "f32": {
+        "interior_count": 3969,
+        "positive_actual_weighted_rows": 3969,
+        "actual_lower_cardinal_neighbor_count": 3969,
+        "min_actual_weighted_row": 0.22257995605468173,
+        "pass_positive": true
+      }
+    },
+    "pass_operator": true
+  },
+  "raw_geometry_storage_operator_pass": true,
+  "final_all_source_gates_pass": false,
+  "lowering_ledger_pass": true,
+  "micro_support": 54,
+  "micro_mean_m": 0.0022974651179779398,
+  "lowering_ledger": {
+    "f64": {
+      "min_delta_m": 0.0,
+      "max_delta_m": 0.9000000000000057,
+      "mean_delta_m": 0.0022974651179779454,
+      "dual_area_mean_delta_m": 0.0023698218074845747,
+      "lowered_nodes": 54,
+      "cast_allowance_m": 5.684341886080802e-14,
+      "pass_delta": true,
+      "graph_rows": {
+        "D8": {
+          "pf_monotonic": true,
+          "depth_inequality_exact_bad": 0,
+          "pass_gate": true
+        },
+        "PL": {
+          "pf_monotonic": true,
+          "depth_inequality_exact_bad": 0,
+          "pass_gate": true
+        },
+        "world": {
+          "pf_monotonic": true,
+          "depth_inequality_exact_bad": 0,
+          "pass_gate": true
+        }
+      }
+    },
+    "f32": {
+      "min_delta_m": 0.0,
+      "max_delta_m": 0.899993896484375,
+      "mean_delta_m": 0.00229747253056814,
+      "dual_area_mean_delta_m": 0.0023698299170514083,
+      "lowered_nodes": 54,
+      "cast_allowance_m": 3.0517578125e-05,
+      "pass_delta": true,
+      "graph_rows": {
+        "D8": {
+          "pf_monotonic": true,
+          "depth_inequality_exact_bad": 0,
+          "pass_gate": true
+        },
+        "PL": {
+          "pf_monotonic": true,
+          "depth_inequality_exact_bad": 0,
+          "pass_gate": true
+        },
+        "world": {
+          "pf_monotonic": true,
+          "depth_inequality_exact_bad": 0,
+          "pass_gate": true
+        }
+      }
+    }
+  },
+  "gate_tables": {
+    "raw": {
+      "f64": [
+        {
+          "name": "actual_finite_mesh",
+          "value": true,
+          "pass_gate": true,
+          "kind": "geometry"
+        },
+        {
+          "name": "D8_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.014485207100591724,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.01024199897720969,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.1679595947265633,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "relief_m",
+          "value": 172.3285958153426,
+          "lower": 160.430810546875,
+          "upper": 268.2101959228516,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_med_deg",
+          "value": 6.17091412892375,
+          "lower": 8.079276082749546,
+          "upper": 13.551990014149425,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_p90_deg",
+          "value": 10.470770892705312,
+          "lower": 16.54826375006906,
+          "upper": 21.861413861151323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p10_per_m",
+          "value": -0.0004928466908356876,
+          "lower": -0.005485567517638181,
+          "upper": -0.00400080275273323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p90_per_m",
+          "value": -0.00010037132502582599,
+          "lower": 0.0036830507494210996,
+          "upper": 0.005454878686308861,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r5_m",
+          "value": 38.965347309159895,
+          "lower": 47.73848266601563,
+          "upper": 73.3574462890625,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r16_m",
+          "value": 103.83201202110537,
+          "lower": 97.8231414794922,
+          "upper": 147.01441345214843,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "detrended_RMS_m",
+          "value": 25.815787833288972,
+          "lower": 21.223804612704672,
+          "upper": 36.36550266714312,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_2",
+          "value": 611.4970381826679,
+          "lower": 32.02926235752776,
+          "upper": 325.0901413509902,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_3",
+          "value": 305.4615280587327,
+          "lower": 72.58558408637195,
+          "upper": 364.46389539359086,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_4",
+          "value": 24.61918732290328,
+          "lower": 90.37449649203066,
+          "upper": 366.07914236177567,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_5",
+          "value": 0.2675823836606489,
+          "lower": 40.37901319490501,
+          "upper": 135.13749443330522,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_6",
+          "value": 0.002017735023058959,
+          "lower": 5.338929924614655,
+          "upper": 13.66527611744468,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density025",
+          "value": 0.0,
+          "lower": 0.6832613126859651,
+          "upper": 1.1912107318890732,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density1",
+          "value": 0.0,
+          "lower": 0.08459845861894824,
+          "upper": 0.3727261892016027,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ns",
+          "value": null,
+          "lower": 0.11389647752907409,
+          "upper": 0.37999608559740494,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ew",
+          "value": null,
+          "lower": 0.14718743827659989,
+          "upper": 0.43021085798519,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_same_sign",
+          "value": null,
+          "lower": 0.14150920836983455,
+          "upper": 0.3960623214856231,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_opposite_sign",
+          "value": null,
+          "lower": 0.08030536913108423,
+          "upper": 0.3525547122613911,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_qualified_angle_count",
+          "value": 0,
+          "lower": 1,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_min_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_max_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_n",
+          "value": 0,
+          "lower": 10,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_two_sided",
+          "value": null,
+          "lower": 0.9,
+          "upper": 1.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_width_median_m",
+          "value": null,
+          "lower": 84.68862987403756,
+          "upper": 113.20184484574727,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_flank_median_m",
+          "value": null,
+          "lower": 5.95982141818817,
+          "upper": 9.301573086133686,
+          "pass_gate": false,
+          "kind": "shape"
+        }
+      ],
+      "f32": [
+        {
+          "name": "actual_finite_mesh",
+          "value": true,
+          "pass_gate": true,
+          "kind": "geometry"
+        },
+        {
+          "name": "D8_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.014485207100591724,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.01024199897720969,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.1679595947265633,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "relief_m",
+          "value": 172.32859802246094,
+          "lower": 160.430810546875,
+          "upper": 268.2101959228516,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_med_deg",
+          "value": 6.170900596859151,
+          "lower": 8.079276082749546,
+          "upper": 13.551990014149425,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_p90_deg",
+          "value": 10.470766614558878,
+          "lower": 16.54826375006906,
+          "upper": 21.861413861151323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p10_per_m",
+          "value": -0.0004928457140922546,
+          "lower": -0.005485567517638181,
+          "upper": -0.00400080275273323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p90_per_m",
+          "value": -0.0001003752619028106,
+          "lower": 0.0036830507494210996,
+          "upper": 0.005454878686308861,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r5_m",
+          "value": 38.96534729003906,
+          "lower": 47.73848266601563,
+          "upper": 73.3574462890625,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r16_m",
+          "value": 103.83201599121094,
+          "lower": 97.8231414794922,
+          "upper": 147.01441345214843,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "detrended_RMS_m",
+          "value": 25.8157878876485,
+          "lower": 21.223804612704672,
+          "upper": 36.36550266714312,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_2",
+          "value": 611.4970406760423,
+          "lower": 32.02926235752776,
+          "upper": 325.0901413509902,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_3",
+          "value": 305.4615290730486,
+          "lower": 72.58558408637195,
+          "upper": 364.46389539359086,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_4",
+          "value": 24.619187566357503,
+          "lower": 90.37449649203066,
+          "upper": 366.07914236177567,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_5",
+          "value": 0.26758239509156895,
+          "lower": 40.37901319490501,
+          "upper": 135.13749443330522,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_6",
+          "value": 0.0020177410581899207,
+          "lower": 5.338929924614655,
+          "upper": 13.66527611744468,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density025",
+          "value": 0.0,
+          "lower": 0.6832613126859651,
+          "upper": 1.1912107318890732,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density1",
+          "value": 0.0,
+          "lower": 0.08459845861894824,
+          "upper": 0.3727261892016027,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ns",
+          "value": null,
+          "lower": 0.11389647752907409,
+          "upper": 0.37999608559740494,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ew",
+          "value": null,
+          "lower": 0.14718743827659989,
+          "upper": 0.43021085798519,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_same_sign",
+          "value": null,
+          "lower": 0.14150920836983455,
+          "upper": 0.3960623214856231,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_opposite_sign",
+          "value": null,
+          "lower": 0.08030536913108423,
+          "upper": 0.3525547122613911,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_qualified_angle_count",
+          "value": 0,
+          "lower": 1,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_min_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_max_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_n",
+          "value": 0,
+          "lower": 10,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_two_sided",
+          "value": null,
+          "lower": 0.9,
+          "upper": 1.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_width_median_m",
+          "value": null,
+          "lower": 84.68862987403756,
+          "upper": 113.20184484574727,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_flank_median_m",
+          "value": null,
+          "lower": 5.95982141818817,
+          "upper": 9.301573086133686,
+          "pass_gate": false,
+          "kind": "shape"
+        }
+      ]
+    },
+    "final": {
+      "f64": [
+        {
+          "name": "actual_finite_mesh",
+          "value": true,
+          "pass_gate": true,
+          "kind": "geometry"
+        },
+        {
+          "name": "D8_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.014485207100591724,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.01024199897720969,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.1679595947265633,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "relief_m",
+          "value": 172.3285958153426,
+          "lower": 160.430810546875,
+          "upper": 268.2101959228516,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_med_deg",
+          "value": 6.17091412892375,
+          "lower": 8.079276082749546,
+          "upper": 13.551990014149425,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_p90_deg",
+          "value": 10.468515402181353,
+          "lower": 16.54826375006906,
+          "upper": 21.861413861151323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p10_per_m",
+          "value": -0.0004970929012568787,
+          "lower": -0.005485567517638181,
+          "upper": -0.00400080275273323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p90_per_m",
+          "value": -0.00010004514473168198,
+          "lower": 0.0036830507494210996,
+          "upper": 0.005454878686308861,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r5_m",
+          "value": 38.965347309159895,
+          "lower": 47.73848266601563,
+          "upper": 73.3574462890625,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r16_m",
+          "value": 103.83201202110537,
+          "lower": 97.8231414794922,
+          "upper": 147.01441345214843,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "detrended_RMS_m",
+          "value": 25.814924435896348,
+          "lower": 21.223804612704672,
+          "upper": 36.36550266714312,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_2",
+          "value": 611.5457805419916,
+          "lower": 32.02926235752776,
+          "upper": 325.0901413509902,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_3",
+          "value": 305.51362407268414,
+          "lower": 72.58558408637195,
+          "upper": 364.46389539359086,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_4",
+          "value": 24.634119009505444,
+          "lower": 90.37449649203066,
+          "upper": 366.07914236177567,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_5",
+          "value": 0.26742185648511,
+          "lower": 40.37901319490501,
+          "upper": 135.13749443330522,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_6",
+          "value": 0.0023323449301861574,
+          "lower": 5.338929924614655,
+          "upper": 13.66527611744468,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density025",
+          "value": 0.0,
+          "lower": 0.6832613126859651,
+          "upper": 1.1912107318890732,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density1",
+          "value": 0.0,
+          "lower": 0.08459845861894824,
+          "upper": 0.3727261892016027,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ns",
+          "value": null,
+          "lower": 0.11389647752907409,
+          "upper": 0.37999608559740494,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ew",
+          "value": null,
+          "lower": 0.14718743827659989,
+          "upper": 0.43021085798519,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_same_sign",
+          "value": null,
+          "lower": 0.14150920836983455,
+          "upper": 0.3960623214856231,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_opposite_sign",
+          "value": null,
+          "lower": 0.08030536913108423,
+          "upper": 0.3525547122613911,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_qualified_angle_count",
+          "value": 0,
+          "lower": 1,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_min_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_max_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_n",
+          "value": 0,
+          "lower": 10,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_two_sided",
+          "value": null,
+          "lower": 0.9,
+          "upper": 1.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_width_median_m",
+          "value": null,
+          "lower": 84.68862987403756,
+          "upper": 113.20184484574727,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_flank_median_m",
+          "value": null,
+          "lower": 5.95982141818817,
+          "upper": 9.301573086133686,
+          "pass_gate": false,
+          "kind": "shape"
+        }
+      ],
+      "f32": [
+        {
+          "name": "actual_finite_mesh",
+          "value": true,
+          "pass_gate": true,
+          "kind": "geometry"
+        },
+        {
+          "name": "D8_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.014485207100591724,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.01024199897720969,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "D8_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.1679595947265633,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_source_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_changed_fraction",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.02044970414201185,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_nodal_mean_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 0.015303701162338257,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "PL_world_max_depth",
+          "value": 0.0,
+          "lower": 0.0,
+          "upper": 3.4386352539062504,
+          "pass_gate": true,
+          "kind": "storage"
+        },
+        {
+          "name": "relief_m",
+          "value": 172.32859802246094,
+          "lower": 160.430810546875,
+          "upper": 268.2101959228516,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_med_deg",
+          "value": 6.170900596859151,
+          "lower": 8.079276082749546,
+          "upper": 13.551990014149425,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "slope_p90_deg",
+          "value": 10.468513740664589,
+          "lower": 16.54826375006906,
+          "upper": 21.861413861151323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p10_per_m",
+          "value": -0.000497092806994915,
+          "lower": -0.005485567517638181,
+          "upper": -0.00400080275273323,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "lap_p90_per_m",
+          "value": -0.00010004465684294696,
+          "lower": 0.0036830507494210996,
+          "upper": 0.005454878686308861,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r5_m",
+          "value": 38.96534729003906,
+          "lower": 47.73848266601563,
+          "upper": 73.3574462890625,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "r16_m",
+          "value": 103.83201599121094,
+          "lower": 97.8231414794922,
+          "upper": 147.01441345214843,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "detrended_RMS_m",
+          "value": 25.814924489741852,
+          "lower": 21.223804612704672,
+          "upper": 36.36550266714312,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_2",
+          "value": 611.5457833670871,
+          "lower": 32.02926235752776,
+          "upper": 325.0901413509902,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_3",
+          "value": 305.5136252724428,
+          "lower": 72.58558408637195,
+          "upper": 364.46389539359086,
+          "pass_gate": true,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_4",
+          "value": 24.63411920111221,
+          "lower": 90.37449649203066,
+          "upper": 366.07914236177567,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_5",
+          "value": 0.2674218741806407,
+          "lower": 40.37901319490501,
+          "upper": 135.13749443330522,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "spectral_band_6",
+          "value": 0.002332351041827327,
+          "lower": 5.338929924614655,
+          "upper": 13.66527611744468,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density025",
+          "value": 0.0,
+          "lower": 0.6832613126859651,
+          "upper": 1.1912107318890732,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density025",
+          "value": 0.0,
+          "lower": 0.7427709073704539,
+          "upper": 1.2697177966295217,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_density1",
+          "value": 0.0,
+          "lower": 0.08459845861894824,
+          "upper": 0.3727261892016027,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_density1",
+          "value": 0.0,
+          "lower": 0.08453366496118844,
+          "upper": 0.41859799985029517,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_branches025",
+          "value": 0,
+          "lower": 1,
+          "upper": 2,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ns",
+          "value": null,
+          "lower": 0.11389647752907409,
+          "upper": 0.37999608559740494,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_axis_ew",
+          "value": null,
+          "lower": 0.14718743827659989,
+          "upper": 0.43021085798519,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_same_sign",
+          "value": null,
+          "lower": 0.14150920836983455,
+          "upper": 0.3960623214856231,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_direction_diagonal_opposite_sign",
+          "value": null,
+          "lower": 0.08030536913108423,
+          "upper": 0.3525547122613911,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_NS",
+          "value": null,
+          "lower": 0.21747535115337155,
+          "upper": 0.5025415162707885,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_EW",
+          "value": null,
+          "lower": 0.26725001214129124,
+          "upper": 0.5491637082322688,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_same_sign_diag",
+          "value": null,
+          "lower": 0.11901468115394864,
+          "upper": 0.37292410948754384,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_source_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "PL_world_direction_opposite_sign_diag",
+          "value": null,
+          "lower": 0.0,
+          "upper": 0.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_qualified_angle_count",
+          "value": 0,
+          "lower": 1,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_min_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "D8_max_qualified_angle",
+          "value": null,
+          "lower": 45,
+          "upper": 114,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_n",
+          "value": 0,
+          "lower": 10,
+          "upper": null,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_two_sided",
+          "value": null,
+          "lower": 0.9,
+          "upper": 1.0,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_width_median_m",
+          "value": null,
+          "lower": 84.68862987403756,
+          "upper": 113.20184484574727,
+          "pass_gate": false,
+          "kind": "shape"
+        },
+        {
+          "name": "crosssection_flank_median_m",
+          "value": null,
+          "lower": 5.95982141818817,
+          "upper": 9.301573086133686,
+          "pass_gate": false,
+          "kind": "shape"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "raw": {
+      "f64": {
+        "surface": {
+          "relief_m": 172.3285958153426,
+          "height_m_p0_p10_p50_p90_p100": [
+            0.0,
+            50.79940271821014,
+            123.33856303401521,
+            161.40889182787214,
+            172.3285958153426
+          ],
+          "hyps_integral": 0.6615650511961979,
+          "slope_deg_p10_p50_p90_p99_max": [
+            2.866942350712499,
+            6.17091412892375,
+            10.470770892705312,
+            13.333844152025256,
+            14.243057838912131
+          ],
+          "slope_hist_fraction": [
+            0.3685207100591716,
+            0.5036686390532544,
+            0.12781065088757396,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "laplacian_per_m_p10_p50_p90": [
+            -0.0004928466908356876,
+            -0.0002480456106146521,
+            -0.00010037132502582599
+          ],
+          "local_relief_m_p10_p50_p90": {
+            "5": [
+              19.947366264377433,
+              38.965347309159895,
+              62.146088779943504
+            ],
+            "16": [
+              59.562953316118964,
+              103.83201202110537,
+              140.9696503883755
+            ],
+            "32": [
+              95.2571594962871,
+              154.48895257369142,
+              172.3285958153426
+            ]
+          },
+          "nearflat_lt0p5deg_fraction": 0.0016568047337278107,
+          "largest_4connected_nearflat_component_cells": 6
+        },
+        "d8": {
+          "raw": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 10,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 40845.828527489466,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "conditioned": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 10,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 40845.828527489466,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "directions": {
+            "250000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            },
+            "1000000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_source_convention": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_actual_world": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_world_raw_receiver_diff_vs_source": 0,
+        "PL_world_conditioned_receiver_diff_vs_source": 0,
+        "flow_shape": {
+          "segment_count": 0,
+          "sinuosity_p10_p50_p90": null,
+          "length_m_p10_p50_p90": null,
+          "junction_angle_count": 0,
+          "incoming_angle_deg_p10_p50_p90": null,
+          "chord_orientation_hist_22p5deg": null,
+          "all_actual_angles_deg": []
+        },
+        "crosssection": {
+          "n": 0
+        },
+        "spectral": {
+          "detrended_rms_m": 25.815787833288972,
+          "bandpower_m2": [
+            0.0,
+            0.0,
+            611.4970381826679,
+            305.4615280587327,
+            24.61918732290328,
+            0.2675823836606489,
+            0.002017735023058959,
+            3.134633524602015e-05,
+            3.4235334083646207e-09
+          ]
+        },
+        "geometry": {
+          "pass_finite_world_faces": true,
+          "tri_area_3d_m2": 4061884.742236739,
+          "face_slope_deg_p10_p50_p90": [
+            2.836968062591119,
+            6.09077245964646,
+            10.412683620487078
+          ]
+        }
+      },
+      "f32": {
+        "surface": {
+          "relief_m": 172.32859802246094,
+          "height_m_p0_p10_p50_p90_p100": [
+            0.0,
+            50.79940185546875,
+            123.33856201171875,
+            161.4088928222656,
+            172.32859802246094
+          ],
+          "hyps_integral": 0.6615650427664814,
+          "slope_deg_p10_p50_p90_p99_max": [
+            2.866944816857786,
+            6.170900596859151,
+            10.470766614558878,
+            13.333842337790992,
+            14.243043116206614
+          ],
+          "slope_hist_fraction": [
+            0.3685207100591716,
+            0.5036686390532544,
+            0.12781065088757396,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "laplacian_per_m_p10_p50_p90": [
+            -0.0004928457140922546,
+            -0.00024804875180125255,
+            -0.0001003752619028106
+          ],
+          "local_relief_m_p10_p50_p90": {
+            "5": [
+              19.947369384765626,
+              38.96534729003906,
+              62.14608764648437
+            ],
+            "16": [
+              59.562957763671875,
+              103.83201599121094,
+              140.96965560913085
+            ],
+            "32": [
+              95.25716400146484,
+              154.48895454406738,
+              172.32859802246094
+            ]
+          },
+          "nearflat_lt0p5deg_fraction": 0.0016568047337278107,
+          "largest_4connected_nearflat_component_cells": 6
+        },
+        "d8": {
+          "raw": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 10,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 40845.828527489466,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "conditioned": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 10,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 40845.828527489466,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "directions": {
+            "250000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            },
+            "1000000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_source_convention": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_actual_world": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_world_raw_receiver_diff_vs_source": 0,
+        "PL_world_conditioned_receiver_diff_vs_source": 0,
+        "flow_shape": {
+          "segment_count": 0,
+          "sinuosity_p10_p50_p90": null,
+          "length_m_p10_p50_p90": null,
+          "junction_angle_count": 0,
+          "incoming_angle_deg_p10_p50_p90": null,
+          "chord_orientation_hist_22p5deg": null,
+          "all_actual_angles_deg": []
+        },
+        "crosssection": {
+          "n": 0
+        },
+        "spectral": {
+          "detrended_rms_m": 25.8157878876485,
+          "bandpower_m2": [
+            0.0,
+            0.0,
+            611.4970406760423,
+            305.4615290730486,
+            24.619187566357503,
+            0.26758239509156895,
+            0.0020177410581899207,
+            3.1346547579471195e-05,
+            3.431581682580364e-09
+          ]
+        },
+        "geometry": {
+          "pass_finite_world_faces": true,
+          "tri_area_3d_m2": 4061884.751667127,
+          "face_slope_deg_p10_p50_p90": [
+            2.8369616347872735,
+            6.090783355277921,
+            10.412683589938977
+          ]
+        }
+      }
+    },
+    "final": {
+      "f64": {
+        "surface": {
+          "relief_m": 172.3285958153426,
+          "height_m_p0_p10_p50_p90_p100": [
+            0.0,
+            50.79940271821014,
+            123.33856303401521,
+            161.40889182787214,
+            172.3285958153426
+          ],
+          "hyps_integral": 0.6615517193106387,
+          "slope_deg_p10_p50_p90_p99_max": [
+            2.865260137774618,
+            6.17091412892375,
+            10.468515402181353,
+            13.333844152025256,
+            14.243057838912131
+          ],
+          "slope_hist_fraction": [
+            0.3685207100591716,
+            0.5034319526627219,
+            0.12804733727810652,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "laplacian_per_m_p10_p50_p90": [
+            -0.0004970929012568787,
+            -0.00024783126207277636,
+            -0.00010004514473168198
+          ],
+          "local_relief_m_p10_p50_p90": {
+            "5": [
+              19.947366264377433,
+              38.965347309159895,
+              62.146088779943504
+            ],
+            "16": [
+              59.562953316118964,
+              103.83201202110537,
+              140.9696503883755
+            ],
+            "32": [
+              95.2571594962871,
+              154.48895257369142,
+              172.3285958153426
+            ]
+          },
+          "nearflat_lt0p5deg_fraction": 0.0016568047337278107,
+          "largest_4connected_nearflat_component_cells": 6
+        },
+        "d8": {
+          "raw": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 14,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 59546.32833525568,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "conditioned": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 14,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 59546.32833525568,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "directions": {
+            "250000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            },
+            "1000000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_source_convention": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_actual_world": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_world_raw_receiver_diff_vs_source": 0,
+        "PL_world_conditioned_receiver_diff_vs_source": 0,
+        "flow_shape": {
+          "segment_count": 0,
+          "sinuosity_p10_p50_p90": null,
+          "length_m_p10_p50_p90": null,
+          "junction_angle_count": 0,
+          "incoming_angle_deg_p10_p50_p90": null,
+          "chord_orientation_hist_22p5deg": null,
+          "all_actual_angles_deg": []
+        },
+        "crosssection": {
+          "n": 0
+        },
+        "spectral": {
+          "detrended_rms_m": 25.814924435896348,
+          "bandpower_m2": [
+            0.0,
+            0.0,
+            611.5457805419916,
+            305.51362407268414,
+            24.634119009505444,
+            0.26742185648511,
+            0.0023323449301861574,
+            0.00026670462924374455,
+            8.826909659008567e-06
+          ]
+        },
+        "geometry": {
+          "pass_finite_world_faces": true,
+          "tri_area_3d_m2": 4061885.79541349,
+          "face_slope_deg_p10_p50_p90": [
+            2.83588939254723,
+            6.09077245964646,
+            10.408250789006907
+          ]
+        }
+      },
+      "f32": {
+        "surface": {
+          "relief_m": 172.32859802246094,
+          "height_m_p0_p10_p50_p90_p100": [
+            0.0,
+            50.79940185546875,
+            123.33856201171875,
+            161.4088928222656,
+            172.32859802246094
+          ],
+          "hyps_integral": 0.6615517108380787,
+          "slope_deg_p10_p50_p90_p99_max": [
+            2.8652638247316626,
+            6.170900596859151,
+            10.468513740664589,
+            13.333842337790992,
+            14.243043116206614
+          ],
+          "slope_hist_fraction": [
+            0.3685207100591716,
+            0.5034319526627219,
+            0.12804733727810652,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "laplacian_per_m_p10_p50_p90": [
+            -0.000497092806994915,
+            -0.00024782976955175227,
+            -0.00010004465684294696
+          ],
+          "local_relief_m_p10_p50_p90": {
+            "5": [
+              19.947369384765626,
+              38.96534729003906,
+              62.14608764648437
+            ],
+            "16": [
+              59.562957763671875,
+              103.83201599121094,
+              140.96965560913085
+            ],
+            "32": [
+              95.25716400146484,
+              154.48895454406738,
+              172.32859802246094
+            ]
+          },
+          "nearflat_lt0p5deg_fraction": 0.0016568047337278107,
+          "largest_4connected_nearflat_component_cells": 6
+        },
+        "d8": {
+          "raw": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 14,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 59546.32833525568,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "conditioned": {
+            "raw_or_conditioned_outlet_area_fraction": 1.0,
+            "outlet_cell_fraction": 1.0,
+            "interior_stops": 0,
+            "branch_cells": 14,
+            "pit_area_m2": 0.0,
+            "area_m2": 4031434.0638216073,
+            "max_accum_m2": 59546.32833525568,
+            "stream_thresholds": {
+              "250000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "1000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              },
+              "4000000": {
+                "length_km": 0.0,
+                "drainage_density_km_per_km2": 0.0,
+                "confluence_cells": 0,
+                "source_nodes": 0,
+                "max_strahler": 0
+              }
+            }
+          },
+          "directions": {
+            "250000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            },
+            "1000000": {
+              "axis_ns": null,
+              "axis_ew": null,
+              "diagonal_same_sign": null,
+              "diagonal_opposite_sign": null
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_source_convention": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_actual_world": {
+          "raw": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "conditioned": {
+            "outlet_fraction": 1.0,
+            "stops": 0,
+            "streams": {
+              "250000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              },
+              "1000000": {
+                "density_km_km2": 0.0,
+                "branches": 0,
+                "length_fractions": {
+                  "NS": null,
+                  "EW": null,
+                  "same_sign_diag": null,
+                  "opposite_sign_diag": null
+                }
+              }
+            }
+          },
+          "storage": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "PL_world_raw_receiver_diff_vs_source": 0,
+        "PL_world_conditioned_receiver_diff_vs_source": 0,
+        "flow_shape": {
+          "segment_count": 0,
+          "sinuosity_p10_p50_p90": null,
+          "length_m_p10_p50_p90": null,
+          "junction_angle_count": 0,
+          "incoming_angle_deg_p10_p50_p90": null,
+          "chord_orientation_hist_22p5deg": null,
+          "all_actual_angles_deg": []
+        },
+        "crosssection": {
+          "n": 0
+        },
+        "spectral": {
+          "detrended_rms_m": 25.814924489741852,
+          "bandpower_m2": [
+            0.0,
+            0.0,
+            611.5457833670871,
+            305.5136252724428,
+            24.63411920111221,
+            0.2674218741806407,
+            0.002332351041827327,
+            0.000266705226241815,
+            8.826530013956722e-06
+          ]
+        },
+        "geometry": {
+          "pass_finite_world_faces": true,
+          "tri_area_3d_m2": 4061885.8048366336,
+          "face_slope_deg_p10_p50_p90": [
+            2.8358945199270784,
+            6.090783355277921,
+            10.408242438508982
+          ]
+        }
+      }
+    }
+  },
+  "holdout_previously_seen_diagnostic": {
+    "f64": [
+      {
+        "name": "relief_m",
+        "value": 172.3285958153426,
+        "source_holdout_p10_p50_p90": [
+          146.80868377685547,
+          195.7558135986328,
+          266.7534492492676
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "slope_med_deg",
+        "value": 6.17091412892375,
+        "source_holdout_p10_p50_p90": [
+          7.55442982554964,
+          9.403518068327347,
+          13.429174433720702
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "slope_p90_deg",
+        "value": 10.468515402181353,
+        "source_holdout_p10_p50_p90": [
+          15.783285717902343,
+          19.15544387039215,
+          21.859633974961675
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "lap_p10_per_m",
+        "value": -0.0004970929012568787,
+        "source_holdout_p10_p50_p90": [
+          -0.005304854838609696,
+          -0.0045057752774655836,
+          -0.0037918692692220208
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "lap_p90_per_m",
+        "value": -0.00010004514473168198,
+        "source_holdout_p10_p50_p90": [
+          0.0034845056287944303,
+          0.004415603910125792,
+          0.005361302338778958
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "r5_m",
+        "value": 38.965347309159895,
+        "source_holdout_p10_p50_p90": [
+          46.43213958740235,
+          55.78794860839844,
+          72.79407653808595
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "r16_m",
+        "value": 103.83201202110537,
+        "source_holdout_p10_p50_p90": [
+          93.36109924316406,
+          117.34208297729492,
+          146.63880462646483
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "detrended_RMS_m",
+        "value": 25.814924435896348,
+        "source_holdout_p10_p50_p90": [
+          21.90401805728272,
+          27.447318555100615,
+          36.284777860462775
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": true
+      },
+      {
+        "name": "spectral_band_2",
+        "value": 611.5457805419916,
+        "source_holdout_p10_p50_p90": [
+          37.11099779360027,
+          122.3582302533458,
+          337.2849729293083
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_3",
+        "value": 305.51362407268414,
+        "source_holdout_p10_p50_p90": [
+          72.46314307918689,
+          175.83551855097687,
+          354.33945710620736
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_4",
+        "value": 24.634119009505444,
+        "source_holdout_p10_p50_p90": [
+          74.51359568206162,
+          167.5714841348808,
+          359.64648142140675
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_5",
+        "value": 0.26742185648511,
+        "source_holdout_p10_p50_p90": [
+          35.66257634055725,
+          56.756275469824104,
+          134.80933496462782
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_6",
+        "value": 0.0023323449301861574,
+        "source_holdout_p10_p50_p90": [
+          5.267710246586962,
+          7.8733726672375095,
+          12.37061706811667
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "D8_density025",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.6655515756718521,
+          0.847663383549627,
+          1.2081517594724887
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_source_density025",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.7281281472903112,
+          0.8692356453402077,
+          1.2730652281892507
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_world_density025",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.7281281472903112,
+          0.8692356453402077,
+          1.2730652281892507
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "D8_density1",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.06905740179258817,
+          0.19404395614162664,
+          0.4076763860478704
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_source_density1",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.07906336924848603,
+          0.21939266905619526,
+          0.4273011870357772
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_world_density1",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.07906336924848603,
+          0.21939266905619526,
+          0.4273011870357772
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "D8_branches025",
+        "value": 0,
+        "source_holdout_p10_p50_p90": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_source_branches025",
+        "value": 0,
+        "source_holdout_p10_p50_p90": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_world_branches025",
+        "value": 0,
+        "source_holdout_p10_p50_p90": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      }
+    ],
+    "f32": [
+      {
+        "name": "relief_m",
+        "value": 172.32859802246094,
+        "source_holdout_p10_p50_p90": [
+          146.80868377685547,
+          195.7558135986328,
+          266.7534492492676
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "slope_med_deg",
+        "value": 6.170900596859151,
+        "source_holdout_p10_p50_p90": [
+          7.55442982554964,
+          9.403518068327347,
+          13.429174433720702
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "slope_p90_deg",
+        "value": 10.468513740664589,
+        "source_holdout_p10_p50_p90": [
+          15.783285717902343,
+          19.15544387039215,
+          21.859633974961675
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "lap_p10_per_m",
+        "value": -0.000497092806994915,
+        "source_holdout_p10_p50_p90": [
+          -0.005304854838609696,
+          -0.0045057752774655836,
+          -0.0037918692692220208
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "lap_p90_per_m",
+        "value": -0.00010004465684294696,
+        "source_holdout_p10_p50_p90": [
+          0.0034845056287944303,
+          0.004415603910125792,
+          0.005361302338778958
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "r5_m",
+        "value": 38.96534729003906,
+        "source_holdout_p10_p50_p90": [
+          46.43213958740235,
+          55.78794860839844,
+          72.79407653808595
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "r16_m",
+        "value": 103.83201599121094,
+        "source_holdout_p10_p50_p90": [
+          93.36109924316406,
+          117.34208297729492,
+          146.63880462646483
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "detrended_RMS_m",
+        "value": 25.814924489741852,
+        "source_holdout_p10_p50_p90": [
+          21.90401805728272,
+          27.447318555100615,
+          36.284777860462775
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": true
+      },
+      {
+        "name": "spectral_band_2",
+        "value": 611.5457833670871,
+        "source_holdout_p10_p50_p90": [
+          37.11099779360027,
+          122.3582302533458,
+          337.2849729293083
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_3",
+        "value": 305.5136252724428,
+        "source_holdout_p10_p50_p90": [
+          72.46314307918689,
+          175.83551855097687,
+          354.33945710620736
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_4",
+        "value": 24.63411920111221,
+        "source_holdout_p10_p50_p90": [
+          74.51359568206162,
+          167.5714841348808,
+          359.64648142140675
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_5",
+        "value": 0.2674218741806407,
+        "source_holdout_p10_p50_p90": [
+          35.66257634055725,
+          56.756275469824104,
+          134.80933496462782
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "spectral_band_6",
+        "value": 0.002332351041827327,
+        "source_holdout_p10_p50_p90": [
+          5.267710246586962,
+          7.8733726672375095,
+          12.37061706811667
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "D8_density025",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.6655515756718521,
+          0.847663383549627,
+          1.2081517594724887
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_source_density025",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.7281281472903112,
+          0.8692356453402077,
+          1.2730652281892507
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_world_density025",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.7281281472903112,
+          0.8692356453402077,
+          1.2730652281892507
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "D8_density1",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.06905740179258817,
+          0.19404395614162664,
+          0.4076763860478704
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_source_density1",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.07906336924848603,
+          0.21939266905619526,
+          0.4273011870357772
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_world_density1",
+        "value": 0.0,
+        "source_holdout_p10_p50_p90": [
+          0.07906336924848603,
+          0.21939266905619526,
+          0.4273011870357772
+        ],
+        "within_holdout_p10_p90": false,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "D8_branches025",
+        "value": 0,
+        "source_holdout_p10_p50_p90": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_source_branches025",
+        "value": 0,
+        "source_holdout_p10_p50_p90": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      },
+      {
+        "name": "PL_world_branches025",
+        "value": 0,
+        "source_holdout_p10_p50_p90": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "within_holdout_p10_p90": true,
+        "calibrated_by_design": false
+      }
+    ]
+  },
+  "wall_s": 2.616899483000452,
+  "peak_rss_mib": 101.078125
+}
