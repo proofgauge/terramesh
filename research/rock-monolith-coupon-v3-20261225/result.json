@@ -1,0 +1,28 @@
+{
+  "scope": "single coherent fractured parent rock, authored radial mesh, no measured site change",
+  "vertices": 10242,
+  "faces": 20480,
+  "closed_edges": 30720,
+  "single_closed_oriented_genus0": true,
+  "positive_radial_values": true,
+  "contact_area_m2": 0.10690848861331577,
+  "volume_m3": 0.10891272580122031,
+  "bbox_m": [
+    0.9072215848081884,
+    0.6530765067988207,
+    0.4204809493279643
+  ],
+  "actual_planes": 11,
+  "local_chip_count": 34,
+  "maximum_depression_m": 0.02089602588957174,
+  "geometry_hash": "a5cf6acbf93f756c02f3a7c955a845f4a1f266c3c4c9c738bd4f40503a6871e6",
+  "samples": 32,
+  "CPU_threads": 2,
+  "size": [
+    320,
+    240
+  ],
+  "no_reference_image_copied": true,
+  "elapsed_s": 14.994774174003396,
+  "png_sha": "3dd35793da3c24582548fe948fe8b52f7a599aefad11d72298d0f0748293805f"
+}
