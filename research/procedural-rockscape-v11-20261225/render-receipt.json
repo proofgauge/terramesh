@@ -1,0 +1,59 @@
+{
+  "authored_geometry_only": true,
+  "terrain_vertices": 1011441,
+  "terrain_triangles": 2019072,
+  "refined_forebank_vertices": 147969,
+  "forebank_fan_faces": 1536,
+  "rocks": 117,
+  "rock_population": {
+    "large_layered": 3,
+    "rounded": 87,
+    "gravel": 27,
+    "contact_rejected": 1
+  },
+  "eye": [
+    -610.0,
+    200.0,
+    333.577392578125
+  ],
+  "target": [
+    450.0,
+    2800.0,
+    120.0
+  ],
+  "geometry_extent": [
+    -6000.0,
+    5990.0,
+    -1400.0,
+    11990.0
+  ],
+  "samples": 8,
+  "size": [
+    320,
+    180
+  ],
+  "cpu_threads": 2,
+  "no_source_dem": true,
+  "volume_scattering": {
+    "density_per_m": 5e-05,
+    "color_linear": [
+      0.66,
+      0.81,
+      0.97
+    ],
+    "anisotropy": 0.11,
+    "bounds_m": [
+      -14000,
+      14000,
+      -10000,
+      24000,
+      -100,
+      1500
+    ],
+    "surface_none": true,
+    "approximation": "illustrative homogeneous lower layer not measured atmospheric weather"
+  },
+  "scene_scope": "illustrative arid rockscape, not exact historical or erosion simulation",
+  "elapsed_s": 12.157445111995912,
+  "image_sha256": "a75ece820cda1324f6005ce5b2c4cf01f44852c1f53e76a53f8d45c0566f5d5c"
+}
