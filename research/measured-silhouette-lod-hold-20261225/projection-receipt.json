@@ -1,0 +1,11 @@
+{
+  "edge_pixels": 994,
+  "ordinary_cells": 129846,
+  "eligible_cells": 127226,
+  "screen_cells": 51,
+  "native_omitted_points": 2499,
+  "noninterpolated": 0,
+  "old_PL_edge_near_points": 1753,
+  "upward_ge1p5_candidates": 0,
+  "elapsed_s": 5.273940690996824
+}
