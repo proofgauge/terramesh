@@ -1,0 +1,20 @@
+{
+  "base_sha256": "6eaa0702f36c652bcfc777118b7b5e1d6b403ccb36c2181ff4762659cfe6f20e",
+  "shape": [
+    97,
+    97
+  ],
+  "base_fill_max_m": 0.0,
+  "base_fill_mean_m": 0.0,
+  "base_fill_cells": 0,
+  "candidate_sha256": "816faeb7c4ab6062f9dc223c9732620a508928319edd1bc917bb3819eba12268",
+  "max_lowering_m": 5.4236859466228395,
+  "lowering_mean_m": 0.009303172882468793,
+  "support_fraction": 0.009565309809756615,
+  "candidate_fill_max_m": 3.9023837183300003,
+  "candidate_fill_mean_m": 0.004355974306795505,
+  "candidate_fill_cells": 15,
+  "monotone_spill_max_delta_m": 0.0,
+  "max_bound_violation_m": 0.0,
+  "unchanged_surface_fill_increase_max_m": 0.0
+}
