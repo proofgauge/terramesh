@@ -1,0 +1,3 @@
+Procedural V8 camera only from V7. Same all geometry including stones anchored at old scene, same sun/sky/material, same authored ridge and gully shape. New actual raycast high left hill shoulder (-610,200) +16m above terrain, look along/across toward (450,2800,120), hFOV62°. Intended scenic low oblique establishing view of multiple km-wide ridges, valley branching, no scenery cuts. 320x180 CPU2. No new source data or shape modification.
+
+Actual CPU2 12.82s, 320×180 PNG SHA f2f7ea5377aeda17473705c4c183dd8b4408ac357e3e456481eec30e64a21dad. Wide establishing viewpoint exposes multiple actual ridges/valley wall; still smooth foreground, partially hidden ravine, artificial appearance. Art HOLD. No source data or geometry change.
