@@ -1,0 +1,15 @@
+{
+  "url": "https://opentopography.s3.sdsc.edu/raster/NASADEM/NASADEM_be/NASADEM_HGT_n31e035.tif",
+  "doi_original": "10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001",
+  "doi_distribution": "10.5069/G93T9FD9",
+  "bytes": 15009726,
+  "sha256": "5f02b244262667c1cf0c6f3f55f0c75b96eb3db1ff388b7bc782e62f38d40c21",
+  "headers": {
+    "Content-Type": "image/tiff",
+    "Content-Length": "15009726",
+    "ETag": "\"00000000000000000000000000000000-1\"",
+    "Last-Modified": "Fri, 23 Apr 2021 21:41:08 GMT",
+    "Accept-Ranges": "bytes"
+  },
+  "elapsed_s": 6.9764528300001984
+}
