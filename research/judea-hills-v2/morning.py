@@ -85,7 +85,7 @@ class Shader:
         return n.outputs["Normal"]
 
 
-def daylight():
+def daylight(noon=False):
     world = bpy.data.worlds.new("Morning air")
     scene.world = world
     s = Shader(world)
@@ -99,8 +99,11 @@ def daylight():
     thread = s.noise(s.scale(ray, (4, 7, 32)), 3, 5, 0.61, 0.32)
     filaments = s.interval(thread, 0.535, 0.71, 0, 0.12)
     sky = s.mix(filaments, sky, (2.65, 2.34, 2.08, 1))
+    if noon:
+        sky = s.mix(s.interval(z, 0.02, 0.34), (1.64, 1.96, 2.25, 1), (0.186, 0.568, 1.22, 1))
     visible = s.node("LightPath").outputs["Is Camera Ray"]
-    color = s.mix(visible, (0.242, 0.349, 0.52, 1), sky)
+    fill = (0.38, 0.496, 0.66, 1) if noon else (0.242, 0.349, 0.52, 1)
+    color = s.mix(visible, fill, sky)
     bg = s.node("Background")
     s.feed(color, bg.inputs["Color"])
     s.feed(bg.outputs[0], s.node("OutputWorld").inputs["Surface"])
@@ -110,6 +113,10 @@ def daylight():
     sun.color = (1.0, 0.725, 0.455)
     light = bpy.data.objects.new(sun.name, sun)
     light.rotation_euler = Vector((-0.88, -0.285, 0.427)).to_track_quat("Z", "Y").to_euler()
+    if noon:
+        sun.energy, sun.angle = 7.6, radians(0.53)
+        sun.color = (1.0, 0.946, 0.865)
+        light.rotation_euler = Vector((0.24, -0.21, 0.948)).to_track_quat("Z", "Y").to_euler()
     scene.collection.objects.link(light)
 
 
@@ -133,7 +140,7 @@ def colluvium(s, p):
     return tint, s.bump(relief, 0.105, 0.94)
 
 
-def surface(kind, bank=False):
+def surface(kind, bank=False, cliffs=False):
     mat = bpy.data.materials.new(kind)
     # The haze is only visible to the camera. Its triangles emit no light.
     mat.cycles.emission_sampling = "NONE"
@@ -141,6 +148,7 @@ def surface(kind, bank=False):
     geo = s.node("NewGeometry")
     p = geo.outputs["Position"]
     tint = s.node("Attribute", attribute_name="Albedo").outputs["Color"]
+    base = tint
     distance = s.node("CameraData").outputs["View Distance"]
     diffuse = s.node("BsdfDiffuse")
     if kind == "Fragments":
@@ -180,6 +188,12 @@ def surface(kind, bank=False):
             soil, grit = colluvium(s, p)
             tint = s.mix(weight, tint, soil)
             n = s.mix(weight, n, grit)
+        if cliffs:
+            mask = s.node("Attribute", attribute_name="Wall").outputs["Fac"]
+            calcite = s.noise(p, 3.4, 3.2)
+            mineral = s.scale(base, s.interval(calcite, 0.29, 0.69, 0.76, 1.18))
+            tint = s.mix(mask, tint, mineral)
+            n = s.mix(mask, n, s.bump(calcite, 0.041, 0.70))
         s.feed(n, diffuse.inputs["Normal"])
         diffuse.inputs["Roughness"].default_value = 0.37
     s.feed(tint, diffuse.inputs["Color"])
@@ -195,7 +209,7 @@ def surface(kind, bank=False):
     return mat
 
 
-def mesh(name, points, faces, tint, material, smooth=True, rock=None, fields=None):
+def mesh(name, points, faces, tint, material, smooth=True, fields=None):
     data = bpy.data.meshes.new(name)
     block = bpy.data.objects.new(name, data)
     scene.collection.objects.link(block)
@@ -210,9 +224,6 @@ def mesh(name, points, faces, tint, material, smooth=True, rock=None, fields=Non
         data.shade_smooth()
     rgb = data.attributes.new("Albedo", "FLOAT_VECTOR", "POINT")
     rgb.data.foreach_set("vector", np.ascontiguousarray(tint, np.float32).ravel())
-    if rock is not None:
-        k = data.attributes.new("Outcrop", "FLOAT", "POINT")
-        k.data.foreach_set("value", rock.ravel())
     for key, values in (fields or {}).items():
         attr = data.attributes.new(key, "FLOAT", "POINT")
         attr.data.foreach_set("value", values.ravel())
@@ -221,7 +232,23 @@ def mesh(name, points, faces, tint, material, smooth=True, rock=None, fields=Non
     print(name, len(points), len(faces), flush=True)
 
 
-def landscape(folder, details=None):
+def refine(details, pt, quads, color, fields):
+    with np.load(details / "cliffs.npz") as cut:
+        ids = cut["ids"]
+
+        def merge(original, key):
+            joined = np.empty((ids.max() + 1, *original.shape[1:]), np.float32)
+            joined[: len(original)] = original
+            joined[ids] = cut[key]
+            return joined
+
+        faces = np.concatenate([quads[~cut["touched"]], cut["faces"]])
+        fields["Wall"] = np.zeros(len(pt), np.float32)
+        attrs = {k: merge(v.ravel(), k) for k, v in fields.items()}
+        return merge(pt, "pos"), faces, merge(color.reshape(-1, 3), "color"), attrs
+
+
+def landscape(folder, details=None, cliffs=False):
     with np.load(folder / "ground.npz") as f:
         x, y, z = f["x"], f["y"], f["z"]
         pt = np.stack([x, y, z], 2).reshape(-1, 3)
@@ -232,15 +259,25 @@ def landscape(folder, details=None):
         if details:
             with np.load(details / "soil.npz") as soil:
                 fields = {"Cover": soil["cover"], "Gravel": soil["gravel"]}
-        mesh(
-            "Wadi",
-            pt,
-            quads,
-            f["color"],
-            surface("Slope", bool(details)),
-            rock=f["rock"],
-            fields=fields,
-        )
+        fields["Outcrop"] = f["rock"]
+        color = f["color"]
+        if cliffs:
+            pt, quads, color, fields = refine(details, pt, quads, color, fields)
+        mesh("Wadi", pt, quads, color, surface("Slope", bool(details), cliffs), fields=fields)
+    if cliffs:
+        with np.load(details / "blocks.npz") as f:
+            mesh(
+                "Joint blocks",
+                f["vertices"],
+                f["faces"],
+                f["color"],
+                surface("Fragments"),
+                smooth=False,
+            )
+        with np.load(details / "fallen.npz") as f:
+            mesh(
+                "Spalls", f["vertices"], f["faces"], f["color"], surface("Fragments"), smooth=False
+            )
     stone = surface("Limestone")
     for i in range(5):
         with np.load(folder / f"chips{i}.npz") as f:
@@ -300,7 +337,17 @@ def still(frame):
 
 
 if __name__ == "__main__":
-    source, output, *extra = sys.argv[sys.argv.index("--") + 1 :]
-    daylight()
-    landscape(Path(source), Path(extra[0]) if extra else None)
-    still(Path(output).resolve())
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("source", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("details", type=Path, nargs="?")
+    parser.add_argument("--cliffs", action="store_true")
+    parser.add_argument("--noon", action="store_true")
+    args = parser.parse_args(sys.argv[sys.argv.index("--") + 1 :])
+    if args.cliffs and not args.details:
+        parser.error("--cliffs requires a details directory")
+    daylight(args.noon)
+    landscape(args.source, args.details, args.cliffs)
+    still(args.output.resolve())
