@@ -113,15 +113,41 @@ def daylight():
     scene.collection.objects.link(light)
 
 
-def surface(kind):
+def colluvium(s, p):
+    """Subpixel grit is another mineral fraction; no directional noise on soil."""
+    gravel = s.node("Attribute", attribute_name="Gravel").outputs["Fac"]
+    gravel = s.add(gravel, s.product(s.add(s.noise(p, 0.86, 3), -0.50), 1.94))
+    loam = s.mix(gravel, (0.514, 0.368, 0.216, 1), (0.185, 0.134, 0.091, 1))
+    chips = s.node("TexVoronoi", feature="F1", voronoi_dimensions="3D", distance="CHEBYCHEV")
+    s.feed(p, chips.inputs["Vector"])
+    chips.inputs["Scale"].default_value = 4.6
+    stone = s.interval(chips.outputs["Distance"], 0.16, 0.405, 1, 0)
+    shade = s.node("RGBToBW")
+    s.feed(chips.outputs["Color"], shade.inputs["Color"])
+    color = s.mix(
+        s.interval(shade.outputs[0], 0.22, 0.78), (0.063, 0.05, 0.044, 1), (0.64, 0.528, 0.386, 1)
+    )
+    tint = s.mix(s.product(stone, s.add(0.5, gravel)), loam, color)
+    grit = s.noise(p, 4.4, 2.2)
+    relief = s.add(stone, grit)
+    return tint, s.bump(relief, 0.105, 0.94)
+
+
+def surface(kind, bank=False):
     mat = bpy.data.materials.new(kind)
+    # The haze is only visible to the camera. Its triangles emit no light.
+    mat.cycles.emission_sampling = "NONE"
     s = Shader(mat)
     geo = s.node("NewGeometry")
     p = geo.outputs["Position"]
     tint = s.node("Attribute", attribute_name="Albedo").outputs["Color"]
     distance = s.node("CameraData").outputs["View Distance"]
     diffuse = s.node("BsdfDiffuse")
-    if kind != "Straw":
+    if kind == "Fragments":
+        grain = s.noise(p, 7, 3)
+        tint = s.scale(tint, s.interval(grain, 0.24, 0.75, 0.73, 1.22))
+        s.feed(s.bump(grain, 0.022, 0.64), diffuse.inputs["Normal"])
+    elif kind != "Straw":
         hard = (
             s.node("Attribute", attribute_name="Outcrop").outputs["Fac"] if kind == "Slope" else 1.0
         )
@@ -149,6 +175,11 @@ def surface(kind):
         middle = s.bump(relief, 0.123 if kind == "Slope" else 0.035, 0.62)
         fine = s.add(grain, s.product(detail, 0.245))
         n = s.bump(fine, 0.0075, s.product(0.77, near), middle)
+        if bank:
+            weight = s.node("Attribute", attribute_name="Cover").outputs["Fac"]
+            soil, grit = colluvium(s, p)
+            tint = s.mix(weight, tint, soil)
+            n = s.mix(weight, n, grit)
         s.feed(n, diffuse.inputs["Normal"])
         diffuse.inputs["Roughness"].default_value = 0.37
     s.feed(tint, diffuse.inputs["Color"])
@@ -164,7 +195,7 @@ def surface(kind):
     return mat
 
 
-def mesh(name, points, faces, tint, material, smooth=True, rock=None):
+def mesh(name, points, faces, tint, material, smooth=True, rock=None, fields=None):
     data = bpy.data.meshes.new(name)
     block = bpy.data.objects.new(name, data)
     scene.collection.objects.link(block)
@@ -182,24 +213,49 @@ def mesh(name, points, faces, tint, material, smooth=True, rock=None):
     if rock is not None:
         k = data.attributes.new("Outcrop", "FLOAT", "POINT")
         k.data.foreach_set("value", rock.ravel())
+    for key, values in (fields or {}).items():
+        attr = data.attributes.new(key, "FLOAT", "POINT")
+        attr.data.foreach_set("value", values.ravel())
     data.materials.append(material)
     assert len(data.polygons) == len(faces) and data.polygons[0].area > 0
     print(name, len(points), len(faces), flush=True)
 
 
-def landscape(folder):
+def landscape(folder, details=None):
     with np.load(folder / "ground.npz") as f:
         x, y, z = f["x"], f["y"], f["z"]
         pt = np.stack([x, y, z], 2).reshape(-1, 3)
         w = x.shape[1]
         corner = np.arange(x.size, dtype=np.int32).reshape(x.shape)[:-1, :-1].reshape(-1, 1)
         quads = corner + np.array([0, 1, w + 1, w], np.int32)
-        mesh("Wadi", pt, quads, f["color"], surface("Slope"), rock=f["rock"])
+        fields = {}
+        if details:
+            with np.load(details / "soil.npz") as soil:
+                fields = {"Cover": soil["cover"], "Gravel": soil["gravel"]}
+        mesh(
+            "Wadi",
+            pt,
+            quads,
+            f["color"],
+            surface("Slope", bool(details)),
+            rock=f["rock"],
+            fields=fields,
+        )
     stone = surface("Limestone")
     for i in range(5):
         with np.load(folder / f"chips{i}.npz") as f:
             mesh(f"Scree {i}", f["vertices"], f["faces"], f["color"], stone, smooth=i >= 2)
-    if (folder / "shards.npz").exists():
+    if details:
+        with np.load(details / "bank.npz") as f:
+            mesh(
+                "Exposed seams and gravel",
+                f["vertices"],
+                f["faces"],
+                f["color"],
+                surface("Fragments"),
+                smooth=False,
+            )
+    elif (folder / "shards.npz").exists():
         with np.load(folder / "shards.npz") as f:
             mesh("Split limestone", f["vertices"], f["faces"], f["color"], stone, smooth=False)
     with np.load(folder / "brush.npz") as f:
@@ -244,7 +300,7 @@ def still(frame):
 
 
 if __name__ == "__main__":
-    source, output = sys.argv[sys.argv.index("--") + 1 :]
+    source, output, *extra = sys.argv[sys.argv.index("--") + 1 :]
     daylight()
-    landscape(Path(source))
+    landscape(Path(source), Path(extra[0]) if extra else None)
     still(Path(output).resolve())
