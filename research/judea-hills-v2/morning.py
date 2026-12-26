@@ -120,7 +120,7 @@ def daylight(noon=False):
     scene.collection.objects.link(light)
 
 
-def colluvium(s, p):
+def colluvium(s, p, rough=False):
     """Subpixel grit is another mineral fraction; no directional noise on soil."""
     gravel = s.node("Attribute", attribute_name="Gravel").outputs["Fac"]
     gravel = s.add(gravel, s.product(s.add(s.noise(p, 0.86, 3), -0.50), 1.94))
@@ -137,10 +137,14 @@ def colluvium(s, p):
     tint = s.mix(s.product(stone, s.add(0.5, gravel)), loam, color)
     grit = s.noise(p, 4.4, 2.2)
     relief = s.add(stone, grit)
+    if rough:
+        flakes = s.noise(p, 6.8, 2.8, 0.72)
+        tint = s.scale(tint, s.interval(flakes, 0.36, 0.624, 0.47, 1.57))
+        relief = s.add(relief, s.product(flakes, 1.75))
     return tint, s.bump(relief, 0.105, 0.94)
 
 
-def surface(kind, bank=False, cliffs=False):
+def surface(kind, bank=False, cliffs=False, rough=False):
     mat = bpy.data.materials.new(kind)
     # The haze is only visible to the camera. Its triangles emit no light.
     mat.cycles.emission_sampling = "NONE"
@@ -185,7 +189,7 @@ def surface(kind, bank=False, cliffs=False):
         n = s.bump(fine, 0.0075, s.product(0.77, near), middle)
         if bank:
             weight = s.node("Attribute", attribute_name="Cover").outputs["Fac"]
-            soil, grit = colluvium(s, p)
+            soil, grit = colluvium(s, p, rough)
             tint = s.mix(weight, tint, soil)
             n = s.mix(weight, n, grit)
         if cliffs:
@@ -248,8 +252,8 @@ def refine(details, pt, quads, color, fields):
         return merge(pt, "pos"), faces, merge(color.reshape(-1, 3), "color"), attrs
 
 
-def landscape(folder, details=None, cliffs=False, bedrock=None):
-    with np.load(folder / "ground.npz") as f:
+def landscape(folder, details=None, cliffs=False, bedrock=None, country=None):
+    with np.load((country or folder) / "ground.npz") as f:
         x, y, z = f["x"], f["y"], f["z"]
         pt = np.stack([x, y, z], 2).reshape(-1, 3)
         w = x.shape[1]
@@ -263,7 +267,14 @@ def landscape(folder, details=None, cliffs=False, bedrock=None):
         color = f["color"]
         if cliffs:
             pt, quads, color, fields = refine(bedrock or details, pt, quads, color, fields)
-        mesh("Wadi", pt, quads, color, surface("Slope", bool(details), cliffs), fields=fields)
+        mesh(
+            "Wadi",
+            pt,
+            quads,
+            color,
+            surface("Slope", bool(details), cliffs, bool(country)),
+            fields=fields,
+        )
     if cliffs and not bedrock:
         with np.load(details / "blocks.npz") as f:
             mesh(
@@ -283,7 +294,17 @@ def landscape(folder, details=None, cliffs=False, bedrock=None):
     for i in range(5):
         with np.load(folder / f"chips{i}.npz") as f:
             mesh(f"Scree {i}", f["vertices"], f["faces"], f["color"], stone, smooth=i >= 2)
-    if details:
+    if country:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from transforms import combine, groups
+
+        mesh(
+            "Limestone scree",
+            *combine(groups(country / "scree.npz")),
+            surface("Fragments"),
+            smooth=False,
+        )
+    elif details:
         with np.load(details / "bank.npz") as f:
             mesh(
                 "Exposed seams and gravel",
@@ -300,7 +321,7 @@ def landscape(folder, details=None, cliffs=False, bedrock=None):
         mesh("Stubble", f["vertices"], f["faces"], f["color"], surface("Straw"), smooth=False)
 
 
-def still(frame):
+def camera_setup():
     camera = bpy.data.cameras.new("28mm")
     camera.lens, camera.sensor_width = 28.0, 36.0
     camera.clip_start, camera.clip_end = 0.08, 15000.0
@@ -331,6 +352,9 @@ def still(frame):
     scene.render.image_settings.file_format = "PNG"
     scene.render.image_settings.color_mode = "RGB"
     scene.render.use_stamp = False
+
+
+def still(frame):
     scene.render.filepath = str(frame)
     if frame.exists():
         raise FileExistsError(frame)
@@ -347,9 +371,13 @@ if __name__ == "__main__":
     parser.add_argument("--cliffs", action="store_true")
     parser.add_argument("--noon", action="store_true")
     parser.add_argument("--bedrock", type=Path)
+    parser.add_argument("--country", type=Path)
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1 :])
     if args.cliffs and not args.details:
         parser.error("--cliffs requires a details directory")
     daylight(args.noon)
-    landscape(args.source, args.details, args.cliffs or bool(args.bedrock), args.bedrock)
+    landscape(
+        args.source, args.details, args.cliffs or bool(args.bedrock), args.bedrock, args.country
+    )
+    camera_setup()
     still(args.output.resolve())

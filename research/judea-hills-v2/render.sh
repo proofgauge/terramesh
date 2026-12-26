@@ -22,3 +22,7 @@ render_still 04-morning --cliffs
 render_still 04-noon --cliffs --noon
 python "$here/bedrock.py" "$out/02" "$out/details" "$out/05"
 render_still 05-morning --bedrock "$out/05"
+python "$here/country.py" "$out/02" "$out/06"
+python "$here/scree.py" "$out/06" "$out/06"
+blender -b --factory-startup -t 4 --python-exit-code 1 --python "$here/morning.py" \
+    -- "$out/02" "$out/06-morning.png" "$out/06" --bedrock "$out/05" --country "$out/06"
