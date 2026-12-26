@@ -20,3 +20,5 @@ render_still 03-morning
 python "$here/cliffs.py" "$out/02" "$out/details"
 render_still 04-morning --cliffs
 render_still 04-noon --cliffs --noon
+python "$here/bedrock.py" "$out/02" "$out/details" "$out/05"
+render_still 05-morning --bedrock "$out/05"

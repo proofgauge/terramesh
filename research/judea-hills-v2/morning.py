@@ -248,7 +248,7 @@ def refine(details, pt, quads, color, fields):
         return merge(pt, "pos"), faces, merge(color.reshape(-1, 3), "color"), attrs
 
 
-def landscape(folder, details=None, cliffs=False):
+def landscape(folder, details=None, cliffs=False, bedrock=None):
     with np.load(folder / "ground.npz") as f:
         x, y, z = f["x"], f["y"], f["z"]
         pt = np.stack([x, y, z], 2).reshape(-1, 3)
@@ -262,9 +262,9 @@ def landscape(folder, details=None, cliffs=False):
         fields["Outcrop"] = f["rock"]
         color = f["color"]
         if cliffs:
-            pt, quads, color, fields = refine(details, pt, quads, color, fields)
+            pt, quads, color, fields = refine(bedrock or details, pt, quads, color, fields)
         mesh("Wadi", pt, quads, color, surface("Slope", bool(details), cliffs), fields=fields)
-    if cliffs:
+    if cliffs and not bedrock:
         with np.load(details / "blocks.npz") as f:
             mesh(
                 "Joint blocks",
@@ -274,7 +274,8 @@ def landscape(folder, details=None, cliffs=False):
                 surface("Fragments"),
                 smooth=False,
             )
-        with np.load(details / "fallen.npz") as f:
+    if cliffs:
+        with np.load((bedrock or details) / "fallen.npz") as f:
             mesh(
                 "Spalls", f["vertices"], f["faces"], f["color"], surface("Fragments"), smooth=False
             )
@@ -345,9 +346,10 @@ if __name__ == "__main__":
     parser.add_argument("details", type=Path, nargs="?")
     parser.add_argument("--cliffs", action="store_true")
     parser.add_argument("--noon", action="store_true")
+    parser.add_argument("--bedrock", type=Path)
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1 :])
     if args.cliffs and not args.details:
         parser.error("--cliffs requires a details directory")
     daylight(args.noon)
-    landscape(args.source, args.details, args.cliffs)
+    landscape(args.source, args.details, args.cliffs or bool(args.bedrock), args.bedrock)
     still(args.output.resolve())
