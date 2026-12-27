@@ -1,0 +1,12 @@
+{
+  "scene": 4,
+  "distinct": 192,
+  "left": {
+    "temporal_max": 0.03442170470952988,
+    "spatial_max": 0.08795272558927536
+  },
+  "right": {
+    "temporal_max": 0.035063013434410095,
+    "spatial_max": 0.1251339316368103
+  }
+}
