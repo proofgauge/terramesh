@@ -1,0 +1,76 @@
+{
+  "name": "strait",
+  "kind": "place",
+  "ja": "月明かりと朝の海峡",
+  "words": [
+    "雲",
+    "光芒",
+    "山",
+    "海",
+    "月",
+    "朝",
+    "山並み",
+    "dawn",
+    "moonlight",
+    "sea",
+    "mountains",
+    "god-rays"
+  ],
+  "module": "views.py",
+  "call": "View(\"strait\", person=False, mode=\"cycle\")",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "ground": "ground(x, y) -> z",
+  "stand": [
+    [
+      -26,
+      13,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.1734592,
+        -48,
+        21
+      ],
+      "look": [
+        -2.2624592,
+        -47,
+        21.082
+      ],
+      "lens": 27,
+      "hour": "night",
+      "says": "月明かりを映す海と島"
+    },
+    {
+      "eye": [
+        3.0734592,
+        -48,
+        21
+      ],
+      "look": [
+        2.9844592,
+        -47,
+        21.082
+      ],
+      "lens": 27,
+      "hour": "day",
+      "says": "雲間の朝日と海峡"
+    }
+  ],
+  "never": [
+    "天体配置の復元や実在海岸の測量には使わない"
+  ],
+  "from": "Original procedural geometry and light, MIT. See SOURCES.md.",
+  "light": {
+    "sun": [
+      -0.30320724844932556,
+      0.9272392988204956,
+      0.21975572407245636
+    ]
+  }
+}

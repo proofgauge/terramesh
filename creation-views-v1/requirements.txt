@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+Pillow>=10
+pyerfa==2.0.1.5
+astronomy-engine==2.1.19

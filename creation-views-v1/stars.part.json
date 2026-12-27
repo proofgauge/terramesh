@@ -1,0 +1,67 @@
+{
+  "name": "stars",
+  "kind": "sky",
+  "ja": "春の天の川",
+  "words": [
+    "星空",
+    "夜",
+    "天の川",
+    "星座",
+    "春",
+    "30年",
+    "Jerusalem",
+    "stars",
+    "galaxy",
+    "night"
+  ],
+  "module": "views.py",
+  "call": "View(\"stars\", person=False, mode=\"cycle\")",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x, y) -> z",
+  "stand": [
+    [
+      6.12,
+      -7.21,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0,
+        0,
+        1.52
+      ],
+      "look": [
+        0.4092547221834142,
+        -0.8390965290771221,
+        1.8783679495453003
+      ],
+      "lens": 14,
+      "hour": "night",
+      "says": "丘と南東の天の川"
+    },
+    {
+      "eye": [
+        0,
+        0,
+        1.52
+      ],
+      "look": [
+        0.4092547221834142,
+        -0.8390965290771221,
+        1.8783679495453003
+      ],
+      "lens": 14,
+      "hour": "night",
+      "says": "3分間の星の動き"
+    }
+  ],
+  "never": [
+    "惑星や月を含む完全な夜空、現在の夜空、測地用には使わない"
+  ],
+  "from": "Hipparcos numeric data, CC0 1.0. Procedural landscape and galactic light, MIT. See SOURCES.md.",
+  "world": "bible"
+}

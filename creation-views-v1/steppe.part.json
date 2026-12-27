@@ -1,0 +1,73 @@
+{
+  "name": "steppe",
+  "kind": "place",
+  "ja": "雨後の花野",
+  "words": [
+    "雨",
+    "花",
+    "荒れ野",
+    "草原",
+    "開花",
+    "wildflowers",
+    "steppe",
+    "rain",
+    "meadow",
+    "bloom"
+  ],
+  "module": "views.py",
+  "call": "View(\"steppe\", person=False, mode=\"cycle\")",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x, y) -> z",
+  "stand": [
+    [
+      2.31,
+      11.22,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.04771455999999999,
+        -0.31,
+        1.19478912
+      ],
+      "look": [
+        -0.09471455999999999,
+        0.69,
+        1.138722176
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "乾いた草地と遠くで開く花"
+    },
+    {
+      "eye": [
+        0.21899452,
+        -0.31,
+        1.53870346
+      ],
+      "look": [
+        0.17199451999999998,
+        0.69,
+        1.508605558
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "色ごとに群れた花"
+    }
+  ],
+  "never": [
+    "雨粒が降っている場面や植物種の同定には使わない"
+  ],
+  "from": "Original procedural geometry and light, MIT. See SOURCES.md.",
+  "light": {
+    "sun": [
+      -0.415974497795105,
+      0.8666135668754578,
+      0.2755831182003021
+    ]
+  }
+}

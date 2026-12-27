@@ -1,0 +1,73 @@
+{
+  "name": "sprout",
+  "kind": "place",
+  "ja": "石の間の芽",
+  "words": [
+    "双葉",
+    "発芽",
+    "早回し",
+    "岩",
+    "土",
+    "芽",
+    "seedling",
+    "stones",
+    "leaves",
+    "timelapse"
+  ],
+  "module": "views.py",
+  "call": "View(\"sprout\", person=False, mode=\"cycle\")",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x, y) -> z",
+  "stand": [
+    [
+      1.16,
+      4.18,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.004037297999999998,
+        -0.108,
+        0.039136672
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.026136672
+      ],
+      "lens": 27,
+      "hour": "day",
+      "says": "石のすき間から立ち上がる芽"
+    },
+    {
+      "eye": [
+        0.01086225,
+        -0.108,
+        0.04488400000000001
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.031884
+      ],
+      "lens": 27,
+      "hour": "day",
+      "says": "開いた双葉と水滴"
+    }
+  ],
+  "never": [
+    "個別の種の成長速度の証拠には使わない"
+  ],
+  "from": "Original procedural geometry and light, MIT. See SOURCES.md.",
+  "light": {
+    "sun": [
+      0.33473095297813416,
+      0.5188329815864563,
+      0.7866177558898926
+    ]
+  }
+}
