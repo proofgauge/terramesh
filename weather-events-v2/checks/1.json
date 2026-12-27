@@ -1,0 +1,32 @@
+{
+  "scene": 1,
+  "event_s": 67.5597,
+  "day_s": 60.541,
+  "ratio": 1.1159,
+  "raw": {
+    "peak_general": 0,
+    "peak_red": 0,
+    "peak_bolts": 0,
+    "peak_saturated": 0,
+    "failed_windows": 0,
+    "peak_reversal_px": 13614,
+    "peak_fast_px": 10124,
+    "frame_jumps": [],
+    "max_rgb_delta": 0.03354,
+    "max_light_delta": 0.01645
+  },
+  "movie": {
+    "peak_general": 0,
+    "peak_red": 0,
+    "peak_bolts": 0,
+    "peak_saturated": 3,
+    "failed_windows": 0,
+    "peak_reversal_px": 13692,
+    "peak_fast_px": 10200,
+    "frame_jumps": [],
+    "max_rgb_delta": 0.03212,
+    "max_light_delta": 0.01579
+  },
+  "sha256": "6467f9f089cf367ca8139dcc09d5cecd39bd7e2fd56c5576912d6b2c4ba6d9c2",
+  "frames": 240
+}

@@ -1,0 +1,42 @@
+{
+  "name": "deluge",
+  "kind": "act",
+  "ja": "洪水と箱舟",
+  "words": [
+    "洪水",
+    "増水",
+    "雨",
+    "箱舟",
+    "flood",
+    "rain",
+    "ark"
+  ],
+  "module": "weather.py",
+  "call": "frame(scene=4, seconds=9.52, width=960, height=540)",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "views": [
+    {
+      "eye": [
+        0.0,
+        -9.0,
+        4.389999866485596
+      ],
+      "look": [
+        0.0,
+        31.0,
+        1.2599999904632568
+      ],
+      "lens": 29.0,
+      "hour": "day",
+      "says": "遠くの箱舟と、村の屋根を超えた水面が見える"
+    }
+  ],
+  "never": [
+    "実測映像としての利用",
+    "点滅や露出の追加後に検査せずに上映すること"
+  ],
+  "from": "手続き生成。terramesh の空・水・火のコードを組み込み。利用条件は SOURCES.md を参照"
+}
