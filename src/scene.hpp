@@ -100,7 +100,7 @@ struct Scene {
             auto a=plant("olive",r(143,795),r(4.36,5.72),"spring",seed+73*j+i,lod);
             add(a,p,r.angle());
         }
-        center={.11f,5.7f,2.46f};span=7.74f;dist=15.45f;azimuth=.051f;tilt=.076f;
+        center={.06f,5.4f,2.53f};span=8.7f;dist=16.2f;azimuth=.051f;tilt=-.034f;
         shadowCenter={0,5,0};extent=36;
         understory(32000,{0,4,0},{13,13,0},seed+5,true);
     }

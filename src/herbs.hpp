@@ -28,8 +28,9 @@ void palm(Model& a){
         Mesh& b=a.part.emplace_back();
         RNG g{hash32(a.seed+unsigned(j))};
         float t=j/21.f;
-        float angle=mix(1.49f,.12f,t),drop=mix(.22f,1.92f,t);
-        float L=g(3.42,4.51);
+        float angle=mix(1.49f,.12f,t),drop=mix(.22f,1.79f,t);
+        // Shorter, weathered outer ranks expose the slender stipe.
+        float L=mix(g(3.42,4.51),g(3.17,3.51),smooth((t-.57f)/.36f));
         auto frond=[&](float s){
             float u=angle-drop*s;
             return X*(L*(sinf(angle)-sinf(u))/drop)+Z*(L*(cosf(u)-cosf(angle))/drop)+Y*(.16f*sinf(s*4)*s);

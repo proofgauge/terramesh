@@ -21,7 +21,8 @@ def check(path):
     for f in range(96):
         a=frames[f].astype('f')
         diffs.append(np.mean(np.abs(a-frames[f-1])))
-    blocks=frames[:,:h//24*24,:w//24*24].reshape(96,h//24,24,w//24,24).mean(axis=(2,4))
+    padded=np.pad(frames,((0,0),(0,-h%24),(0,-w%24)),mode="edge")
+    blocks=padded.reshape(96,(h+23)//24,24,(w+23)//24,24).mean(axis=(2,4))
     flashes=0
     jumps=0
     for f in range(96):

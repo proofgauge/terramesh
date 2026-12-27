@@ -119,10 +119,10 @@ struct Lighting {
     V sun,direct,ambient,horizon,zenith,mountain;
     bool moon,dusk;
     Lighting(string light):moon(light=="moon"),dusk(light=="dusk"){
-        sun=unit(moon?V{.48f,.44f,.83f}:dusk?V{-.91f,.43f,.28f}:V{-.72f,-.41f,.86f});
-        direct=moon?V{.27f,.53f,1.03f}:dusk?V{2.81f,1.41f,.49f}:V{1.68f,1.53f,1.23f};
-        ambient=moon?V{.037f,.076f,.161f}:dusk?V{.37f,.33f,.39f}:V{.48f,.55f,.66f};
-        horizon=moon?V{.125,.23,.41}:dusk?V{1.6,.64,.265}:V{1.32,1.36,1.36};
+        sun=unit(moon?V{-.232f,1.f,.251f}:dusk?V{-.91f,.43f,.28f}:V{-.72f,-.41f,.86f});
+        direct=moon?V{.49f,.76f,1.26f}:dusk?V{2.81f,1.41f,.49f}:V{1.68f,1.53f,1.23f};
+        ambient=moon?V{.073f,.134f,.289f}:dusk?V{.37f,.33f,.39f}:V{.48f,.55f,.66f};
+        horizon=moon?V{.066f,.144f,.323f}:dusk?V{1.6,.64,.265}:V{1.32,1.36,1.36};
         zenith=moon?V{.003,.014,.054}:dusk?V{.13,.19,.39}:V{.075,.27,.59};
         mountain=moon?V{.025,.058,.133}:dusk?V{.32,.213,.18}:V{.29,.411,.49};
     }
@@ -132,10 +132,16 @@ struct Lighting {
         float c=terrain(a*4,h*19+11);
         base=mix(base,horizon,smooth((c-.52f)*4.2f)*.64f);
         float glare=sat(dot(sun,d));
-        base+=direct*(.44f*powf(glare,11)+1.3f*powf(glare,147));
+        if(moon)base+=direct*(.062f*powf(glare,38)+.14f*powf(glare,460));
+        else base+=direct*(.44f*powf(glare,11)+1.3f*powf(glare,147));
         if(moon && h>.118f){
+            float distance=len(d-sun);
+            if(distance<.013f){
+                float face=terrain(a*190,h*184);
+                base=V{1.6f,1.7f,1.88f}*(.7f+.53f*face);
+            }
             float grain=noise(950*a,h*950);
-            base+=V{.69f,.73f,.78f}*smooth((grain-.946f)*26);
+            base+=V{.69f,.73f,.78f}*smooth((grain-.961f)*26);
         }
         for(int j=0;j<3;j++){
             float line=.194f-.045f*j-.126f*terrain(a*4,23.74f*j)+.014f*terrain(a*38,7*j);
@@ -287,6 +293,10 @@ int main(int argc,char** argv){
         }
         s.dist=s.span*3.31f;s.tilt=.078f;
         s.shadowCenter=s.center;s.extent=s.span*max(1.55f,ratio*1.17f);
+        if(mode=="landscape"){
+            s.field=true;s.dist=s.span*1.86f;s.tilt=-.033f;
+            s.understory(3600,V{},V{.84f*s.span,1.1f*s.span,0},seed+18,false);
+        }
         if(mode=="detail" || mode=="branch" || mode=="cutting"){
             if(mode=="cutting"){
                 a->nodes.clear();
@@ -299,7 +309,7 @@ int main(int argc,char** argv){
             s.field=(mode=="branch");
         }
     }
-    auto ready=Clock::now();
+
     Camera cam=s.camera(w*ss,height*ss);
     Studio studio(s,cam,Lighting(light),atlas,mode=="silhouette");
     cerr<<id<<"  span "<<s.span<<"  setup "<<elapsed(start)<<"s\n";

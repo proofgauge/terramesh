@@ -43,7 +43,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('species',choices=HEIGHT)
     p.add_argument('output')
-    p.add_argument('--mode',choices=['solo','plate','cutting','silhouette','detail','branch','grove','wave'],default='solo')
+    p.add_argument('--mode',choices=['solo','plate','cutting','landscape','silhouette','detail','branch','grove','wave'],default='solo')
     p.add_argument('--light',choices=['day','dusk','moon'],default='day')
     p.add_argument('--lod',choices=[*LEVELS,'auto'],default='near')
     p.add_argument('--season',choices=SEASONS,default='spring')

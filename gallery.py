@@ -79,6 +79,17 @@ def orchard():
              ss=2,atlas=4096,lod='auto',light=light)
 
 
+def lights():
+    paths=[]
+    for s in list(HEIGHT)[:7]:
+        for light in ('day','dusk','moon'):
+            f=Path('out')/(s+'-'+light+'.jpg')
+            draw(s,f,mode='landscape',light=light,lod='medium',ss=2,
+                 width=640,height=496,atlas=2048)
+            paths.append(f)
+    contact(paths,OUT/'light.webp',580,450,3)
+
+
 def movies():
     for kind,params in MOVIES.items():
         draw(kind,OUT/'wind'/(kind+'.mp4'),width=960,height=540,ss=4,atlas=3584,frames=96,**params)
@@ -89,4 +100,5 @@ if __name__=='__main__':
     distant()
     scale_proofs()
     orchard()
+    lights()
     movies()
