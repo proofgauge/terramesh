@@ -97,8 +97,11 @@ def main():
         for ext in ('mp4','csv'):
             name=f'motion/{item}.{ext}'
             include(ROOT/name,name)
-    for doc in ('CHECKS.ja.md','LIMITS.ja.md','SOURCES.ja.md'):
-        include(doc)
+    for doc in ('CHECKS.ja.md','LIMITS.ja.md','SOURCES.ja.md','直し方.md','README.md'):
+        if doc=='README.md':
+            entries[doc]=Path(doc).read_text().replace('preview/sky-v1.zip','index.html').encode()
+        else:
+            include(doc)
     for qa in ('angles.csv','eight.csv','video.json','clouds-decoded.csv','midday-decoded.csv'):
         include('qa/'+qa)
     data=io.BytesIO()
