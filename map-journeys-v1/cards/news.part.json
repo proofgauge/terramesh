@@ -1,0 +1,19 @@
+{
+  "name": "news",
+  "kind": "act",
+  "ja": "うわさの広がり",
+  "words": [
+    "うわさ",
+    "町",
+    "news"
+  ],
+  "module": "parts.py",
+  "call": "motion('news', 1.0)",
+  "world": "bible",
+  "never": [
+    "実測経路",
+    "日程・人数の根拠",
+    "実寸配置"
+  ],
+  "from": "Original drawing and motion MIT, maps-v1 control coordinates and river lines, Wikidata CC0. See 資料.md."
+}

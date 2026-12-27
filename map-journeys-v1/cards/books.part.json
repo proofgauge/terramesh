@@ -1,0 +1,19 @@
+{
+  "name": "books",
+  "kind": "act",
+  "ja": "本が広がる例",
+  "words": [
+    "本",
+    "流通",
+    "books"
+  ],
+  "module": "parts.py",
+  "call": "motion('books', 1.0)",
+  "world": "bible",
+  "never": [
+    "実測経路",
+    "日程・人数の根拠",
+    "実寸配置"
+  ],
+  "from": "Original drawing and motion MIT, maps-v1 control coordinates and river lines, Wikidata CC0. See 資料.md."
+}
