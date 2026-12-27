@@ -1,0 +1,169 @@
+{
+  "river": {
+    "seconds1920": 1.4976858730005915,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 75267,
+      "peak_percent": 0.0,
+      "minimum_step": 6.441693343782793,
+      "unique_frames": 24,
+      "peak_frame": 1
+    },
+    "video": {
+      "n": 96,
+      "pixels": 800,
+      "aa": 2,
+      "water_pixels_min": 206627,
+      "peak_percent": 0.0,
+      "minimum_step": 5.309320254307244,
+      "unique_frames": 96,
+      "peak_frame": 1
+    }
+  },
+  "sea": {
+    "seconds1920": 0.7960074409993467,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 48610,
+      "peak_percent": 0.13311028366880723,
+      "minimum_step": 7.360748584092588,
+      "unique_frames": 24,
+      "peak_frame": 22
+    },
+    "video": {
+      "n": 96,
+      "pixels": 800,
+      "aa": 2,
+      "water_pixels_min": 124090,
+      "peak_percent": 0.09552679845119218,
+      "minimum_step": 5.475572239224688,
+      "unique_frames": 96,
+      "peak_frame": 48
+    }
+  },
+  "lake": {
+    "seconds1920": 1.0240484890000516,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 72612,
+      "peak_percent": 0.008262755629002272,
+      "minimum_step": 2.048503043490236,
+      "unique_frames": 24,
+      "peak_frame": 10
+    }
+  },
+  "vessel": {
+    "seconds1920": 0.5307967139997345,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 21154,
+      "peak_percent": 0.0,
+      "minimum_step": 6.712775951150775,
+      "unique_frames": 24,
+      "peak_frame": 1
+    },
+    "video": {
+      "n": 96,
+      "pixels": 800,
+      "aa": 2,
+      "water_pixels_min": 58488,
+      "peak_percent": 0.0,
+      "minimum_step": 6.438890116051858,
+      "unique_frames": 96,
+      "peak_frame": 1
+    }
+  },
+  "rain": {
+    "seconds1920": 1.105341483000302,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 46326,
+      "peak_percent": 0.0,
+      "minimum_step": 8.26983169191647,
+      "unique_frames": 24,
+      "peak_frame": 1
+    },
+    "video": {
+      "n": 96,
+      "pixels": 800,
+      "aa": 2,
+      "water_pixels_min": 123811,
+      "peak_percent": 0.0,
+      "minimum_step": 6.436301496844294,
+      "unique_frames": 96,
+      "peak_frame": 1
+    }
+  },
+  "wade": {
+    "seconds1920": 1.4859067239995056,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 117566,
+      "peak_percent": 0.0008258456659619451,
+      "minimum_step": 8.832851334569519,
+      "unique_frames": 24,
+      "peak_frame": 11
+    },
+    "video": {
+      "n": 96,
+      "pixels": 800,
+      "aa": 2,
+      "water_pixels_min": 294695,
+      "peak_percent": 0.003042411212299454,
+      "minimum_step": 6.942500557165144,
+      "unique_frames": 96,
+      "peak_frame": 49
+    }
+  },
+  "jar": {
+    "seconds1920": 0.5863828120000107,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 19523,
+      "peak_percent": 0.0,
+      "minimum_step": 6.558019518675591,
+      "unique_frames": 24,
+      "peak_frame": 1
+    }
+  },
+  "cup": {
+    "seconds1920": 0.5378583269994124,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 20026,
+      "peak_percent": 0.0,
+      "minimum_step": 3.7500498206456756,
+      "unique_frames": 24,
+      "peak_frame": 1
+    }
+  },
+  "calm": {
+    "seconds1920": 0.698885116999918,
+    "sample": {
+      "n": 24,
+      "pixels": 480,
+      "aa": 1,
+      "water_pixels_min": 51112,
+      "peak_percent": 0.0,
+      "minimum_step": 3.5296333182435493,
+      "unique_frames": 24,
+      "peak_frame": 1
+    }
+  }
+}

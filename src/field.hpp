@@ -107,7 +107,7 @@ struct Field{
         }
         if(r.kind==Vessel){
             float d=dist(x,y)/radius;
-            float gain=r.shake*radius;
+            float gain=r.shake*radius*(r.style==2?.61f:1.f);
             float age=max(0.f,t-.16f);
             float pulse=.054f*sinf(t*6.7f)*expf(-.54f*age)*x/radius;
             f.z+=gain*pulse;

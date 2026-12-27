@@ -146,6 +146,28 @@ struct Image:Site{
         }
         return result;
     }
+    float coverage(float x,float y,float t,float depth,float base)const{
+        float foam=base;
+        if(r.kind==Sea){
+            float lace=fb(x*8+t*.215f,y*9+.82f*t);
+            float edge=smooth((.106f-depth)*11+1.31f*(lace-.5f));
+            float tangle=fb(x*38+.19f*t,39*y+.32f*t);
+            float cell=smooth((fb(13*x+.67f*t,17*y+t)-.416f)*9.4f);
+            foam=sat((edge+foam)*(.11f+.66f*lace+.84f*cell)+1.73f*(tangle-.5f)*(edge+foam));
+            foam=sat(foam+.126f*smooth((.03f-depth)*41))*(.37f+.63f*smooth(depth*86));
+            foam*=.41f+.59f*smooth(r.wind*.39f);
+        }
+        if(r.kind==Vessel||r.kind==Rain)foam=0;
+        if(r.kind==River){
+            float a=x-2.07f,b=y-(bank(2.07f,-1)+3.72f);
+            float radius=dist(a,b);
+            float swirl=sin(19*radius+3*atan2f(b,a)+4*r.speed*t);
+            float curl=smooth(1-radius*.89f);
+            float detritus=noise(23*(x-t*r.speed),31*y);
+            foam=foam*detritus*.67f+.36f*curl*smooth(9*(swirl-.79f))*detritus;
+        }
+        return sat(foam);
+    }
     V surface(Contact hit,V d)const{
         V p=hit.p,n=hit.n;
         if(n.z<0)n=Z;
@@ -199,29 +221,12 @@ struct Image:Site{
         V color=mix(below,env,min(.96f,fresnel));
         if(r.kind==Vessel){
             float window=smooth((.19f-abs(out.x+.055f))*16)*smooth((out.z-.31f)*10);
-            color+=mix(white,horizon,.39f)*(.143f*window+.207f*sq(window)*sq(window));
+            float gain=r.style==2?.56f:1.f;
+            color+=mix(white,horizon,.39f)*((.143f*window+.207f*sq(window)*sq(window))*gain);
         }
         float spark=1.f/(1.f+(1-sat(dot(out,sun)))*(r.kind==Sea?495.f:350.f));
         color+=solar*(lit*(1.05f*sq(spark)+.092f*spark));
-        float foam=hit.foam;
-        if(r.kind==Sea){
-            float lace=fb(x*8+t*.215f,y*9+.82f*t);
-            float edge=smooth((.106f-depth)*11+1.31f*(lace-.5f));
-            float tangle=fb(x*38+.19f*t,39*y+.32f*t);
-            float cell=smooth((fb(13*x+.67f*t,17*y+t)-.416f)*9.4f);
-            foam=sat((edge+foam)*(.11f+.66f*lace+.84f*cell)+1.73f*(tangle-.5f)*(edge+foam));
-            foam=sat(foam+.126f*smooth((.03f-depth)*41))*(.37f+.63f*smooth(depth*86));
-            foam*=.41f+.59f*smooth(r.wind*.39f);
-        }
-        if(r.kind==Vessel||r.kind==Rain)foam=0;
-        if(r.kind==River){
-            float a=x-2.07f,b=y-(bank(2.07f,-1)+3.72f);
-            float radius=dist(a,b);
-            float swirl=sin(19*radius+3*atan2f(b,a)+4*r.speed*t);
-            float curl=smooth(1-radius*.89f);
-            float detritus=noise(23*(x-t*r.speed),31*y);
-            foam=foam*detritus*.67f+.36f*curl*smooth(9*(swirl-.79f))*detritus;
-        }
+        float foam=coverage(x,y,t,depth,hit.foam);
         return mix(color,(ambient*.6f+solar*.47f)*1.055f,sat(foam));
     }
     void setTime(float clock){
@@ -342,7 +347,11 @@ extern "C" void field(int n,Box *bounds,float t,float *dst){
         State v=s.eval(x,y,t);float dep=v.z-s.bed(x,y);
         bool wet=dep>0;
         if(s.r.kind==Vessel)wet=dist(x,y)<s.radius;
-        V tint=mix(s.pigment(),white,v.foam);
+        v.foam=wet?s.coverage(x,y,t,max(.001f,dep),v.foam):0;
+        V pigment=s.pigment();
+        if(s.r.kind==Sea)pigment=mix(V{.039f,.331f,.286f},V{.018f,.126f,.201f},smooth(dep*.55f));
+        if(s.r.kind==River||s.r.kind==Wade)pigment=pigment*(.592f+.61f*fb(x*.59f-t*s.r.speed*.58f,y*1.304f));
+        V tint=mix(pigment,white,v.foam);
         float* a=dst+8*(i*n+j);
         a[0]=v.z;a[1]=v.u;a[2]=v.v;a[3]=wet?1:0;
         a[4]=tint.x;a[5]=tint.y;a[6]=tint.z;a[7]=v.foam;

@@ -2,6 +2,7 @@
 """Moving surface sampler and renderer. Run python water.py --help for CLI usage."""
 import argparse, ctypes as c, json, math, os, subprocess, tempfile, time
 from functools import lru_cache
+from threading import RLock
 from pathlib import Path
 import numpy as np
 from PIL import Image
@@ -44,26 +45,37 @@ def load():
         for i in range(3):plant(lib,i,data)
     return lib
 class Water:
-    """Only one active instance may render at a time per process."""
+    """Calls are serialised because the native renderer caches the current set."""
+    _lock=RLock()
+    _active=None
     def __init__(self,kind='river',style='bowl',seed=4,dusk=False,close=False,width=30.,
                  speed=.6,silt=.7,wind=2.,sky=1.,shake=1.,threads=4):
         self.lib=load()
         self.kind=kind
         info=(c.c_int*5)(KINDS.index(kind),STYLES.index(style),seed,int(dusk),int(close))
         values=(c.c_float*6)(width,speed,silt,wind,sky,shake)
-        cfg=c.create_string_buffer(bytes(info)+bytes(values))
-        self.lib.setup(cfg,threads)
+        self.key=(bytes(info)+bytes(values),threads)
+        with self._lock:self._activate()
         R=[.186,.083,.049][STYLES.index(style)]
         self.box=dict(river=[-width,-width*.60,width*2,width*1.20],sea=[-9,-7,18,18],
             lake=[-10,-5,20,20],vessel=[-R,-R,2*R,2*R],rain=[-2.25,-1.54,4.5,4.5],
             wade=[-1.56,-1.56,3.12,3.12])[kind]
+    def _activate(self):
+        if self.key!=Water._active:
+            self.lib.setup(c.create_string_buffer(self.key[0]),self.key[1])
+            Water._active=self.key
     def frame(self,t,width,aa=1):
         a=np.empty((width*9//16,width,4),np.uint8)
-        self.lib.render(a.shape[1],a.shape[0],aa,c.c_float(t),ptr(a))
+        with self._lock:
+            self._activate()
+            self.lib.render(a.shape[1],a.shape[0],aa,c.c_float(t),ptr(a))
         return a
     def field(self,t,n=256):
+        if n<2:raise ValueError('field grid requires two or more points per axis')
         a=np.empty((n,n,8),'f')
-        self.lib.field(n,(c.c_float*4)(*self.box),c.c_float(t),ptr(a))
+        with self._lock:
+            self._activate()
+            self.lib.field(n,(c.c_float*4)(*self.box),c.c_float(t),ptr(a))
         return a
     def export(self,t,n,index,folder):
         a=self.field(t,n)
@@ -112,7 +124,7 @@ def main():
     if movie and not a.still:
         ff.stdin.close()
         if ff.wait():raise RuntimeError('encoding failed')
-    info=dict(args=vars(a),frames=n,fps=24,xy_origin_extent_m=w.box,heightScale=40000,flowScale=2048,
+    info=dict(args={k:v for k,v in vars(a).items() if k!='out'},frames=n,fps=24,xy_origin_extent_m=w.box,heightScale=40000,flowScale=2048,
         bias=32768,coordinates='right-handed z-up, row index grows along +y',color='gamma 2, alpha wet mask',
         mean_render_seconds=float(np.mean(times)) if times else None)
     (a.out/'water.json').write_text(json.dumps(info,default=str,indent=2)+'\n')
