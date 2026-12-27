@@ -1,5 +1,6 @@
 """Photometric daylight, linear HDR output and fixed-noise display mapping."""
 import ctypes as ct
+import os
 from pathlib import Path
 import math
 
@@ -9,6 +10,7 @@ from orbit import at, star_field, direction
 
 WEATHER = ('mixed','cirrus','cumulus','overcast','rain')
 Y = np.array([.2126, .7152, .0722], np.float32)
+os.environ.setdefault('OMP_NUM_THREADS','4')
 LIB = ct.CDLL(str(Path(__file__).resolve().with_name('daylight.so')))
 P, I, F = ct.c_void_p, ct.c_int, ct.c_float
 LIB.make_sky.argtypes = [P]
@@ -53,7 +55,8 @@ class Sky:
         cfg = np.array([*s['toward'],*m['toward'],s['diameter_deg'],m['diameter_deg'],
                         normal,luna,dust,seed,WEATHER.index(weather),cloud,
                         seconds,wind,attenuation],np.float64)
-        if not np.isfinite(cfg).all() or not 0<=cloud<=1 or not 0<=dust<=1 or not 0<=seed<2**32:
+        if (not np.isfinite(cfg).all() or not 0<=cloud<=1 or not 0<=dust<=1
+                or not 0<=seed<2**32 or not 0<attenuation<=1):
             raise ValueError("Invalid sky parameters")
         self.ptr = LIB.make_sky(cfg.ctypes.data)
         data = np.empty(11,np.float32)
@@ -77,6 +80,7 @@ class Sky:
         self.gain = .74 / (self.adapt**.90*2.25) * attenuation**.53
         self.gain *= (.25+.46*smooth(-12,16,s['alt_deg']))
         self.gain *= 1-.64*self.night
+        self.gain *= 1+.64*smooth(.38,.96,self.dust)
         if weather=='overcast': self.gain *= .84
 
     def close(self):
@@ -97,7 +101,8 @@ class Sky:
         rgb = np.empty((h,w,3),np.float32)
         if trans is None:
             trans = np.empty((h,w),np.float32)
-        elif trans.shape!=(h,w) or trans.dtype!=np.float32 or not trans.flags.c_contiguous:
+        elif (trans.shape!=(h,w) or trans.dtype!=np.float32 or not trans.flags.c_contiguous
+              or not trans.flags.writeable):
             raise ValueError("Bad transmission buffer")
         LIB.frame(self.ptr,w,h,az,el,fov,samples,int(disks),int(terrain),rgb.ctypes.data,trans.ctypes.data)
         if self.info['sun']['alt_deg'] < -2:
@@ -138,7 +143,7 @@ class Sky:
             mask = ((rr<=1)&(q[:,:,1]>0)).astype('f')
             if name=='moon':
                 normal = p-d*np.sqrt(np.maximum(0,1-rr))[:,:,None]
-                mask *= (normal@self.info['sun']['toward'])>0
+                mask *= (normal @ self.info['sun']['toward'])>0
             flux = np.array(b['beam_rgb'])*b['beam_normal_lux']
             flux /= max(1.e-11,(flux@Y)/(b['beam_normal_lux']+1.e-12))
             flux /= max(b['transmittance_cloud'],1.e-10)*math.pi*radius**2

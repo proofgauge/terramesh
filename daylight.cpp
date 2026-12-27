@@ -101,3 +101,4 @@ void frame(const Sky* s,int w,int h,float heading,float elevation,float fov,int 
     }
 }
 }
+#include "room.hpp"

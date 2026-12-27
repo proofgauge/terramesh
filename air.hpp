@@ -104,6 +104,10 @@ struct Source {
                 float blue=ramp(1,-6,angle)*ramp(.05f,.53f,y);
                 single=single*mix(white,V{.28f,.93f,1.10f},blue);
                 V other=(ambient*(1.02f-.37f*y)+halo*1.5f)*(high*(1+.5f*air.dust)/pi);
+                // A dense dust column redistributes light into a broad,
+                // nearly neutral source. This term vanishes in clean air.
+                float dustHalo=ramp(.38f,.96f,air.dust);
+                other=other+V{1.04f,1.f,.927f}*(dustHalo*high*(1.65f-.58f*y));
                 sky[i*(NA+1)+j]=single+other;
             }
         }

@@ -15,8 +15,10 @@ inline bool landscape(const Sky& s, V v,V& pixel){
         ridge+=.006f*max(0.f,grain-.38f)*ramp(1,5,i);
         if(v.y>ridge)continue;
         float path=ridge-v.y;
-        float tone=.55f+.19f*f.fb(x*32+v.y*85+10*i,z*39+v.y*129,6,.64f);
-        float cover=sat(f.fb(x*9+v.y*21+i*3,z*10-v.y*12,6)+.53f*f.fb(x*97+v.y*188+i,z*109+v.y*378,4,.6f)+.23f);
+        V slope{x*41.f+10*i,v.y*133.f,z*41.f};
+        float detail=f.n(slope)+.71f*f.n(slope*2.2f)+.54f*f.n(slope*4.6f)+.38f*f.n(slope*9.7f);
+        float tone=.52f+.13f*detail;
+        float cover=sat(f.n(slope*.34f)+.47f*detail+.18f);
         float key=sat(-d.dot(s.light)*.4f+.33f);
         V diffuse=s.ambient*.23f;
         V sun=s.sun.beam*(s.attenuation*.135f*key*max(0.f,s.sun.dir.y));

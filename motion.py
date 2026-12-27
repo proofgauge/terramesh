@@ -26,7 +26,7 @@ def shot(kind,i,n,w,h):
     with Sky(BASE+hr/24,31.8,35.2,'cirrus' if dim else 'cumulus',
              .54 if dim else .475,.19,5,sec,16 if dim else 27,att) as s:
         view = (179,49,97) if dim else (226,31,82)
-        gain = .000133*att**(-.30) if dim else s.gain
+        gain = .000133*att**(-.30)*(1+.086*(2*i/(n-1)-1)**2) if dim else s.gain
         im = s.photo(w,h,view,samples=22,gain=gain)
         return im,dict(frame=i,seconds=sec,mean_hour=hr,attenuation=att,
                        sun_lux=s.info['sun']['beam_normal_lux'],gain=float(gain))

@@ -1,0 +1,26 @@
+{
+  "clouds": {
+    "frames": 96,
+    "fps": 24,
+    "seconds": 4.0,
+    "peak_delta": 0.2635821759259259,
+    "peak_share_gt_32": 0.0,
+    "peak_return_gt_16": 0.0,
+    "mean_luma_start": 182.182606095679,
+    "mean_luma_min": 182.16772955246913,
+    "mean_luma_end": 182.18023533950617,
+    "jumps": []
+  },
+  "midday": {
+    "frames": 192,
+    "fps": 24,
+    "seconds": 8.0,
+    "peak_delta": 2.667758434070645,
+    "peak_share_gt_32": 4.5546124828532236e-05,
+    "peak_return_gt_16": 5.358367626886145e-06,
+    "mean_luma_start": 168.05732783564815,
+    "mean_luma_min": 37.64036110039437,
+    "mean_luma_end": 171.52423991555213,
+    "jumps": []
+  }
+}
