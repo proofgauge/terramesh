@@ -39,6 +39,11 @@ struct Wind {
         if(a.name=="palm")compliance=.011f;
         if(a.name=="dry_grass"||a.name=="spring_grass"||a.name=="reed"||a.name=="wheat")compliance=.122f;
     }
+    float lean(V base,float time) const {
+        if(compliance<.1f)return 0;
+        float a=tau*time/4,ph=phase-.91f*dot(base,dir);
+        return gain*(.143f*sinf(a+ph)+.046f*sinf(3*a+2*ph+.7f));
+    }
     Wave root(V pos,float flutter=0) const {
         Wave w;
         float f=sat(pos.z/height), amp=height*gain*compliance*f*f;

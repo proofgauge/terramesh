@@ -143,6 +143,20 @@ struct Mesh {
         int tip=put(p+delta,unit(cross(delta-arch*4,side)),col*1.16f,flex);
         tri(last,tip,last+1,mat);
         if(steps>1)tri(last+1,tip,last+2,mat);
+        if(mat==OLIVE && steps>=5){
+            int previous=0;
+            for(int j=0;j<=steps;j++){
+                float t=float(j)/(steps+1);
+                Vertex a=v[j==0?base:base+2+(j-1)*3];
+                V mid=a.p+a.n*.00009f;
+                V margin=side*(.00025f*(1-.81f*t));
+                V tint=mix(a.c,rgb(0xd9d479),.32f-.22f*t);
+                int k=put(mid-margin,a.n,tint,a.flex);
+                put(mid+margin,a.n,tint,a.flex);
+                if(j)quad(previous,k,k+1,previous+1,mat);
+                previous=k;
+            }
+        }
     }
 };
 struct Instance {int mesh; V base; float yaw,scale;};

@@ -119,7 +119,7 @@ class GLB:
             for back in ([False,True] if kind==2 else [False]):
                 idx=(inds[:,::-1] if back else inds).astype('<u2' if len(v)<65535 else '<u4')
                 n=self.accessor(-v[:,3:6],target=34962) if back else norm
-                col=color(v[:,6:9]*[1.47,1.25,1.54]+[.14,.16,.16]) if back else tint
+                col=color(v[:,6:9]*[1.47,1.25,1.54]+[.155,.18,.192]) if back else tint
                 prim=dict(attributes=dict(POSITION=pos,NORMAL=n,COLOR_0=col),
                           indices=self.accessor(idx.ravel(),'SCALAR',target=34963),
                           material=self.material(9 if back else int(kind)))
@@ -130,7 +130,9 @@ class GLB:
         return len(self.doc['meshes'])-1
 
     def assemble(self, meshes, placements, wind):
-        indices=[self.mesh(v,f,wind>0) for v,f in meshes]
+        used={part for part,*_ in placements}
+        indices=[self.mesh(v,f,wind>0) if j in used else None for j,(v,f) in enumerate(meshes)]
+        meta=self.doc["nodes"][0]["extras"]
         if wind>0:
             t=np.arange(97,dtype='f')/24
             phases=t[:,None]*np.array([1,3,9])*np.pi/2
@@ -156,6 +158,17 @@ class GLB:
                 if part and np.any(w):
                     tr=(weights@w+p).astype('<f4')
                     channel(i,'translation',sampler(self.accessor(tr)))
+                if part and meta['species'] in ('wheat','dry_grass','spring_grass','reed'):
+                    angle=math.radians(meta.get('direction',0))
+                    axis=np.array([math.cos(angle),math.sin(angle)])
+                    ph=-.91*np.dot(p[:2]+meta.get('origin',[0,0]),axis)
+                    tilt=wind/3*(.143*np.sin(phases[:,0]+ph)+.046*np.sin(phases[:,1]+2*ph+.7))
+                    st,ct=np.sin(tilt/2),np.cos(tilt/2)
+                    # Axis perpendicular to wind, followed by the rest azimuth.
+                    q=np.column_stack((st*math.sin(yaw/2-angle),st*math.cos(yaw/2-angle),
+                                       ct*math.sin(yaw/2),ct*math.cos(yaw/2))).astype('f')
+                    q[-1]=q[0]
+                    channel(i,'rotation',sampler(self.accessor(q,'VEC4')))
             self.doc['nodes'].append(node)
             self.doc['nodes'][0]['children'].append(i)
 

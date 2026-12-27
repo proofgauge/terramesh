@@ -1,0 +1,44 @@
+"""Decode all frames and test both sides of each one-frame transition, including the seam."""
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+import numpy as np
+
+
+def check(path):
+    info=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0',
+                                             '-of','json','-show_streams',path]))['streams'][0]
+    w,h=info['width'],info['height']
+    assert info['r_frame_rate']=='24/1' and float(info['duration'])==4.0
+    raw=subprocess.check_output(['ffmpeg','-v','error','-i',path,'-f','rawvideo','-pix_fmt','gray','-'])
+    frames=np.frombuffer(raw,np.uint8).reshape(-1,h,w)
+    assert len(frames)==96
+    # A transient has strong changes on BOTH sides but similar outer frames.
+    # Detect a global isolated cut or a flash in any 24x24 block. Also test freezes.
+    diffs=[]
+    for f in range(96):
+        a=frames[f].astype('f')
+        diffs.append(np.mean(np.abs(a-frames[f-1])))
+    blocks=frames[:,:h//24*24,:w//24*24].reshape(96,h//24,24,w//24,24).mean(axis=(2,4))
+    flashes=0
+    jumps=0
+    for f in range(96):
+        after=(f+1)%96
+        outer=np.mean(np.abs(frames[after].astype('f')-frames[f-1]))
+        inner=min(diffs[f],diffs[after])
+        jumps+=int(inner>1.9*np.median(diffs) and inner>1.5*outer)
+        lo,hi=blocks[f]-blocks[f-1],blocks[f]-blocks[after]
+        flashes+=int(np.any((lo*hi>0)&(np.minimum(abs(lo),abs(hi))>52)))
+    print(f'{path.name}  {w}x{h}  96 frames  24 fps  4.000s  '
+          f'MAD [{min(diffs):.3f}, {max(diffs):.3f}]  jumps {jumps}  flashes {flashes}',flush=True)
+    assert min(diffs)>0 and not jumps and not flashes
+
+
+if __name__=='__main__':
+    paths=[Path(p) for p in sys.argv[1:]] or sorted(Path('out/pack/wind').glob('*.mp4'))
+    if len(sys.argv)==1:
+        assert len(paths)==3
+    for path in paths:
+        check(path)

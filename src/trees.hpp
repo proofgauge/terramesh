@@ -13,7 +13,7 @@ struct Tree {
         wood=rgb(id=="fig"?0x9d957e:id=="olive"?0x76634e:id=="acacia"?0x53402e:id=="tamarisk"?0x784233:0x65513a);
     }
     void templates(){
-        nBrush=id=="poplar"?6:id=="fig"?9:id=="acacia"?6:id=="olive"?14:10;
+        nBrush=id=="poplar"?6:id=="fig"?8:id=="acacia"?4:id=="olive"?14:id=="grape"?8:6;
         for(int i=0;i<nBrush;i++){
             Mesh& b=model.part.emplace_back();
             RNG g{hash32(model.seed+i+123456)};
@@ -44,6 +44,7 @@ struct Tree {
         if(lod==2){
             ns=max(3,ns/3);
             vector<V> l={p,a[n/2],q};
+            if(n>4)l.insert(l.begin()+2,a[(2*a.size()-1)/3]);
             m.tube(l,r0,r1,wood*g(.81,1.18),ns,.07f);
             return a;
         }
@@ -55,11 +56,19 @@ struct Tree {
         int num=9+r.pick(4);
         for(int i=0;i<num;i++){
             V dir=ray(tau*i/num+r(-.22,.22));
-            V p=dir*rad*.59f+Z*rad*r(.4,1.45);
-            V q=dir*radius*r(.8,1.25)-Z*.049f;
-            V v=dir*rad+Z*rad*.18f;
-            arm(p,v,rad*r(.24,.45),rad*.27f,.12f);
-            arm(v,q,rad*.28f,.016f,.055f,.012f);
+            V side=cross(Z,dir);
+            float top=r(.62f,1.35f), reach=radius*r(.55f,.95f),swerve=r(-.24,.24);
+            float base=rad*r(.21f,.33f);
+            float ph=r.angle();
+            vector<V> path;
+            int count=lod==2?6:18;
+            for(int j=0;j<=count;j++){
+                float t=float(j)/count;
+                V q=dir*mix(.43f*rad,reach,t)+side*(reach*swerve*t*sinf(5*t+ph));
+                float z=rad*(top*powf(1-t,4.6f)+.074f-.34f*t);
+                path.push_back(q+Z*z);
+            }
+            m.tube(path,base,.006f,wood*r(.76,1.15),lod==2?5:16,.19f,ph,BARK,.5f,1.22f);
         }
     }
     V bole(float h,float rad,float old){
@@ -68,10 +77,11 @@ struct Tree {
         int cols=lod==2?32:lod==1?72:152;
         V lean=r.disk(h*.14),sway=r.disk(rad*.46);
         float spin=r(-1.7,-.96)*(olive?(.65f+old):.42f);
-        auto backbone=[&](float t){return Z*(t*h)+lean*t+sway*sinf(t*5.8f);};
+        sway=sway*(olive?.59f:.44f);
+        auto backbone=[&](float t){return Z*(t*h)+lean*t+sway*(sinf(t*5.8f)*smooth(t*3.7f));};
         vector<V> path;
         for(int i=0;i<=rings;i++)path.push_back(backbone(mix(-.052f,1.f,float(i)/rings)));
-        m.tube(path,rad*1.34f,rad*.63f,wood,cols,olive?.39f+old*.19f:.14f,r.angle(),BARK,spin,.42);
+        m.tube(path,rad*1.25f,rad*.63f,wood,cols,olive?.39f+old*.19f:.14f,r.angle(),BARK,spin,.42);
         if(olive){
             int ropes=int(3+9*old);
             for(int j=0;j<ropes;j++){
@@ -82,7 +92,7 @@ struct Tree {
                 for(int k=0;k<=rings;k++){
                     float t=float(k)/rings;
                     float d=.65f+.44f*powf(1-t,6)+off+.15f*sinf(ph+t*7);
-                    l.push_back(backbone(t)+ray(a+tw*t+.22f*sinf(ph+t*4.2f))*(d*rad));
+                    l.push_back(backbone(t)+ray(a+tw*t+.22f*sinf(ph+t*4.2f))*(d*rad)-Z*(rad*.33f*powf(1-t,8)));
                 }
                 m.tube(l,size*1.22f,size*.4f,wood*r(.73,1.26),cols/4,.36,r.angle(),BARK,tw);
             }
