@@ -1,0 +1,8 @@
+.build/
+__pycache__/
+*.pyc
+out/
+.venv/
+node_modules/
+
+*.log
