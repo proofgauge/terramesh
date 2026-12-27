@@ -49,7 +49,7 @@ def analyse(scene, kind, stream):
         invalid = counts[0] > 3 or counts[1] > 3 or counts[2] > 0 or counts[3] > 1 or bound > AREA
         windows.append([start, start + FPS - 1, *counts, bound, int(invalid)])
     with (QA / f"{name}-windows.csv").open("w") as f:
-        wr = csv.writer(f)
+        wr = csv.writer(f, lineterminator="\n")
         wr.writerow(
             "from,to,general,red,rapid_frames,bolt_starts,saturated_upper_px,fail".split(",")
         )

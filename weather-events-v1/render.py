@@ -37,7 +37,7 @@ def make(scene):
                 print(scene, i + 1, flush=True)
     totals = [sum(row[k] for row in result) for k in (1, 2)]
     with (OUT / f"{scene}.csv").open("w") as f:
-        writer = csv.writer(f)
+        writer = csv.writer(f, lineterminator="\n")
         writer.writerow(["frame", "events_s", "day_s"])
         writer.writerows(result)
     print("render seconds", scene, totals, totals[0] / totals[1], flush=True)
