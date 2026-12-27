@@ -1,0 +1,44 @@
+{
+  "name": "thaw",
+  "kind": "sky",
+  "ja": "雪と霧と稲妻と虹",
+  "words": [
+    "雪",
+    "霧",
+    "雷",
+    "稲妻",
+    "虹",
+    "snow",
+    "fog",
+    "lightning",
+    "rainbow"
+  ],
+  "module": "weather.py",
+  "call": "frame(scene=6, seconds=4.12, width=960, height=540)",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "views": [
+    {
+      "eye": [
+        0.0,
+        -11.0,
+        2.2300000190734863
+      ],
+      "look": [
+        0.0,
+        10.0,
+        5.909999847412109
+      ],
+      "lens": 25.0,
+      "hour": "day",
+      "says": "雪の湖の右上で稲妻が枝分かれする"
+    }
+  ],
+  "never": [
+    "実測映像としての利用",
+    "点滅や露出の追加後に検査せずに上映すること"
+  ],
+  "from": "手続き生成。terramesh の空・水・火のコードを組み込み。利用条件は SOURCES.md を参照"
+}
