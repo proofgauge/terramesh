@@ -1,0 +1,55 @@
+{
+  "name": "spring_grass",
+  "kind": "prop",
+  "ja": "春の草花",
+  "words": [
+    "草地",
+    "春",
+    "草花",
+    "spring",
+    "grass",
+    "meadow"
+  ],
+  "module": "plant.py",
+  "call": "generate('spring_grass', age=300, height=0.42, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.494716,
+    0.536492,
+    0.420766
+  ],
+  "views": [
+    {
+      "eye": [
+        0.2609677223759924,
+        -1.7267168151061476,
+        0.34187035647828456
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.20537999999999998
+      ],
+      "lens": 67.0275,
+      "hour": "day",
+      "says": "春の草花の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

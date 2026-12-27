@@ -1,0 +1,52 @@
+{
+  "name": "tamarisk",
+  "kind": "prop",
+  "ja": "ぎょりゅう",
+  "words": [
+    "ギョリュウ",
+    "柳",
+    "tamarisk"
+  ],
+  "module": "plant.py",
+  "call": "generate('tamarisk', age=300, height=3.7, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    4.595781,
+    4.943922,
+    3.742365
+  ],
+  "views": [
+    {
+      "eye": [
+        2.2990013637885043,
+        -15.211552894982729,
+        3.0117150451658405
+      ],
+      "look": [
+        0.0,
+        0.0,
+        1.8093000000000001
+      ],
+      "lens": 67.02749999999999,
+      "hour": "day",
+      "says": "ぎょりゅうの全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

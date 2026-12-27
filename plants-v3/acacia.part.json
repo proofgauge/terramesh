@@ -1,0 +1,52 @@
+{
+  "name": "acacia",
+  "kind": "prop",
+  "ja": "アカシア",
+  "words": [
+    "アカシア",
+    "荒れ野",
+    "acacia"
+  ],
+  "module": "plant.py",
+  "call": "generate('acacia', age=300, height=5.7, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    9.511539,
+    11.155039,
+    5.831073
+  ],
+  "views": [
+    {
+      "eye": [
+        3.562022267981837,
+        -23.568446281050868,
+        4.650295487388116
+      ],
+      "look": [
+        0.0,
+        0.0,
+        2.7873
+      ],
+      "lens": 67.0275,
+      "hour": "day",
+      "says": "アカシアの全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

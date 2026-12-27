@@ -1,0 +1,56 @@
+{
+  "name": "reed",
+  "kind": "prop",
+  "ja": "葦",
+  "words": [
+    "よし",
+    "アシ",
+    "葦原",
+    "水辺",
+    "reed",
+    "reeds",
+    "riverbank"
+  ],
+  "module": "plant.py",
+  "call": "generate('reed', age=300, height=2.3, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.238272,
+    1.255407,
+    2.343911
+  ],
+  "views": [
+    {
+      "eye": [
+        1.4291089558685295,
+        -9.455830177962236,
+        1.8721471902382247
+      ],
+      "look": [
+        0.0,
+        0.0,
+        1.1246999999999998
+      ],
+      "lens": 67.02749999999999,
+      "hour": "day",
+      "says": "葦の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

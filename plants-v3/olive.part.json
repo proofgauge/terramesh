@@ -1,0 +1,54 @@
+{
+  "name": "olive",
+  "kind": "prop",
+  "ja": "オリーブ",
+  "words": [
+    "オリーブの木",
+    "オリーブ園",
+    "かんらん",
+    "olive",
+    "grove"
+  ],
+  "module": "plant.py",
+  "call": "generate('olive', age=300, height=5, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    7.714829,
+    7.469006,
+    5.364394
+  ],
+  "views": [
+    {
+      "eye": [
+        3.106758599714195,
+        -20.556152560787467,
+        4.069885196170054
+      ],
+      "look": [
+        0.0,
+        0.0,
+        2.445
+      ],
+      "lens": 67.0275,
+      "hour": "day",
+      "says": "オリーブの全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

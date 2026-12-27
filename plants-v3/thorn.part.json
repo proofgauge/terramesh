@@ -1,0 +1,54 @@
+{
+  "name": "thorn",
+  "kind": "prop",
+  "ja": "いばら",
+  "words": [
+    "茨",
+    "とげ",
+    "いばら",
+    "thorn",
+    "bramble"
+  ],
+  "module": "plant.py",
+  "call": "generate('thorn', age=300, height=1.2, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    2.334704,
+    2.834537,
+    1.213723
+  ],
+  "views": [
+    {
+      "eye": [
+        0.8295380831821021,
+        -5.488714634746065,
+        1.0206618878035392
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.5868
+      ],
+      "lens": 67.02749999999999,
+      "hour": "day",
+      "says": "いばらの全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

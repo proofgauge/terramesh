@@ -1,0 +1,55 @@
+{
+  "name": "fig",
+  "kind": "prop",
+  "ja": "いちじく",
+  "words": [
+    "いちじく",
+    "無花果",
+    "イチジク",
+    "fig",
+    "fruit",
+    "tree"
+  ],
+  "module": "plant.py",
+  "call": "generate('fig', age=300, height=4.6, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    7.006879,
+    6.158782,
+    4.69462
+  ],
+  "views": [
+    {
+      "eye": [
+        2.858217911737059,
+        -18.91166035592447,
+        3.7442943804764495
+      ],
+      "look": [
+        0.0,
+        0.0,
+        2.2493999999999996
+      ],
+      "lens": 67.02749999999999,
+      "hour": "day",
+      "says": "いちじくの全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

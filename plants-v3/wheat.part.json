@@ -1,0 +1,55 @@
+{
+  "name": "wheat",
+  "kind": "prop",
+  "ja": "麦",
+  "words": [
+    "小麦",
+    "麦畑",
+    "麦の穂",
+    "wheat",
+    "field",
+    "ear"
+  ],
+  "module": "plant.py",
+  "call": "generate('wheat', age=300, height=0.96, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.594354,
+    0.607479,
+    0.96006
+  ],
+  "views": [
+    {
+      "eye": [
+        0.5964976511451255,
+        -3.946781291671195,
+        0.7814179576646505
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.46943999999999997
+      ],
+      "lens": 67.02750000000002,
+      "hour": "day",
+      "says": "麦の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

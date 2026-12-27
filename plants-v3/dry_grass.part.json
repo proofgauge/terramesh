@@ -1,0 +1,55 @@
+{
+  "name": "dry_grass",
+  "kind": "prop",
+  "ja": "枯れ草",
+  "words": [
+    "枯草",
+    "枯れ草",
+    "乾草",
+    "dry",
+    "grass",
+    "straw"
+  ],
+  "module": "plant.py",
+  "call": "generate('dry_grass', age=300, height=0.4, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.871924,
+    0.855031,
+    0.400138
+  ],
+  "views": [
+    {
+      "eye": [
+        0.3184404828257126,
+        -2.106990593700572,
+        0.3621495434541794
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.1956
+      ],
+      "lens": 67.0275,
+      "hour": "day",
+      "says": "枯れ草の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

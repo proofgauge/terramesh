@@ -1,0 +1,54 @@
+{
+  "name": "cypress",
+  "kind": "prop",
+  "ja": "糸杉",
+  "words": [
+    "イトスギ",
+    "糸杉",
+    "並木",
+    "cypress",
+    "tree"
+  ],
+  "module": "plant.py",
+  "call": "generate('cypress', age=300, height=12, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    2.359583,
+    2.368846,
+    12.04138
+  ],
+  "views": [
+    {
+      "eye": [
+        7.456220639314069,
+        -49.33476614588994,
+        9.767724470808131
+      ],
+      "look": [
+        0.0,
+        0.0,
+        5.868
+      ],
+      "lens": 67.02749999999999,
+      "hour": "day",
+      "says": "糸杉の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

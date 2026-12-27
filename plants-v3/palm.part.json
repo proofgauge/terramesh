@@ -1,0 +1,53 @@
+{
+  "name": "palm",
+  "kind": "prop",
+  "ja": "なつめやし",
+  "words": [
+    "ナツメヤシ",
+    "やし",
+    "date",
+    "palm"
+  ],
+  "module": "plant.py",
+  "call": "generate('palm', age=300, height=11.5, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    6.841341,
+    7.952181,
+    11.662844
+  ],
+  "views": [
+    {
+      "eye": [
+        7.145544779342649,
+        -47.279150889811184,
+        9.360735951191124
+      ],
+      "look": [
+        0.0,
+        0.0,
+        5.6235
+      ],
+      "lens": 67.0275,
+      "hour": "day",
+      "says": "なつめやしの全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}

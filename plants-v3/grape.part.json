@@ -1,0 +1,56 @@
+{
+  "name": "grape",
+  "kind": "prop",
+  "ja": "ぶどう",
+  "words": [
+    "ブドウ",
+    "ぶどう園",
+    "つる",
+    "葡萄",
+    "grape",
+    "vine",
+    "vineyard"
+  ],
+  "module": "plant.py",
+  "call": "generate('grape', age=300, height=1.6, season='spring', seed=7, lod='near', wind=3, origin=(0,0), direction=0)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    2.517589,
+    2.37766,
+    1.647323
+  ],
+  "views": [
+    {
+      "eye": [
+        0.9941627519085424,
+        -6.57796881945199,
+        1.3023632627744175
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.7824
+      ],
+      "lens": 67.0275,
+      "hour": "day",
+      "says": "ぶどうの全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6029169680359793,
+      -0.34332771790937705,
+      0.720150822931864
+    ]
+  },
+  "never": [
+    "歩ける地形や座席として使わない",
+    "個別の樹木の実測資料にしない"
+  ],
+  "from": "Procedural. Repository terms inherited from delivery-plants-v2. See SOURCES.md."
+}
