@@ -73,14 +73,18 @@ struct Frame {
                 cloudy);
     V reflect = d - n * (2 * dot(d, n));
     float glint = sat(dot(reflect, sun.source));
+    // A bank of low cloud hides the direct source. Keep the long
+    // broad reflection, attenuate the tiny mirror facets in the gale.
+    float beam = .225f + .183f * tangent;
     V sheen = mix(sun.cyan, sun.skyfill * .65f, sat(reflect.z));
-    sheen += sun.gold * (.142f * powf(glint, 36) + .579f * powf(glint, 172) +
-                         1.249f * powf(glint, 698));
+    sheen += sun.gold *
+             (.134f * powf(glint, 28) +
+              beam * (.52f * powf(glint, 148) + 1.014f * powf(glint, 594)));
     float dark = 1 - .637f * tangent;
     V c = mix(clear, sheen * (.42f + .384f * sat(reflect.z * 3)),
               (.113f + .51f * edge) * dark);
-    c +=
-        sun.gold * ((.12f * powf(glint, 61) + .551f * powf(glint, 439)) * dark);
+    c += sun.gold *
+         ((.069f * powf(glint, 61) + beam * .37f * powf(glint, 422)) * dark);
     float strands = fb(.728f * x + tumble * .489f, 3.36f * y1 + 2.85f * field);
     float lacy = fb(1.29f * x + 4.48f * bend + .51f * tumble,
                     4.93f * y1 + 3.47f * field);
@@ -95,7 +99,9 @@ struct Frame {
                              .478f * down + .306f * field + .233f * fine +
                                  .192f * grain + .175f * lace);
     foam += tangent * .104f * ramp(.413f, .674f, field) * strands;
-    foam = sat(foam);
+    // Wind shreds the thin foam in the centre faster than at the lip.
+    float shallow = (1 - ramp(1.4f, 3.f, z)) * (1 - tangent);
+    foam = sat(foam) * (.92f - .25f * shallow);
     V froth = mix(V{.209, .299, .36}, V{.59, .65, .64}, sun.dawn);
     c = mix(c,
             froth *
@@ -214,6 +220,12 @@ struct Frame {
       float u = (k % width + .5f) / width - .5f,
             v = (k / width + .5f) / height - .5f;
       V c = values[k] * (.952f - .619f * u * u - .498f * v * v);
+      // The high camera sees both illuminated lips head-on. Give this
+      // exposure a fixed highlight shoulder. No spatial or temporal filter.
+      if (shot == 4) {
+        float L = dot(c, V{.2126f, .7152f, .0722f});
+        c = c * (.93f / (1.f + 2.17f * L)) + V{.004f, .006f, .008f};
+      }
       out[k * 3] = display(c.x);
       out[k * 3 + 1] = display(c.y);
       out[k * 3 + 2] = display(c.z);

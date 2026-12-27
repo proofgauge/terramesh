@@ -11,3 +11,10 @@ build/analyse: src/analyse.cpp
 test: all
 	python3 -m unittest -v
 .PHONY: all test
+build/measure: src/measure.cpp src/*.hpp
+	mkdir -p build
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
+measure: build/measure
+	mkdir -p checks
+	build/measure > checks/contact.csv
+.PHONY: measure

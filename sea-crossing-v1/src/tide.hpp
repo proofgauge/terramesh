@@ -33,11 +33,11 @@ struct Tide {
         outer(Request{Sea, 0, key, 0, 0, 30.f, .6f, .7f, 7.f, 1, 0}) {}
   float open(float y) const {
     return ramp(6.04f, 14.82f,
-                t + .052f * y + .76f * noise(.071f * y, seed + 17));
+                t + min(3.1f, .052f * y) + .76f * noise(.071f * y, seed + 17));
   }
   float closing(float y) const {
     return ramp(25.11f, 30.821f,
-                t + min(2.91f, .048f * y) + .54f * noise(y * .091f, seed + 5));
+                t + min(1.25f, .048f * y) + .54f * noise(y * .091f, seed + 5));
   }
   float margin(float x, float y) const {
     float a = x - axisY(y, w);
@@ -104,8 +104,11 @@ struct Tide {
     body += wall * under * (.265f + .81f * (chop - .5f)) * (1 - rush);
     body += rise * (1 - b) * edge * (.176f + sea.z + .486f * (fold - .5f));
     float crash = bell((front - .884f) / 2.56f);
-    float meet = bell((t + .047f * y - 29.069f) * 1.28f) *
-                 bell((x - axisY(y, w)) * .163f);
+    // The far shore leads the return by at most 2.1 seconds. Ease in
+    // this bound before any returning surge reaches the visible corridor.
+    float lead = mix(.047f * y, min(2.1f, .047f * y), ramp(16, 20, t));
+    float meet =
+        bell((t + lead - 29.069f) * 1.28f) * bell((x - axisY(y, w)) * .163f);
     body += h * (crash * rush * (.067f + .135f * fold) +
                  .17f * meet * (1 + .91f * (comb - .5f)));
     float froth =

@@ -2,17 +2,17 @@
 
 import csv
 import json
+import resource
 import subprocess as sp
 import sys
 from hashlib import sha256
-
-import numpy as np
-
-import resource
 from tempfile import TemporaryFile
 from time import perf_counter
+
+import numpy as np
 from PIL import Image
-from crossing import image, FPS, ROOT, N
+
+from crossing import FPS, ROOT, N, image
 
 OUT = ROOT / "build"
 VIDEO = OUT / "show"
@@ -53,21 +53,21 @@ def analyse(scene, kind, stream):
         windows.append([start, start + FPS - 1, *counts, bound, int(invalid)])
     with (QA / f"{name}-windows.csv").open("w") as f:
         wr = csv.writer(f, lineterminator="\n")
-        wr.writerow("from,to,general,red,rapid_frames,saturated_upper_px,fail".split(","))
+        wr.writerow(["from", "to", "general", "red", "rapid_frames", "saturated_upper_px", "fail"])
         wr.writerows(windows)
     worst = np.asarray(windows).max(axis=0)
-    return dict(
-        peak_general=int(worst[2]),
-        peak_red=int(worst[3]),
-        peak_rapid=int(worst[4]),
-        peak_saturated=int(worst[5]),
-        failed_windows=sum(row[-1] for row in windows),
-        peak_reversal_px=int(max(arr["max_reversal_px"])),
-        peak_fast_px=int(max(arr["max_fast_px"])),
-        frame_jumps=np.flatnonzero(bad).tolist(),
-        max_rgb_delta=round(float(max(signal)), 5),
-        max_light_delta=round(float(max(abs(np.diff(y)))), 5),
-    )
+    return {
+        "peak_general": int(worst[2]),
+        "peak_red": int(worst[3]),
+        "peak_rapid": int(worst[4]),
+        "peak_saturated": int(worst[5]),
+        "failed_windows": sum(row[-1] for row in windows),
+        "peak_reversal_px": int(max(arr["max_reversal_px"])),
+        "peak_fast_px": int(max(arr["max_fast_px"])),
+        "frame_jumps": np.flatnonzero(bad).tolist(),
+        "max_rgb_delta": round(float(max(signal)), 5),
+        "max_light_delta": round(float(max(abs(np.diff(y)))), 5),
+    }
 
 
 def validate(scene, raw, timing):
@@ -146,18 +146,18 @@ def validate(scene, raw, timing):
     assert (timing[:, 1:3] > 0).all()
     assert timing[:, 4].max() <= 0.01
     assert (timing[:, 3] > 0).all() if scene == 3 else (timing[:, 3] == 0).all()
-    result = dict(
-        scene=scene,
-        frames=len(times),
-        raw=source,
-        movie=decoded,
-        sha256=sha256(dst.read_bytes()).hexdigest(),
-        mean_seconds=round(float(timing[:, 1].mean()), 5),
-        max_seconds=round(float(timing[:, 1].max()), 5),
-        peak_RSS_MiB=round(float(timing[:, 2].max()) / 1024, 2),
-        stance_error_m=float(timing[:, 4].max()),
-        figures=int(timing[:, 3].max()),
-    )
+    result = {
+        "scene": scene,
+        "frames": len(times),
+        "raw": source,
+        "movie": decoded,
+        "sha256": sha256(dst.read_bytes()).hexdigest(),
+        "mean_seconds": round(float(timing[:, 1].mean()), 5),
+        "max_seconds": round(float(timing[:, 1].max()), 5),
+        "peak_RSS_MiB": round(float(timing[:, 2].max()) / 1024, 2),
+        "stance_error_m": float(timing[:, 4].max()),
+        "figures": int(timing[:, 3].max()),
+    }
     print(json.dumps(result), flush=True)
     (QA / f"{scene}.json").write_text(json.dumps(result, indent=2) + "\n")
     for q in (source, decoded):

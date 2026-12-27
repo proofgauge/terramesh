@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>映像見本　01–04</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0b1217;color:#ede9dd;font:16px/1.75 system-ui,sans-serif;margin:0 auto;padding:clamp(12px,4vw,64px) 16px;max-width:1030px}
+header,nav{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;letter-spacing:.12em;font-variant-numeric:tabular-nums}
+h1{font:normal 1.35em serif}
+p,small{color:#b2c6ca}
+a{color:#e4c797}
+video,img{width:100%;height:auto;display:block;background:#03080a}
+video{aspect-ratio:16/9}
+button,textarea{font:inherit;color:inherit;background:#131f26;border:1px solid #41525b;border-radius:4px}
+button{padding:5px 16px;cursor:pointer}
+button[aria-pressed=true]{color:#181f23;background:#dfc28e}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #adedef;outline-offset:3px}
+nav{margin:1em 0}
+textarea{width:100%;height:6em;padding:.7em}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(410px,100%),1fr));gap:12px}
+details{margin-top:1.8em;border-top:1px solid #334852;padding-top:1.4em}
+summary{cursor:pointer}
+figure{margin:0} figcaption{font-size:.93em;margin:.5em 0 1.3em}
+</style>
+<header><h1>映像見本</h1><small>04 × 8 s　／　24 fps　／　無音</small></header>
+<video id="view" controls playsinline preload="metadata" src="1.mp4" aria-label="映像 01"></video>
+<nav aria-label="動画を選ぶ">
+<button aria-pressed="true">01</button><button>02</button><button>03</button><button>04</button>
+<a href="1.mp4" id="direct">動画を単独で開く</a>
+</nav>
+<label for="notes">何がどのくらいの大きさに見え、どんな印象が残りましたか。</label>
+<textarea id="notes" autocomplete="off"></textarea>
+<small>メモはこの画面だけに表示します。送信せず、ファイルにも残しません。</small>
+<details>
+<summary>見た後で静止画と解説を開く</summary>
+<p>東からの風で浅瀬が現れ、夜明け前に水が戻ります。人影のうち、いちばん手前の一人は身長 1.70 m を基準にしました。各画像を選ぶと原寸のファイルを開けます。</p>
+<section>
+<a href="01.jpg"><figure><img src="01.jpg" alt="暗い水平線"><figcaption>01　低い雲と沖の光</figcaption></figure></a>
+<a href="02.jpg"><figure><img src="02.jpg" alt="泡立つ水"><figcaption>02　奥から引き始める水</figcaption></figure></a>
+<a href="03.jpg"><figure><img src="03.jpg" alt="左右の水面"><figcaption>03　浅い流れと波頭</figcaption></figure></a>
+<a href="04.jpg"><figure><img src="04.jpg" alt="砂の上の反射"><figcaption>04　砂、石、海草と空を映す溜まり</figcaption></figure></a>
+<a href="05.jpg"><figure><img src="05.jpg" alt="旅人と荷"><figcaption>05　人の列と水の高さ</figcaption></figure></a>
+<a href="06.jpg"><figure><img src="06.jpg" alt="遠ざかる列"><figcaption>06　雲の背後から差す光</figcaption></figure></a>
+<a href="07.jpg"><figure><img src="07.jpg" alt="上から見た水の合流"><figcaption>07　閉じていく道</figcaption></figure></a>
+<a href="08.jpg"><figure><img src="08.jpg" alt="戻った水面"><figcaption>08　戻り波のあと</figcaption></figure></a>
+</section>
+<p>浅瀬の形には風による水位低下の研究を参照しました。地点は未確定です。壁の形と時間の縮め方は映像のための設定です。</p>
+<nav><a href="CHECKS.md">検査</a><a href="SOURCES.md">資料</a><a href="LIMITS.md">残る課題</a></nav>
+</details>
+<script>
+const screenVideo=document.getElementById('view'), link=document.getElementById('direct');
+const controls=[...document.querySelectorAll('button')];
+controls.forEach((button,i)=>button.onclick=()=>{
+ controls.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ screenVideo.pause();
+ link.href=screenVideo.src=(i+1)+'.mp4';
+ screenVideo.setAttribute('aria-label','映像 '+button.textContent);
+ screenVideo.play().catch(()=>{});
+});
+</script>
+</html>
