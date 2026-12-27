@@ -1,0 +1,1650 @@
+{
+  "oil-lamp": {
+    "room": {
+      "cd": {
+        "range_pct": 3.757306274839101,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903919563
+      },
+      "wall_Y": {
+        "range_pct": 0.7922401227157551,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.06071921856113866
+      },
+      "base_Y": {
+        "range_pct": 1.0520890862519612,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08063430921522947
+      },
+      "scene_Y": {
+        "range_pct": 1.0552121729565611,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08087490500232054
+      },
+      "code_Y": {
+        "range_pct": 0.38378735479265613,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.029857230996136627
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.010073999874293804,
+      "frames": 96,
+      "compute_sec": 1.5363,
+      "setup_sec": 6.4232,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "oil-lamp",
+        "height_m": 0.025,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.026569999754428864,
+          0.0,
+          0.03392000123858452
+        ],
+        "source_m": [
+          0.026569999754428864,
+          0.0,
+          0.04467000067234039
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.42100000381469727,
+          0.15000000596046448
+        ],
+        "candela_nominal": 1.2400000095367432,
+        "soft_radius_m": 0.005200000014156103,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.757306274839101,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903919563
+      },
+      "wall_Y": {
+        "range_pct": 3.0929735076489657,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.23704216054951038
+      },
+      "base_Y": {
+        "range_pct": 2.921087950294875,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.22376230797161523
+      },
+      "scene_Y": {
+        "range_pct": 2.9349381865110207,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.22483098446963587
+      },
+      "code_Y": {
+        "range_pct": 1.4049486938803024,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.11042909270640944
+      },
+      "max_return_pixels_pct": 0.0015070408950617284,
+      "max_shift_pct": 0.16026577601830164,
+      "frames": 96,
+      "compute_sec": 2.465,
+      "setup_sec": 0.9147,
+      "movie": true,
+      "width": 768,
+      "source": {
+        "kind": "oil-lamp",
+        "height_m": 0.025,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.026569999754428864,
+          0.0,
+          0.03392000123858452
+        ],
+        "source_m": [
+          0.026569999754428864,
+          0.0,
+          0.04467000067234039
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.42100000381469727,
+          0.15000000596046448
+        ],
+        "candela_nominal": 1.2400000095367432,
+        "soft_radius_m": 0.005200000014156103,
+        "camera": {
+          "eye": [
+            0.07599999755620956,
+            -0.21799999475479126,
+            0.15399999916553497
+          ],
+          "target": [
+            -0.020999997854232788,
+            0.0,
+            0.026000000536441803
+          ],
+          "width_m": 0.19599999487400055
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      },
+      "decoded": {
+        "range_pct": 1.3566068719466446,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.10858924693979566,
+        "return_pixels_pct": 0.0009042245370370369,
+        "frames": 96,
+        "duration": 4.0
+      }
+    }
+  },
+  "stand-lamp": {
+    "room": {
+      "cd": {
+        "range_pct": 3.7573062748391095,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.287959019039204
+      },
+      "wall_Y": {
+        "range_pct": 1.0723098368620827,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08218071695249572
+      },
+      "base_Y": {
+        "range_pct": 1.4414073668879697,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.11050134159793115
+      },
+      "scene_Y": {
+        "range_pct": 1.4464614319530689,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.11089599777725562
+      },
+      "code_Y": {
+        "range_pct": 0.6084429007150964,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.047366576967331195
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.02075110872586568,
+      "frames": 96,
+      "compute_sec": 1.3965,
+      "setup_sec": 1.1524,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "stand-lamp",
+        "height_m": 0.032,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.026569999754428864,
+          0.0,
+          0.6909199953079224
+        ],
+        "source_m": [
+          0.026569999754428864,
+          0.0,
+          0.7046799659729004
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.42100000381469727,
+          0.15000000596046448
+        ],
+        "candela_nominal": 2.496000289916992,
+        "soft_radius_m": 0.01164800114929676,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.7573062748391095,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.287959019039204
+      },
+      "wall_Y": {
+        "range_pct": 0.8769467272143668,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.06721211379236555
+      },
+      "base_Y": {
+        "range_pct": 1.633418937257225,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.12521625124800567
+      },
+      "scene_Y": {
+        "range_pct": 1.6525616654971726,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.1266844050678931
+      },
+      "code_Y": {
+        "range_pct": 0.5245786805781525,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.04048351120204939
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.03676624037325382,
+      "frames": 96,
+      "compute_sec": 2.3184,
+      "setup_sec": 1.3747,
+      "movie": false,
+      "width": 960,
+      "source": {
+        "kind": "stand-lamp",
+        "height_m": 0.032,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.026569999754428864,
+          0.0,
+          0.6909199953079224
+        ],
+        "source_m": [
+          0.026569999754428864,
+          0.0,
+          0.7046799659729004
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.42100000381469727,
+          0.15000000596046448
+        ],
+        "candela_nominal": 2.496000289916992,
+        "soft_radius_m": 0.01164800114929676,
+        "camera": {
+          "eye": [
+            0.32899999618530273,
+            -1.2799999713897705,
+            0.8500000238418579
+          ],
+          "target": [
+            -0.019999999552965164,
+            0.0,
+            0.3630000054836273
+          ],
+          "width_m": 1.4199999570846558
+        },
+        "width": 960,
+        "height": 540,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    }
+  },
+  "candle": {
+    "room": {
+      "cd": {
+        "range_pct": 3.757306274839104,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903919646
+      },
+      "wall_Y": {
+        "range_pct": 0.8293697304826895,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.06356362759074798
+      },
+      "base_Y": {
+        "range_pct": 1.1190328914633763,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08577282534936365
+      },
+      "scene_Y": {
+        "range_pct": 1.1235001661930555,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08612779543741544
+      },
+      "code_Y": {
+        "range_pct": 0.45896185417637625,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.035212388510840506
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.014638828967387477,
+      "frames": 96,
+      "compute_sec": 1.2956,
+      "setup_sec": 0.9846,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "candle",
+        "height_m": 0.031,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0008699999889358878,
+          0.0,
+          0.1552100032567978
+        ],
+        "source_m": [
+          0.0008699999889358878,
+          0.0,
+          0.16854000091552734
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.42100000381469727,
+          0.15000000596046448
+        ],
+        "candela_nominal": 1.3019999265670776,
+        "soft_radius_m": 0.009424000047147274,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.757306274839104,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903919646
+      },
+      "wall_Y": {
+        "range_pct": 1.7039987166365747,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.1305922548067422
+      },
+      "base_Y": {
+        "range_pct": 2.6893886153360342,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.2061525464029757
+      },
+      "scene_Y": {
+        "range_pct": 2.721019900097693,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.20857302415615925
+      },
+      "code_Y": {
+        "range_pct": 1.1584253681830587,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08760999738599108
+      },
+      "max_return_pixels_pct": 0.0023148148148148147,
+      "max_shift_pct": 0.08976158996423085,
+      "frames": 96,
+      "compute_sec": 2.1429,
+      "setup_sec": 1.2359,
+      "movie": false,
+      "width": 960,
+      "source": {
+        "kind": "candle",
+        "height_m": 0.031,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0008699999889358878,
+          0.0,
+          0.1552100032567978
+        ],
+        "source_m": [
+          0.0008699999889358878,
+          0.0,
+          0.16854000091552734
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.42100000381469727,
+          0.15000000596046448
+        ],
+        "candela_nominal": 1.3019999265670776,
+        "soft_radius_m": 0.009424000047147274,
+        "camera": {
+          "eye": [
+            0.06400000303983688,
+            -0.39800000190734863,
+            0.21899999678134918
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.09399999678134918
+          ],
+          "width_m": 0.4180000126361847
+        },
+        "width": 960,
+        "height": 540,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    }
+  },
+  "torch": {
+    "room": {
+      "cd": {
+        "range_pct": 3.838264838841329,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.39066715941497726
+      },
+      "wall_Y": {
+        "range_pct": 2.1458901419894074,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.21841786009883285
+      },
+      "base_Y": {
+        "range_pct": 3.1683879068904415,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.3225545697297486
+      },
+      "scene_Y": {
+        "range_pct": 3.2527313708507686,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.33112177446996033
+      },
+      "code_Y": {
+        "range_pct": 1.2837635514618164,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.13597701346181265
+      },
+      "max_return_pixels_pct": 0.006630979938271605,
+      "max_shift_pct": 0.21481135239203772,
+      "frames": 96,
+      "compute_sec": 4.2945,
+      "setup_sec": 1.7131,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "torch",
+        "height_m": 0.374,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0,
+          0.0,
+          0.8930000066757202
+        ],
+        "source_m": [
+          0.0,
+          0.0,
+          1.0123059749603271
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.3709999918937683,
+          0.09700000286102295
+        ],
+        "candela_nominal": 27.0,
+        "soft_radius_m": 0.0689999982714653,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.838264838841329,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.39066715941497726
+      },
+      "wall_Y": {
+        "range_pct": 2.8566194155617644,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.29076472009613163
+      },
+      "base_Y": {
+        "range_pct": 4.1758386105670775,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.5084534257029854
+      },
+      "scene_Y": {
+        "range_pct": 4.138095733932548,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.4588910847317765
+      },
+      "code_Y": {
+        "range_pct": 1.87770927825218,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.2854717962356605
+      },
+      "max_return_pixels_pct": 0.03556616512345679,
+      "max_shift_pct": 0.7056037584940592,
+      "frames": 96,
+      "compute_sec": 11.5156,
+      "setup_sec": 1.2002,
+      "movie": true,
+      "width": 768,
+      "source": {
+        "kind": "torch",
+        "height_m": 0.374,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0,
+          0.0,
+          0.8930000066757202
+        ],
+        "source_m": [
+          0.0,
+          0.0,
+          1.0123059749603271
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.3709999918937683,
+          0.09700000286102295
+        ],
+        "candela_nominal": 27.0,
+        "soft_radius_m": 0.0689999982714653,
+        "camera": {
+          "eye": [
+            0.17900000512599945,
+            -1.1799999475479126,
+            1.190000057220459
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.9959999918937683
+          ],
+          "width_m": 1.3020000457763672
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      },
+      "decoded": {
+        "range_pct": 1.8869984956099946,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.2918973113191831,
+        "return_pixels_pct": 0.04521122685185185,
+        "frames": 96,
+        "duration": 4.0
+      }
+    }
+  },
+  "coals": {
+    "room": {
+      "cd": {
+        "range_pct": 3.495841681468114,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.1235162546296101
+      },
+      "wall_Y": {
+        "range_pct": 0.4855052803163661,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.01715892538024187
+      },
+      "base_Y": {
+        "range_pct": 0.6481019967463015,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.022900889788172903
+      },
+      "scene_Y": {
+        "range_pct": 2.0922529356749453,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.06456536423152863
+      },
+      "code_Y": {
+        "range_pct": 0.3810283996955589,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.01356501908147218
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.017905757219220202,
+      "frames": 96,
+      "compute_sec": 1.444,
+      "setup_sec": 1.2748,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "coals",
+        "height_m": 0,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0,
+          0.0,
+          0.09200000017881393
+        ],
+        "source_m": [
+          0.0,
+          0.0,
+          0.12299999594688416
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.10599999874830246,
+          0.012000000104308128
+        ],
+        "candela_nominal": 2.0999999046325684,
+        "soft_radius_m": 0.15600000321865082,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.495841681468114,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.1235162546296101
+      },
+      "wall_Y": {
+        "range_pct": 0.7080246006453562,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.025021544056736882
+      },
+      "base_Y": {
+        "range_pct": 1.7737445675290155,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.06266919102964282
+      },
+      "scene_Y": {
+        "range_pct": 1.501322672726627,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.05733737520355819
+      },
+      "code_Y": {
+        "range_pct": 0.6391037308246493,
+        "fastest_hz": 0.5,
+        "largest_step_pct": 0.024427682572083387
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.005222159476640324,
+      "frames": 96,
+      "compute_sec": 2.5714,
+      "setup_sec": 1.1541,
+      "movie": true,
+      "width": 768,
+      "source": {
+        "kind": "coals",
+        "height_m": 0,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0,
+          0.0,
+          0.09200000017881393
+        ],
+        "source_m": [
+          0.0,
+          0.0,
+          0.12299999594688416
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.10599999874830246,
+          0.012000000104308128
+        ],
+        "candela_nominal": 2.0999999046325684,
+        "soft_radius_m": 0.15600000321865082,
+        "camera": {
+          "eye": [
+            0.19599999487400055,
+            -0.7020000219345093,
+            0.5979999899864197
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.054999999701976776
+          ],
+          "width_m": 0.671999990940094
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      },
+      "decoded": {
+        "range_pct": 0.7050931007403842,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.02751415253366282,
+        "return_pixels_pct": 0.0,
+        "frames": 96,
+        "duration": 4.0
+      }
+    }
+  },
+  "campfire": {
+    "room": {
+      "cd": {
+        "range_pct": 3.7363038719054096,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.3568271915780349
+      },
+      "wall_Y": {
+        "range_pct": 1.9875895263311372,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.18981623652037688
+      },
+      "base_Y": {
+        "range_pct": 2.9140838348719837,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.27824824582627633
+      },
+      "scene_Y": {
+        "range_pct": 3.0633609909045383,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.2925219188196245
+      },
+      "code_Y": {
+        "range_pct": 1.3404664422504267,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.13934191623321598
+      },
+      "max_return_pixels_pct": 0.005123939043209876,
+      "max_shift_pct": 0.17157436038057008,
+      "frames": 96,
+      "compute_sec": 10.4401,
+      "setup_sec": 1.2784,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "campfire",
+        "height_m": 0.427,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0,
+          0.0,
+          0.14499999582767487
+        ],
+        "source_m": [
+          0.0,
+          0.0,
+          0.25600001215934753
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.3709999918937683,
+          0.09700000286102295
+        ],
+        "candela_nominal": 41.0,
+        "soft_radius_m": 0.18799999356269836,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.7363038719054096,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.3568271915780349
+      },
+      "wall_Y": {
+        "range_pct": 2.3544108970506703,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.2248480882848658
+      },
+      "base_Y": {
+        "range_pct": 3.8814754058314773,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.37063642407512953
+      },
+      "scene_Y": {
+        "range_pct": 3.729033433261901,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.35610936853209096
+      },
+      "code_Y": {
+        "range_pct": 2.4309960725342425,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.34265736929041485
+      },
+      "max_return_pixels_pct": 0.02019434799382716,
+      "max_shift_pct": 0.46480751285950345,
+      "frames": 96,
+      "compute_sec": 7.5956,
+      "setup_sec": 0.9528,
+      "movie": true,
+      "width": 768,
+      "source": {
+        "kind": "campfire",
+        "height_m": 0.427,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.0,
+          0.0,
+          0.14499999582767487
+        ],
+        "source_m": [
+          0.0,
+          0.0,
+          0.25600001215934753
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.3709999918937683,
+          0.09700000286102295
+        ],
+        "candela_nominal": 41.0,
+        "soft_radius_m": 0.18799999356269836,
+        "camera": {
+          "eye": [
+            0.44999998807907104,
+            -1.3300000429153442,
+            0.781000018119812
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.2630000114440918
+          ],
+          "width_m": 1.4220000505447388
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      },
+      "decoded": {
+        "range_pct": 2.4559026369908423,
+        "fastest_hz": 2.0,
+        "largest_step_pct": 0.37271474370197033,
+        "return_pixels_pct": 0.022605613425925927,
+        "frames": 96,
+        "duration": 4.0
+      }
+    }
+  },
+  "incense": {
+    "room": {
+      "cd": {
+        "range_pct": 3.7573062748390957,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903921056
+      },
+      "wall_Y": {
+        "range_pct": 1.0440014480225865,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08001339759215496
+      },
+      "base_Y": {
+        "range_pct": 1.2893136309599684,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.09882666375683388
+      },
+      "scene_Y": {
+        "range_pct": 1.2942785278537945,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.09920870660361666
+      },
+      "code_Y": {
+        "range_pct": 0.6710836573443629,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.05150768241686416
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.025743575921903055,
+      "frames": 96,
+      "compute_sec": 2.3467,
+      "setup_sec": 2.5253,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "incense",
+        "height_m": 0.282,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.024000000208616257,
+          0.0,
+          0.19300000369548798
+        ],
+        "source_m": [
+          0.024000000208616257,
+          0.0,
+          0.19300000369548798
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.10599999874830246,
+          0.012000000104308128
+        ],
+        "candela_nominal": 0.03099999949336052,
+        "soft_radius_m": 0.0020000000949949026,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.7573062748390957,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903921056
+      },
+      "wall_Y": {
+        "range_pct": 1.061141287718174,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08132510374588407
+      },
+      "base_Y": {
+        "range_pct": 1.6560377942532616,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.12694055068432492
+      },
+      "scene_Y": {
+        "range_pct": 1.6948348777038613,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.1299169447064921
+      },
+      "code_Y": {
+        "range_pct": 0.7566309735350291,
+        "fastest_hz": 1.5,
+        "largest_step_pct": 0.05919149549518649
+      },
+      "max_return_pixels_pct": 0.0,
+      "max_shift_pct": 0.31597061703602475,
+      "frames": 96,
+      "compute_sec": 2.8,
+      "setup_sec": 1.3632,
+      "movie": true,
+      "width": 768,
+      "source": {
+        "kind": "incense",
+        "height_m": 0.282,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          0.024000000208616257,
+          0.0,
+          0.19300000369548798
+        ],
+        "source_m": [
+          0.024000000208616257,
+          0.0,
+          0.19300000369548798
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.10599999874830246,
+          0.012000000104308128
+        ],
+        "candela_nominal": 0.03099999949336052,
+        "soft_radius_m": 0.0020000000949949026,
+        "camera": {
+          "eye": [
+            0.061000000685453415,
+            -0.6600000262260437,
+            0.31200000643730164
+          ],
+          "target": [
+            0.028999999165534973,
+            0.0,
+            0.2070000022649765
+          ],
+          "width_m": 0.765999972820282
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      },
+      "decoded": {
+        "range_pct": 0.7538506993435965,
+        "fastest_hz": 1.5,
+        "largest_step_pct": 0.05934861766402525,
+        "return_pixels_pct": 0.0,
+        "frames": 96,
+        "duration": 4.0
+      }
+    }
+  },
+  "dust": {
+    "room": {
+      "cd": {
+        "range_pct": 3.7573062748391024,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903921234
+      },
+      "wall_Y": {
+        "range_pct": 3.1266925867559703,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.23962150760270465
+      },
+      "base_Y": {
+        "range_pct": 2.62447244141295,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.2011766098467626
+      },
+      "scene_Y": {
+        "range_pct": 2.501745752341945,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.19175888559585388
+      },
+      "code_Y": {
+        "range_pct": 1.6716220775283275,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.12874363169072572
+      },
+      "max_return_pixels_pct": 0.00030140817901234566,
+      "max_shift_pct": 0.027461648763467867,
+      "frames": 96,
+      "compute_sec": 1.9022,
+      "setup_sec": 0.9205,
+      "movie": false,
+      "width": 768,
+      "source": {
+        "kind": "dust",
+        "height_m": 0,
+        "view": "room",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          -0.6600000262260437,
+          0.6100000143051147,
+          1.1200000047683716
+        ],
+        "source_m": [
+          -0.6600000262260437,
+          0.6100000143051147,
+          1.1200000047683716
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.7979999780654907,
+          0.5270000100135803
+        ],
+        "candela_nominal": 96.0,
+        "soft_radius_m": 0.2240000069141388,
+        "camera": {
+          "eye": [
+            0.4950000047683716,
+            -2.8499999046325684,
+            1.0729999542236328
+          ],
+          "target": [
+            0.0,
+            0.06400000303983688,
+            0.49399998784065247
+          ],
+          "width_m": 3.2790000438690186
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      }
+    },
+    "close": {
+      "cd": {
+        "range_pct": 3.7573062748391024,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.28795901903921234
+      },
+      "wall_Y": {
+        "range_pct": 3.0444449284031334,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.23332085047406756
+      },
+      "base_Y": {
+        "range_pct": 1.5355872563644264,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.11773012950594222
+      },
+      "scene_Y": {
+        "range_pct": 1.3111780675751463,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.10051056453433747
+      },
+      "code_Y": {
+        "range_pct": 1.0871473657435287,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08508930658701139
+      },
+      "max_return_pixels_pct": 0.021098572530864196,
+      "max_shift_pct": 0.011029536835849285,
+      "frames": 96,
+      "compute_sec": 2.5397,
+      "setup_sec": 0.6073,
+      "movie": true,
+      "width": 768,
+      "source": {
+        "kind": "dust",
+        "height_m": 0,
+        "view": "close",
+        "wind_m_s": 0.2,
+        "seed": 3,
+        "root_m": [
+          -0.6600000262260437,
+          0.6100000143051147,
+          1.1200000047683716
+        ],
+        "source_m": [
+          -0.6600000262260437,
+          0.6100000143051147,
+          1.1200000047683716
+        ],
+        "rgb_linear_relative": [
+          1.0,
+          0.7979999780654907,
+          0.5270000100135803
+        ],
+        "candela_nominal": 96.0,
+        "soft_radius_m": 0.2240000069141388,
+        "camera": {
+          "eye": [
+            0.1899999976158142,
+            -1.2230000495910645,
+            0.5649999976158142
+          ],
+          "target": [
+            -0.17299999296665192,
+            0.23000000417232513,
+            0.6230000257492065
+          ],
+          "width_m": 1.0700000524520874
+        },
+        "width": 768,
+        "height": 432,
+        "fps": 24,
+        "order": "XYZ, +Z up",
+        "layers": {
+          "room": [
+            0,
+            3
+          ],
+          "coal": [
+            3,
+            6
+          ],
+          "flame": [
+            6,
+            9
+          ],
+          "smoke": [
+            9,
+            12
+          ],
+          "particle": [
+            12,
+            15
+          ],
+          "opacity": 15,
+          "depth_m": 16
+        }
+      },
+      "decoded": {
+        "range_pct": 1.092466886115721,
+        "fastest_hz": 1.0,
+        "largest_step_pct": 0.08517911378646435,
+        "return_pixels_pct": 0.020495756172839504,
+        "frames": 96,
+        "duration": 4.0
+      }
+    }
+  }
+}
