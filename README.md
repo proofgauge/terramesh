@@ -63,4 +63,4 @@ python3 check_motion.py
 python3 pack.py
 ```
 
-検査だけなら最初の2行で動きます。動画の再検査だけを行う場合は ZIP を `build/preview/` に展開して `python3 check_motion.py` を実行します。個別の天文計算は `orbit.py`、大気と雲は `air.hpp` と `clouds.hpp`、画像出力は `radiance.py`、石室は `room.hpp` と `room.py` にあります。
+検査だけなら最初の2行で動きます。動画の再検査だけを行う場合は `mkdir -p build/preview` で出力先を作り、ZIP を `build/preview/` に展開して `python3 check_motion.py` を実行します。個別の天文計算は `orbit.py`、大気と雲は `air.hpp` と `clouds.hpp`、画像出力は `radiance.py`、石室は `room.hpp` と `room.py` にあります。
