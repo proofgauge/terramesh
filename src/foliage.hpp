@@ -1,0 +1,203 @@
+#pragma once
+#include "mesh.hpp"
+
+// A serrated lamina is built radially around the petiole. Major veins
+// terminate in the lobes. Depressions between veins catch grazing light.
+void broad(Mesh& m,V p,V d,float width,V col,int lod,string shape,RNG r){
+    bool fig=shape=="fig",vine=shape=="grape",tooth=shape=="thorn",diamond=shape=="poplar";
+    float L=len(d),twist=r(-.55,.55);
+    V e=d/L,b=unit(cross(Z,e)+Z*twist),n=unit(cross(e,b));
+    V center=p+e*(L*.31f)+n*(L*.053f);
+    int N=(fig||vine)?(lod==0?80:lod==1?30:12):(lod==0?28:lod==1?12:6);
+    int K=lod==0?(diamond?2:3):1;
+    int s=m.put(center,n,col*1.16f,L*.034f);
+    float ripple=r.angle();
+    for(int k=1;k<=K;k++)for(int j=0;j<N;j++){
+        float a=tau*j/N;
+        float l=cosf(a),w=sinf(a),t=float(k)/K;
+        float lobes=.5f+.5f*cosf(5*a+.11f*sinf(ripple+2*a));
+        float edge=(fig||vine)?1-(fig?.47f:.32f)*powf(1-lobes,2.4f):1;
+        if(diamond)edge=1/(abs(l)+abs(w)*.91f);
+        if(j%2==1 && lod<2)edge*=1-(tooth?.078f:.034f);
+        if(tooth)edge*=1-.1f*l;
+        float q=(1-cosf(a))*.5f;
+        V delta=e*(l*L*(l>0?.69f:.34f))+b*(w*width*.55f);
+        if((fig||vine)&&l<0)delta+=e*(l*L*.21f*min(1.f,abs(w)*4));
+        float amp=-.11f+.068f*lobes+.038f*sinf(9*a+ripple);
+        V v=center+delta*(edge*t)+n*(L*(amp*t*t+.024f*w*t));
+        V normal=unit(n+unit(delta)*(-amp*3*t)+b*(.14f*sinf(a*5)));
+        int i=m.put(v,normal,col*(.87f+.31f*lobes-.13f*q+.06f*cosf(2*a)),len(v-p)*.09f);
+        int h=j?i-1:i+N-1;
+        if(k==1)m.tri(s,h,i,LEAF);else m.quad(h-N,h,i,i-N,LEAF);
+    }
+    if(lod==0 && !diamond){
+        for(int j=-2;j<=2;j++){
+            int idx=((int)roundf(j*N/5.f)+N)%N;
+            for(int k=0;k<K;k++){
+                int a=k?s+1+(k-1)*N+idx:s,b1=s+1+k*N+idx;
+                V p0=m.v[a].p,p1=m.v[b1].p;
+                float f0=m.v[a].flex,f1=m.v[b1].flex;
+                V side=unit(cross(n,p1-p0))*(L*.005f);
+                V off=n*(L*.0018f),vc=mix(col,rgb(0xdae38a),.36f);
+                int u=m.put(p0-side+off,n,vc,f0);
+                m.put(p1-side*.52f+off,n,vc,f1);m.put(p1+side*.52f+off,n,vc,f1);m.put(p0+side+off,n,vc,f0);
+                m.quad(u,u+1,u+2,u+3,LEAF);
+            }
+        }
+    }
+}
+void oliveSpray(Mesh& m,RNG r,int lod,string season,float attitude){
+    V tan=rgb(0x7d7044);
+    V axis=unit(X*r(.65,1.1)+Z*attitude);
+    float L=r(.29,.44);
+    V a=axis*L;
+    m.tube({V{},a*.5f+Z*.029f,a},.006,.002,tan,lod==2?3:6);
+    float tilt=r.angle();
+    V baseColor=mix(rgb(0x536031),rgb(0x7b894d),r());
+    for(int j=0;j<9;j++){
+        RNG q{r.seed+unsigned(1927*j)};
+        float f=j/9.f+.09f; V p=a*f+Z*(.058f*min(f,1-f));
+        V dir=unit(axis*(.42f+f*.51f)+ray(tilt+golden*j)*.72f+Z*q(-.42,.74));
+        V d=dir*q(.17,.33);
+        V offset=q.jitter(.021f)+Z*.021f;
+        V col=baseColor*q(.8,1.23);
+        int pairs=8+q.pick(5);
+        if(lod==2){
+            // Distant shoots merge successive opposite pairs into arched ribbons.
+            V s=unit(cross(dir,Z));
+            m.blade(p,d*1.27f,s,offset,.071,col,LEAF,1,.32f);
+            m.blade(p+d*.21f,d*.95f,unit(cross(dir,s)),offset,.069,col*1.18f,LEAF,1,.3f);
+            continue;
+        }
+        m.tube({p,p+d*.5f+offset,p+d},.0024,.00062,tan,4);
+        float ph=q.angle();
+        for(int i=0;i<pairs;i++){
+            float t=.055f+.92f*(i+.5f)/pairs;
+            V node=p+d*t+offset*(2*min(t,1-t));
+            V side=unit(cross(dir,abs(dir.x)>.8f?Y:X));
+            float angle=ph+i*pi*.5f+q(-.21,.21);
+            V rad=side*cosf(angle)+cross(dir,side)*sinf(angle);
+            for(int sign:{1,-1}){
+                RNG g{q.seed+unsigned(i*825+sign)};
+                if(lod==1 && i%2)continue;
+                V v=unit(dir*g(.52f,1.36f)+rad*sign+Z*g(-.37,.16));
+                V s=unit(cross(Z,v)+Z*g(-.39,.39)),n=unit(cross(v,s));
+                float len=g(.056,.094),width=g(.012,.019);
+                V c=col*g(.78,1.21)*(1+.28f*t);
+                m.blade(node,v*len,s,n*g(-.002,.008),width*(lod?1.72f:1),c,OLIVE,lod?2:4,g(-.35,.08),len*.105f,.73f,g(-.5,.5));
+            }
+            if(lod==0 && season=="spring" && i==3 && q()<.42f){
+                V v=Z*.023f+rad*.012f;
+                m.stick(node,node+v,.0009,.0005,tan,3);
+                for(int k=0;k<5;k++)m.oval(node+v*(.4f+k*.15f)+q.disk(.004),Z*.0032f,.003,rgb(0xffeeaf),4,2,PETAL);
+            }
+            if(season=="autumn" && q()<.12f)m.oval(node-Z*.01f,-Z*.014f,.0087,mix(rgb(0x353044),rgb(0x939239),q()),6,4);
+        }
+    }
+}
+void broadSpray(Mesh& m,RNG r,int lod,string type,string season,float slope){
+    bool fig=type=="fig", vine=type=="grape", pop=type=="poplar";
+    int shoots=pop?6:vine?1:2;
+    V stem=rgb(fig?0x958359:0x776340);
+    V color=season=="autumn"?mix(rgb(0xe5b039),rgb(0xa56725),r()):mix(rgb(0x52681e),rgb(0x86a134),r());
+    for(int j=0;j<shoots;j++){
+        RNG q{r.seed+unsigned(j*1533)};
+        V dir=unit(ray(q(-1.55,1.55))+Z*(slope+q(-.68,.65)));
+        V d=dir*(vine?q(.5,.87):q(.32,.62));
+        V bend=Z*q(.01,.10)+q.disk(.08);
+        V mid=d*.5f+bend;
+        m.tube({{},mid,d},fig?.012f:.005f,.0028,stem,lod==2?3:7);
+        if(season=="winter")continue;
+        int num=pop?17:vine?10:7;
+        float a0=q.angle();
+        for(int i=0;i<num;i++){
+            float t=.18f+.82f*i/(num-1);
+            V p=d*t+bend*(2*min(t,1-t));
+            RNG g{q.seed+unsigned(431*i)};
+            float a=a0+i*golden+g(-.44,.44);
+            V v=unit(ray(a)+dir*.55f+Z*g(-.5,.43));
+            V pet=unit(v+Z*.65f)*(fig?g(.055,.09):g(.029,.06));
+            float L=fig?g(.15,.23):vine?g(.094,.158):g(.06,.088);
+            if(lod==2 && i%2)continue;
+            if(lod!=2)m.stick(p,p+pet,.0018,.0008,stem,4);
+            else pet=V{};
+            V leaf=unit(v+Z*g(-.66,.19));
+            broad(m,p+pet,leaf*L*(lod==2?1.47f:1),L*g(.78,1.06)*(lod==2?1.42f:1),color*g(.74,1.2),lod,type,g);
+            if(fig && i%4==0 && season!="spring" && lod<2)
+                m.oval(p+v*.018f-Z*.015f,-Z*.031f,.022,mix(rgb(0x673f54),rgb(0x95ae4e),g()));
+            if(vine && lod<2 && i%3==1){
+                vector<V> tendril={p};
+                for(int k=0;k<26;k++)tendril.push_back(p-v*(k*.006f)+ray(k*.82f)*.011f+Z*(k*.002f));
+                m.tube(tendril,.0014,.0005,stem,4);
+            }
+        }
+    }
+}
+void fineSpray(Mesh& m,RNG r,int lod,string type,string season){
+    bool ac=type=="acacia",tamar=type=="tamarisk";
+    V woody=rgb(ac?0x59452d:tamar?0x9c523e:0x56553a);
+    V tint=ac?mix(rgb(0x5a6324),rgb(0xa3a742),r()):tamar?mix(rgb(0x477860),rgb(0x8ca36b),r()):mix(rgb(0x173d2b),rgb(0x496338),r());
+    if(tamar && season=="autumn")tint=rgb(0xcb923c);
+    for(int j=0;j<(ac?10:8);j++){
+        RNG q{r.seed+unsigned(j*593)};
+        float angle=q(-1.99,1.99);
+        V e=ray(angle),s=unit(cross(Z,e));
+        V d=(e*q(.08,ac?.47:.28)+Z*(tamar?q(-.37,.33):q(.14,ac?.35:.56)));
+        V arc=Z*(tamar?.125f:.03f)+q.disk(.06);
+        V col=tint*q(.73,1.21);
+        if(lod<2)m.tube({{},d*.5f+arc,d},.0034,.00083,woody,4);
+        if(tamar && season=="winter"){if(lod==2)m.stick({},d,.003,.001,woody,3);continue;}
+        int num=ac?17:19;
+        if(lod==2){
+            m.blade({},d*1.06f,s,arc,ac?.103:.096,col,SCALE,1);
+            m.blade({},d*1.09f,unit(cross(s,d)),arc,.092,col,SCALE,1);
+            continue;
+        }
+        for(int i=0;i<num;i++){
+            float t=.09f+.91f*i/(num-1);
+            V p=d*t+arc*(2*min(t,1-t));
+            RNG g{q.seed+unsigned(i*32)};
+            V a=unit(d)*.51f+s*((i%2)?1:-1)+g.jitter(.52);
+            V tip=p+unit(a+Z*(ac?.08f:.66f))*g(.07,.16);
+            V b=unit(cross(tip-p,Z));
+            V cc=col*g(.79,1.18)*(1+.23f*t);
+            if(lod==1){
+                m.blade(p,tip-p,b,Z*.015f,ac?.054f:.042f,cc,SCALE,1);continue;
+            }
+            m.blade(p,tip-p,b,Z*.008f,.011f,cc,SCALE,2,.4,.006);
+            for(int k=0;k<8;k++){
+                V z=mix(p,tip,.12f+k*.117f)+Z*(.008f*sinf((.12f+k*.117f)*pi));
+                V fwd=unit(tip-p);
+                V l=unit(fwd*(ac?.18f:1.5f)+b*(k%2?1:-1)+g.jitter(.3));
+                V w=unit(cross(Z,l));
+                float L=g(.024,.037);
+                // Paired leaflets on the terminal pinnae, scales on conifer tips.
+                if(ac && k==7 && j%3==0){
+                    m.stick(z,z+l*L,.0006,.0002,cc,3);
+                    for(int h=0;h<4;h++)for(float sign:{-1.f,1.f}){
+                        V origin=z+l*(L*(.26f+.21f*h)),axis=w*sign*.013f;
+                        m.stick(origin,origin+axis,.00032,.00014,cc,3);
+                        for(int u=0;u<5;u++)for(float side:{-1.f,1.f})
+                            m.blade(origin+axis*(.19f+.2f*u),l*(.004f*side)+axis*.07f,w,{},.001,cc,LEAF,1,.28,.0005);
+                    }
+                } else {
+                    m.blade(z,l*L,w,Z*.003f,ac?.014f:.0085f,cc,SCALE,1,.2,.003);
+                    if(!ac && k==7){
+                        for(int h=0;h<11;h++){
+                            V a=ray(h*golden)*.0015f;
+                            m.blade(z+l*(.0026f*h)+Z*.002f,l*.003f+a,unit(cross(l,a)),{},.0019,cc*1.28f,SCALE,1,.4,.0004);
+                        }
+                    }
+                }
+            }
+            if(ac && i%6==0){
+                for(int sign:{-1,1})m.stick(p,p+unit(s*sign-Z)*.038f,.0017,.00012,rgb(0xcfc398),4);
+                if(season=="spring")m.oval(tip,Z*.005,.005,rgb(0xffefb8),5,3,PETAL);
+            }
+        }
+        if(tamar && (season=="summer"||season=="spring") && j%2){
+            V pink=mix(rgb(0xe39aa8),rgb(0xffd8d8),q());
+            for(int k=0;k<(lod?6:21);k++)m.oval(d+Z*(k*(lod?.01f:.003f))+q.disk(.004),Z*.004f,.004,pink,4,2,PETAL);
+        }
+    }
+}
