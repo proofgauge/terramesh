@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地中海の樹木と草花 ｜ Terramesh</title>
+<style>
+:root{color:#223127;background:#f7f5ee;font:16px/1.8 system-ui,sans-serif}
+body{margin:0 auto;padding:2.5vw 4vw 5rem;max-width:1250px}
+a{color:#395b3f;text-underline-offset:.25em}nav{display:flex;gap:1.5em;flex-wrap:wrap;font-size:14px}
+header,section,footer{padding:2.2em 0;border-top:1px solid #c8c9b9}
+header{margin-top:1.3em}
+h1,h2,h3{font-family:'Yu Mincho','Hiragino Mincho ProN',serif;line-height:1.32;font-weight:500;margin:0 0 .55em}
+h1{font-size:clamp(2em,4.4vw,4em);letter-spacing:.05em}h2{font-size:2em}h3{font-size:1.48em}
+small,.tag{font:600 12px/2 system-ui,sans-serif;letter-spacing:.12em;color:#75502e}
+.tag{margin-bottom:.8em}figure{margin:0}img,video{display:block;width:100%;height:auto;background:#d9d6c9}
+figcaption,p{margin:.6em 0 1em;color:#545c50}button{font:inherit;color:inherit;padding:.34em 1.1em;background:none;border:1px solid #7c846e;cursor:pointer}
+button[aria-pressed=true]{background:#263e31;color:white}
+.switch{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:1em}.switch span{margin-right:auto}
+.pair,.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1em}.films{grid-template-columns:repeat(3,minmax(0,1fr))}
+article{margin:2.4em 0 .8em}article small{display:inline-block;margin-left:.65em}
+details{margin:1.1em 0}summary{cursor:pointer;color:#335f41}summary+*{margin-top:.7em}
+@media(max-width:720px){.films,.pair{grid-template-columns:1fr}nav{gap:1em}.switch span{width:100%}header,section{padding:1.6em 0}}
+</style>
+<nav><strong>TERRAMESH　/　PLANTS 01</strong><a href="#wind">風</a><a href="#trees">13種類</a><a href="#measure">大きさと形</a><a href="#notes">資料と検査</a></nav>
+<header>
+<div class="tag">OLEA EUROPAEA　/　30 TREES</div>
+<h1>地中海の樹木と草花</h1>
+<div class="switch"><span>オリーブの園　同じ視点と時刻で光を比較</span>
+<button data-src="day" aria-pressed="true">昼</button>
+<button data-src="dusk" aria-pressed="false">夕方</button>
+<button data-src="moon" aria-pressed="false">月夜</button></div>
+<a href="day.jpg" id="link"><img id="grove" alt="オリーブの園　昼" src="day.jpg" width="1920" height="1080"></a>
+<p>画像を選ぶと原寸で開きます。下の動画は個別に再生できます。</p>
+<script>
+for(const button of document.querySelectorAll('button')) button.onclick=()=>{
+  const image=document.getElementById('grove')
+  for(const b of document.querySelectorAll('button')) b.setAttribute('aria-pressed',String(b===button))
+  image.src=button.dataset.src+'.jpg'
+  image.alt='オリーブの園　'+button.textContent
+  document.getElementById('link').href=image.src
+}
+</script>
+</header>
+<section id="wind"><div class="tag">01　/　WIND</div><h2>風の通り道</h2>
+<div class="films">
+<figure><video controls loop playsinline preload="metadata" src="wind/olive.mp4"></video><figcaption>オリーブの葉裏　3 m/s</figcaption></figure>
+<figure><video controls loop playsinline preload="metadata" src="wind/palm.mp4"></video><figcaption>夕方のナツメヤシ　5 m/s</figcaption></figure>
+<figure><video controls loop playsinline preload="metadata" src="wind/wheat.mp4"></video><figcaption>小麦の穂を渡る風　3 m/s</figcaption></figure>
+</div>
+<p>各4秒、毎秒24コマ、無音。幹・枝・葉先はそれぞれ異なる周期で動きます。</p></section>
+<section id="trees"><div class="tag">02　/　SPECIMENS</div><h2>枝先から全体へ</h2>
+<p>近景は葉や花を拡大し、遠景は軽量化した個体を全体が入る画角で示します。高さは静止時の値です。</p>
+<!-- SPECIMENS -->
+</section>
+<section id="measure"><div class="tag">03　/　SCALE &amp; LIGHT</div><h2>輪郭と大きさ</h2>
+<a href="shapes.webp"><img loading="lazy" src="shapes.webp" alt="3種類の樹形のシルエット"></a>
+<details><summary>シルエットの種類を確認する</summary><p>左からナツメヤシ、オリーブ、イトスギ。各図で縮尺を変えています。</p></details>
+<h3>身長1.7 mの人形との比較</h3>
+<a href="trees.webp"><img loading="lazy" src="trees.webp" alt="樹木とブドウの縮尺"></a>
+<p>上段はオリーブ、イチジク、イトスギ、ナツメヤシ。下段はアカシア、ポプラ、タマリスク、ブドウ。</p>
+<a href="herbs.webp"><img loading="lazy" src="herbs.webp" alt="低木や草と穀類の縮尺"></a>
+<p>上段はブドウ、アシ、イバラ。下段は枯れ草、春草、小麦。</p>
+<h3>樹齢によるオリーブの変化</h3>
+<a href="ages.webp"><img loading="lazy" src="ages.webp" alt="オリーブの18年型、300年型、1000年型"></a>
+<p>左から18年型、300年型、1000年型。高さを5 mにそろえて幹の太さとねじれを比較しています。</p>
+<a href="trunk.webp"><img loading="lazy" src="trunk.webp" alt="古いオリーブの幹と根元"></a>
+<p>1000年型の幹。根元からねじれる稜線と古い切り口を重ねています。</p>
+<h3>7種の樹木と3つの光</h3>
+<a href="light.webp"><img loading="lazy" src="light.webp" alt="樹種別、昼・夕方・月夜の同条件比較"></a>
+<p>上からオリーブ、イチジク、イトスギ、ナツメヤシ、アカシア、ポプラ、タマリスク。左から昼、夕方、月夜。</p>
+</section>
+<footer id="notes"><nav><a href="SOURCES.md">資料と寸法</a><a href="CHECKS.md">検査と描画時間</a><a href="LIMITS.md">まだ弱いところ</a><a href="#">上へ戻る</a></nav></footer>
+</html>
